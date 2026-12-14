@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:34:13.923Z",
+  "generatedAt": "2026-12-14T21:13:04.319301+00:00",
   "factors": {
     "region": [
       "Norteamerica",
@@ -39,7 +39,7 @@
   "pairwiseCases": 30,
   "reductionPct": 98.4,
   "totalPairs": 210,
-  "pairCoveragePct": 100,
+  "pairCoveragePct": 100.0,
   "model": {
     "type": "Regresión logística (descenso de gradiente, L2)",
     "evaluation": {
@@ -155,513 +155,513 @@
   "dataSource": "data/history-seed.json (sintético)",
   "queue": [
     {
-      "id": "PW-02",
-      "factors": {
-        "region": "Oceania",
-        "envio": "MismoDia",
-        "cliente": "Mayorista",
-        "pago": "Cripto",
-        "peso": "Pesado"
-      },
-      "probability": 0.3064,
-      "impact": 6.4,
-      "riskScore": 1.961,
-      "staticRank": 1,
-      "predictedFailure": 0.7147,
-      "mlRiskScore": 4.5741,
-      "priority": 1
-    },
-    {
-      "id": "PW-24",
-      "factors": {
-        "region": "Norteamerica",
-        "envio": "Internacional",
-        "cliente": "Nuevo",
-        "pago": "Cripto",
-        "peso": "Ligero"
-      },
-      "probability": 0.27,
-      "impact": 6,
-      "riskScore": 1.6201,
-      "staticRank": 5,
-      "predictedFailure": 0.5482,
-      "mlRiskScore": 3.2892,
-      "priority": 2
-    },
-    {
-      "id": "PW-22",
-      "factors": {
-        "region": "Oceania",
-        "envio": "MismoDia",
-        "cliente": "Invitado",
-        "pago": "Transferencia",
-        "peso": "Pesado"
-      },
-      "probability": 0.267,
-      "impact": 5.6,
-      "riskScore": 1.4952,
-      "staticRank": 12,
-      "predictedFailure": 0.563,
-      "mlRiskScore": 3.1528,
-      "priority": 3
-    },
-    {
-      "id": "PW-12",
-      "factors": {
-        "region": "Latinoamerica",
-        "envio": "Internacional",
-        "cliente": "Mayorista",
-        "pago": "TarjetaCredito",
-        "peso": "Ligero"
-      },
-      "probability": 0.2282,
-      "impact": 7,
-      "riskScore": 1.5974,
-      "staticRank": 6,
-      "predictedFailure": 0.4455,
-      "mlRiskScore": 3.1185,
-      "priority": 4
-    },
-    {
-      "id": "PW-20",
+      "id": "PW-18",
       "factors": {
         "region": "Norteamerica",
         "envio": "Internacional",
         "cliente": "Invitado",
         "pago": "TarjetaDebito",
-        "peso": "Medio"
+        "peso": "Pesado"
       },
-      "probability": 0.2203,
-      "impact": 6.4,
-      "riskScore": 1.4097,
-      "staticRank": 16,
-      "predictedFailure": 0.4713,
-      "mlRiskScore": 3.0163,
-      "priority": 5
-    },
-    {
-      "id": "PW-10",
-      "factors": {
-        "region": "Asia",
-        "envio": "Internacional",
-        "cliente": "Recurrente",
-        "pago": "Transferencia",
-        "peso": "Medio"
-      },
-      "probability": 0.22,
-      "impact": 6.2,
-      "riskScore": 1.364,
-      "staticRank": 17,
-      "predictedFailure": 0.4196,
-      "mlRiskScore": 2.6015,
-      "priority": 6
-    },
-    {
-      "id": "PW-30",
-      "factors": {
-        "region": "Latinoamerica",
-        "envio": "MismoDia",
-        "cliente": "Nuevo",
-        "pago": "Transferencia",
-        "peso": "Medio"
-      },
-      "probability": 0.2351,
-      "impact": 6.2,
-      "riskScore": 1.4578,
-      "staticRank": 13,
-      "predictedFailure": 0.415,
-      "mlRiskScore": 2.573,
-      "priority": 7
+      "probability": 0.26,
+      "impact": 6.8,
+      "riskScore": 1.7683,
+      "staticRank": 5,
+      "predictedFailure": 0.585,
+      "mlRiskScore": 3.9777,
+      "priority": 1
     },
     {
       "id": "PW-16",
       "factors": {
         "region": "Latinoamerica",
-        "envio": "MismoDia",
-        "cliente": "Recurrente",
-        "pago": "TarjetaDebito",
-        "peso": "Ligero"
+        "envio": "RecogidaTienda",
+        "cliente": "Mayorista",
+        "pago": "Cripto",
+        "peso": "Pesado"
       },
-      "probability": 0.1775,
-      "impact": 6.6,
-      "riskScore": 1.1714,
-      "staticRank": 20,
-      "predictedFailure": 0.389,
-      "mlRiskScore": 2.5674,
-      "priority": 8
+      "probability": 0.2911,
+      "impact": 5.8,
+      "riskScore": 1.6883,
+      "staticRank": 8,
+      "predictedFailure": 0.6412,
+      "mlRiskScore": 3.7188,
+      "priority": 2
+    },
+    {
+      "id": "PW-23",
+      "factors": {
+        "region": "Asia",
+        "envio": "MismoDia",
+        "cliente": "Mayorista",
+        "pago": "TarjetaDebito",
+        "peso": "Pesado"
+      },
+      "probability": 0.2511,
+      "impact": 7.8,
+      "riskScore": 1.9583,
+      "staticRank": 1,
+      "predictedFailure": 0.4452,
+      "mlRiskScore": 3.4723,
+      "priority": 3
+    },
+    {
+      "id": "PW-26",
+      "factors": {
+        "region": "Latinoamerica",
+        "envio": "MismoDia",
+        "cliente": "Nuevo",
+        "pago": "PayPal",
+        "peso": "Pesado"
+      },
+      "probability": 0.2664,
+      "impact": 7.0,
+      "riskScore": 1.865,
+      "staticRank": 2,
+      "predictedFailure": 0.4902,
+      "mlRiskScore": 3.4316,
+      "priority": 4
+    },
+    {
+      "id": "PW-21",
+      "factors": {
+        "region": "Latinoamerica",
+        "envio": "Internacional",
+        "cliente": "Recurrente",
+        "pago": "Transferencia",
+        "peso": "Medio"
+      },
+      "probability": 0.2281,
+      "impact": 6.0,
+      "riskScore": 1.3688,
+      "staticRank": 14,
+      "predictedFailure": 0.5631,
+      "mlRiskScore": 3.3785,
+      "priority": 5
     },
     {
       "id": "PW-04",
       "factors": {
-        "region": "Europa",
-        "envio": "Internacional",
-        "cliente": "VIP",
-        "pago": "TarjetaDebito",
-        "peso": "Pesado"
-      },
-      "probability": 0.2361,
-      "impact": 8,
-      "riskScore": 1.8887,
-      "staticRank": 2,
-      "predictedFailure": 0.3168,
-      "mlRiskScore": 2.5344,
-      "priority": 9
-    },
-    {
-      "id": "PW-11",
-      "factors": {
-        "region": "Latinoamerica",
-        "envio": "RecogidaTienda",
-        "cliente": "Invitado",
-        "pago": "PayPal",
-        "peso": "Pesado"
-      },
-      "probability": 0.2428,
-      "impact": 5.4,
-      "riskScore": 1.3114,
-      "staticRank": 18,
-      "predictedFailure": 0.4407,
-      "mlRiskScore": 2.3798,
-      "priority": 10
-    },
-    {
-      "id": "PW-27",
-      "factors": {
         "region": "Asia",
         "envio": "Internacional",
-        "cliente": "VIP",
+        "cliente": "Mayorista",
         "pago": "PayPal",
         "peso": "Medio"
       },
-      "probability": 0.2197,
-      "impact": 7.2,
-      "riskScore": 1.5822,
-      "staticRank": 8,
-      "predictedFailure": 0.2829,
-      "mlRiskScore": 2.0369,
-      "priority": 11
+      "probability": 0.2439,
+      "impact": 7.0,
+      "riskScore": 1.7072,
+      "staticRank": 6,
+      "predictedFailure": 0.4403,
+      "mlRiskScore": 3.0818,
+      "priority": 6
+    },
+    {
+      "id": "PW-30",
+      "factors": {
+        "region": "Europa",
+        "envio": "Estandar",
+        "cliente": "Mayorista",
+        "pago": "Cripto",
+        "peso": "Pesado"
+      },
+      "probability": 0.2687,
+      "impact": 6.6,
+      "riskScore": 1.7735,
+      "staticRank": 4,
+      "predictedFailure": 0.4332,
+      "mlRiskScore": 2.8591,
+      "priority": 7
+    },
+    {
+      "id": "PW-25",
+      "factors": {
+        "region": "Norteamerica",
+        "envio": "Express",
+        "cliente": "Invitado",
+        "pago": "Cripto",
+        "peso": "Pesado"
+      },
+      "probability": 0.2839,
+      "impact": 6.0,
+      "riskScore": 1.7037,
+      "staticRank": 7,
+      "predictedFailure": 0.4729,
+      "mlRiskScore": 2.8372,
+      "priority": 8
     },
     {
       "id": "PW-01",
       "factors": {
         "region": "Norteamerica",
         "envio": "MismoDia",
+        "cliente": "Recurrente",
+        "pago": "TarjetaCredito",
+        "peso": "Pesado"
+      },
+      "probability": 0.2029,
+      "impact": 7.8,
+      "riskScore": 1.5829,
+      "staticRank": 9,
+      "predictedFailure": 0.358,
+      "mlRiskScore": 2.7921,
+      "priority": 9
+    },
+    {
+      "id": "PW-09",
+      "factors": {
+        "region": "Europa",
+        "envio": "MismoDia",
         "cliente": "VIP",
-        "pago": "PayPal",
+        "pago": "Cripto",
         "peso": "Medio"
       },
-      "probability": 0.1858,
-      "impact": 7.6,
-      "riskScore": 1.412,
-      "staticRank": 15,
-      "predictedFailure": 0.259,
-      "mlRiskScore": 1.9684,
+      "probability": 0.2535,
+      "impact": 7.0,
+      "riskScore": 1.7744,
+      "staticRank": 3,
+      "predictedFailure": 0.3902,
+      "mlRiskScore": 2.7317,
+      "priority": 10
+    },
+    {
+      "id": "PW-03",
+      "factors": {
+        "region": "Oceania",
+        "envio": "Internacional",
+        "cliente": "Nuevo",
+        "pago": "Cripto",
+        "peso": "Ligero"
+      },
+      "probability": 0.27,
+      "impact": 5.2,
+      "riskScore": 1.4041,
+      "staticRank": 13,
+      "predictedFailure": 0.5231,
+      "mlRiskScore": 2.7201,
+      "priority": 11
+    },
+    {
+      "id": "PW-17",
+      "factors": {
+        "region": "Latinoamerica",
+        "envio": "MismoDia",
+        "cliente": "Nuevo",
+        "pago": "TarjetaDebito",
+        "peso": "Medio"
+      },
+      "probability": 0.2107,
+      "impact": 6.8,
+      "riskScore": 1.4329,
+      "staticRank": 12,
+      "predictedFailure": 0.3442,
+      "mlRiskScore": 2.3402,
       "priority": 12
     },
     {
       "id": "PW-14",
       "factors": {
-        "region": "Asia",
+        "region": "Oceania",
         "envio": "MismoDia",
-        "cliente": "Nuevo",
-        "pago": "TarjetaCredito",
-        "peso": "Pesado"
+        "cliente": "Invitado",
+        "pago": "Transferencia",
+        "peso": "Ligero"
       },
-      "probability": 0.2431,
-      "impact": 7.6,
-      "riskScore": 1.8476,
-      "staticRank": 3,
-      "predictedFailure": 0.2572,
-      "mlRiskScore": 1.9547,
+      "probability": 0.2197,
+      "impact": 5.0,
+      "riskScore": 1.0985,
+      "staticRank": 21,
+      "predictedFailure": 0.4211,
+      "mlRiskScore": 2.1056,
       "priority": 13
     },
     {
-      "id": "PW-29",
+      "id": "PW-27",
       "factors": {
-        "region": "Oceania",
+        "region": "Latinoamerica",
         "envio": "Internacional",
-        "cliente": "Nuevo",
-        "pago": "TarjetaDebito",
-        "peso": "Medio"
+        "cliente": "VIP",
+        "pago": "TarjetaCredito",
+        "peso": "Ligero"
       },
-      "probability": 0.2035,
-      "impact": 6.2,
-      "riskScore": 1.2617,
-      "staticRank": 19,
-      "predictedFailure": 0.2964,
-      "mlRiskScore": 1.8377,
+      "probability": 0.2036,
+      "impact": 7.2,
+      "riskScore": 1.4657,
+      "staticRank": 10,
+      "predictedFailure": 0.2872,
+      "mlRiskScore": 2.0677,
       "priority": 14
     },
     {
-      "id": "PW-13",
+      "id": "PW-24",
       "factors": {
-        "region": "Latinoamerica",
-        "envio": "Express",
+        "region": "Europa",
+        "envio": "Internacional",
         "cliente": "VIP",
+        "pago": "Transferencia",
+        "peso": "Ligero"
+      },
+      "probability": 0.212,
+      "impact": 6.8,
+      "riskScore": 1.4413,
+      "staticRank": 11,
+      "predictedFailure": 0.2614,
+      "mlRiskScore": 1.7776,
+      "priority": 15
+    },
+    {
+      "id": "PW-10",
+      "factors": {
+        "region": "Europa",
+        "envio": "RecogidaTienda",
+        "cliente": "Invitado",
+        "pago": "PayPal",
+        "peso": "Pesado"
+      },
+      "probability": 0.2269,
+      "impact": 5.8,
+      "riskScore": 1.316,
+      "staticRank": 17,
+      "predictedFailure": 0.2759,
+      "mlRiskScore": 1.6004,
+      "priority": 16
+    },
+    {
+      "id": "PW-15",
+      "factors": {
+        "region": "Asia",
+        "envio": "Express",
+        "cliente": "Recurrente",
         "pago": "Cripto",
         "peso": "Medio"
       },
-      "probability": 0.2371,
-      "impact": 6.4,
-      "riskScore": 1.5174,
-      "staticRank": 10,
-      "predictedFailure": 0.2785,
-      "mlRiskScore": 1.7824,
-      "priority": 15
+      "probability": 0.2211,
+      "impact": 6.0,
+      "riskScore": 1.3266,
+      "staticRank": 16,
+      "predictedFailure": 0.2539,
+      "mlRiskScore": 1.5236,
+      "priority": 17
+    },
+    {
+      "id": "PW-05",
+      "factors": {
+        "region": "Latinoamerica",
+        "envio": "Express",
+        "cliente": "Mayorista",
+        "pago": "Transferencia",
+        "peso": "Ligero"
+      },
+      "probability": 0.2022,
+      "impact": 6.2,
+      "riskScore": 1.2537,
+      "staticRank": 19,
+      "predictedFailure": 0.2415,
+      "mlRiskScore": 1.4975,
+      "priority": 18
+    },
+    {
+      "id": "PW-22",
+      "factors": {
+        "region": "Oceania",
+        "envio": "RecogidaTienda",
+        "cliente": "Recurrente",
+        "pago": "PayPal",
+        "peso": "Pesado"
+      },
+      "probability": 0.1769,
+      "impact": 5.6,
+      "riskScore": 0.9909,
+      "staticRank": 24,
+      "predictedFailure": 0.2516,
+      "mlRiskScore": 1.4092,
+      "priority": 19
     },
     {
       "id": "PW-06",
       "factors": {
-        "region": "Asia",
+        "region": "Latinoamerica",
         "envio": "Estandar",
         "cliente": "Invitado",
-        "pago": "Cripto",
-        "peso": "Ligero"
+        "pago": "TarjetaCredito",
+        "peso": "Medio"
       },
-      "probability": 0.2377,
-      "impact": 4.8,
-      "riskScore": 1.1412,
-      "staticRank": 22,
-      "predictedFailure": 0.357,
-      "mlRiskScore": 1.7136,
-      "priority": 16
+      "probability": 0.1769,
+      "impact": 5.8,
+      "riskScore": 1.0263,
+      "staticRank": 23,
+      "predictedFailure": 0.2206,
+      "mlRiskScore": 1.2793,
+      "priority": 20
     },
     {
-      "id": "PW-26",
+      "id": "PW-29",
       "factors": {
         "region": "Norteamerica",
-        "envio": "Express",
+        "envio": "RecogidaTienda",
         "cliente": "Mayorista",
         "pago": "TarjetaDebito",
+        "peso": "Ligero"
+      },
+      "probability": 0.1419,
+      "impact": 6.4,
+      "riskScore": 0.9082,
+      "staticRank": 26,
+      "predictedFailure": 0.1869,
+      "mlRiskScore": 1.1961,
+      "priority": 21
+    },
+    {
+      "id": "PW-12",
+      "factors": {
+        "region": "Asia",
+        "envio": "Estandar",
+        "cliente": "Nuevo",
+        "pago": "Transferencia",
         "peso": "Pesado"
       },
-      "probability": 0.2022,
-      "impact": 7.8,
-      "riskScore": 1.5774,
-      "staticRank": 9,
-      "predictedFailure": 0.217,
-      "mlRiskScore": 1.6926,
-      "priority": 17
+      "probability": 0.2187,
+      "impact": 6.2,
+      "riskScore": 1.3558,
+      "staticRank": 15,
+      "predictedFailure": 0.1924,
+      "mlRiskScore": 1.1932,
+      "priority": 22
     },
     {
       "id": "PW-28",
       "factors": {
-        "region": "Europa",
-        "envio": "MismoDia",
+        "region": "Asia",
+        "envio": "Express",
+        "cliente": "Invitado",
+        "pago": "PayPal",
+        "peso": "Medio"
+      },
+      "probability": 0.2021,
+      "impact": 6.0,
+      "riskScore": 1.2123,
+      "staticRank": 20,
+      "predictedFailure": 0.16,
+      "mlRiskScore": 0.9597,
+      "priority": 23
+    },
+    {
+      "id": "PW-08",
+      "factors": {
+        "region": "Norteamerica",
+        "envio": "RecogidaTienda",
         "cliente": "Nuevo",
         "pago": "Transferencia",
         "peso": "Medio"
       },
-      "probability": 0.219,
-      "impact": 6.6,
-      "riskScore": 1.4456,
-      "staticRank": 14,
-      "predictedFailure": 0.2554,
-      "mlRiskScore": 1.6856,
-      "priority": 18
+      "probability": 0.1681,
+      "impact": 5.6,
+      "riskScore": 0.9413,
+      "staticRank": 25,
+      "predictedFailure": 0.168,
+      "mlRiskScore": 0.9407,
+      "priority": 24
     },
     {
-      "id": "PW-23",
+      "id": "PW-20",
+      "factors": {
+        "region": "Oceania",
+        "envio": "Estandar",
+        "cliente": "Mayorista",
+        "pago": "TarjetaCredito",
+        "peso": "Medio"
+      },
+      "probability": 0.1418,
+      "impact": 6.4,
+      "riskScore": 0.9077,
+      "staticRank": 27,
+      "predictedFailure": 0.1329,
+      "mlRiskScore": 0.8503,
+      "priority": 25
+    },
+    {
+      "id": "PW-07",
+      "factors": {
+        "region": "Oceania",
+        "envio": "Express",
+        "cliente": "VIP",
+        "pago": "TarjetaDebito",
+        "peso": "Pesado"
+      },
+      "probability": 0.1768,
+      "impact": 7.2,
+      "riskScore": 1.2727,
+      "staticRank": 18,
+      "predictedFailure": 0.1116,
+      "mlRiskScore": 0.8037,
+      "priority": 26
+    },
+    {
+      "id": "PW-13",
+      "factors": {
+        "region": "Norteamerica",
+        "envio": "Estandar",
+        "cliente": "VIP",
+        "pago": "PayPal",
+        "peso": "Ligero"
+      },
+      "probability": 0.1238,
+      "impact": 6.8,
+      "riskScore": 0.8421,
+      "staticRank": 29,
+      "predictedFailure": 0.1057,
+      "mlRiskScore": 0.7186,
+      "priority": 27
+    },
+    {
+      "id": "PW-02",
       "factors": {
         "region": "Europa",
         "envio": "Estandar",
-        "cliente": "Mayorista",
-        "pago": "PayPal",
-        "peso": "Pesado"
+        "cliente": "Recurrente",
+        "pago": "TarjetaDebito",
+        "peso": "Ligero"
       },
-      "probability": 0.2105,
-      "impact": 7.2,
-      "riskScore": 1.5159,
-      "staticRank": 11,
-      "predictedFailure": 0.233,
-      "mlRiskScore": 1.6776,
-      "priority": 19
+      "probability": 0.1054,
+      "impact": 6.4,
+      "riskScore": 0.6745,
+      "staticRank": 30,
+      "predictedFailure": 0.1044,
+      "mlRiskScore": 0.6684,
+      "priority": 28
+    },
+    {
+      "id": "PW-11",
+      "factors": {
+        "region": "Asia",
+        "envio": "RecogidaTienda",
+        "cliente": "VIP",
+        "pago": "TarjetaCredito",
+        "peso": "Ligero"
+      },
+      "probability": 0.1326,
+      "impact": 6.6,
+      "riskScore": 0.8751,
+      "staticRank": 28,
+      "predictedFailure": 0.0675,
+      "mlRiskScore": 0.4457,
+      "priority": 29
     },
     {
       "id": "PW-19",
       "factors": {
         "region": "Europa",
         "envio": "Express",
-        "cliente": "Mayorista",
-        "pago": "Transferencia",
-        "peso": "Pesado"
-      },
-      "probability": 0.2348,
-      "impact": 7.2,
-      "riskScore": 1.6905,
-      "staticRank": 4,
-      "predictedFailure": 0.2143,
-      "mlRiskScore": 1.543,
-      "priority": 20
-    },
-    {
-      "id": "PW-17",
-      "factors": {
-        "region": "Europa",
-        "envio": "RecogidaTienda",
-        "cliente": "Recurrente",
-        "pago": "Cripto",
-        "peso": "Ligero"
-      },
-      "probability": 0.1967,
-      "impact": 5.2,
-      "riskScore": 1.0227,
-      "staticRank": 26,
-      "predictedFailure": 0.2778,
-      "mlRiskScore": 1.4446,
-      "priority": 21
-    },
-    {
-      "id": "PW-05",
-      "factors": {
-        "region": "Norteamerica",
-        "envio": "Estandar",
-        "cliente": "Recurrente",
-        "pago": "TarjetaCredito",
-        "peso": "Pesado"
-      },
-      "probability": 0.151,
-      "impact": 7.2,
-      "riskScore": 1.0868,
-      "staticRank": 23,
-      "predictedFailure": 0.1744,
-      "mlRiskScore": 1.2557,
-      "priority": 22
-    },
-    {
-      "id": "PW-21",
-      "factors": {
-        "region": "Latinoamerica",
-        "envio": "Estandar",
-        "cliente": "VIP",
-        "pago": "Transferencia",
-        "peso": "Medio"
-      },
-      "probability": 0.1681,
-      "impact": 6.2,
-      "riskScore": 1.0422,
-      "staticRank": 25,
-      "predictedFailure": 0.1885,
-      "mlRiskScore": 1.1687,
-      "priority": 23
-    },
-    {
-      "id": "PW-15",
-      "factors": {
-        "region": "Asia",
-        "envio": "RecogidaTienda",
-        "cliente": "Mayorista",
-        "pago": "TarjetaDebito",
-        "peso": "Medio"
-      },
-      "probability": 0.1679,
-      "impact": 6.4,
-      "riskScore": 1.0746,
-      "staticRank": 24,
-      "predictedFailure": 0.1786,
-      "mlRiskScore": 1.143,
-      "priority": 24
-    },
-    {
-      "id": "PW-25",
-      "factors": {
-        "region": "Asia",
-        "envio": "Express",
         "cliente": "Nuevo",
-        "pago": "PayPal",
-        "peso": "Pesado"
-      },
-      "probability": 0.2265,
-      "impact": 7,
-      "riskScore": 1.5853,
-      "staticRank": 7,
-      "predictedFailure": 0.136,
-      "mlRiskScore": 0.952,
-      "priority": 25
-    },
-    {
-      "id": "PW-07",
-      "factors": {
-        "region": "Norteamerica",
-        "envio": "RecogidaTienda",
-        "cliente": "Nuevo",
-        "pago": "Transferencia",
-        "peso": "Ligero"
-      },
-      "probability": 0.1596,
-      "impact": 5.4,
-      "riskScore": 0.8619,
-      "staticRank": 27,
-      "predictedFailure": 0.1527,
-      "mlRiskScore": 0.8246,
-      "priority": 26
-    },
-    {
-      "id": "PW-03",
-      "factors": {
-        "region": "Oceania",
-        "envio": "Express",
-        "cliente": "Recurrente",
-        "pago": "PayPal",
-        "peso": "Ligero"
-      },
-      "probability": 0.1329,
-      "impact": 5.8,
-      "riskScore": 0.7707,
-      "staticRank": 28,
-      "predictedFailure": 0.1145,
-      "mlRiskScore": 0.6641,
-      "priority": 27
-    },
-    {
-      "id": "PW-09",
-      "factors": {
-        "region": "Europa",
-        "envio": "Express",
-        "cliente": "Invitado",
-        "pago": "TarjetaCredito",
-        "peso": "Medio"
-      },
-      "probability": 0.1768,
-      "impact": 6.6,
-      "riskScore": 1.1667,
-      "staticRank": 21,
-      "predictedFailure": 0.0953,
-      "mlRiskScore": 0.629,
-      "priority": 28
-    },
-    {
-      "id": "PW-08",
-      "factors": {
-        "region": "Oceania",
-        "envio": "Estandar",
-        "cliente": "Nuevo",
-        "pago": "TarjetaDebito",
-        "peso": "Medio"
-      },
-      "probability": 0.1327,
-      "impact": 5.8,
-      "riskScore": 0.7696,
-      "staticRank": 29,
-      "predictedFailure": 0.1067,
-      "mlRiskScore": 0.6189,
-      "priority": 29
-    },
-    {
-      "id": "PW-18",
-      "factors": {
-        "region": "Oceania",
-        "envio": "RecogidaTienda",
-        "cliente": "VIP",
         "pago": "TarjetaCredito",
         "peso": "Ligero"
       },
-      "probability": 0.1145,
-      "impact": 6,
-      "riskScore": 0.6871,
-      "staticRank": 30,
-      "predictedFailure": 0.072,
-      "mlRiskScore": 0.432,
+      "probability": 0.1505,
+      "impact": 7.0,
+      "riskScore": 1.0534,
+      "staticRank": 22,
+      "predictedFailure": 0.0469,
+      "mlRiskScore": 0.3281,
       "priority": 30
     }
   ]

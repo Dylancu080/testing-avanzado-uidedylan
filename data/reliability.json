@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T20:34:15.185Z",
-  "dataSource": "Historial de fallos SINTÉTICO (proceso de Poisson no homogéneo con semilla)",
+  "generatedAt": "2026-12-14T21:13:08.744505+00:00",
+  "dataSource": "Historial de fallos SINTÉTICO",
   "testingHours": 200,
   "horizonHours": 24,
   "thresholds": {
@@ -11,232 +11,232 @@
   "modules": [
     {
       "module": "Auth",
-      "file": "src/hybrid-framework/services/AuthService.js",
+      "file": "AuthService.js",
       "cyclomaticComplexity": 9,
       "usageWeight": 0.3,
       "observedFailures": 23,
       "logarithmic": {
-        "lambda0": 0.3033,
-        "theta": 0.072,
+        "lambda0": 0.303,
+        "theta": 0.0719,
         "rmse": 0.966
       },
       "nhpp": {
-        "a": 27.189,
-        "b": 0.0092,
+        "a": 27.212,
+        "b": 0.00919,
         "rmse": 0.937
       },
       "hybrid": {
         "weightLogarithmic": 0.484,
         "weightNhpp": 0.516,
         "complexityFactor": 1.05,
-        "residualFailuresNhpp": 4.53,
-        "expectedFailuresNext100h": 4.37,
+        "residualFailuresNhpp": 4.55,
+        "expectedFailuresNext100h": 4.38,
         "mtbfHours": 16.6,
-        "reliability24h": 0.2653,
+        "reliability24h": 0.2647,
         "release": "ROJO"
       },
       "backtest": {
         "holdoutWeeks": 4,
-        "logarithmicErrorPct": 7.57,
-        "nhppErrorPct": 4.56
+        "logarithmicErrorPct": 7.55,
+        "nhppErrorPct": 4.6
       },
       "curve": [
         {
-          "t": 10,
-          "observed": 4,
-          "logarithmic": 2.744,
-          "nhpp": 2.391
+          "t": 10.0,
+          "observed": 4.0,
+          "logarithmic": 2.741,
+          "nhpp": 2.389
         },
         {
-          "t": 20,
-          "observed": 5,
-          "logarithmic": 5.034,
-          "nhpp": 4.571
+          "t": 20.0,
+          "observed": 5.0,
+          "logarithmic": 5.03,
+          "nhpp": 4.568
         },
         {
-          "t": 30,
-          "observed": 7,
-          "logarithmic": 7,
-          "nhpp": 6.56
+          "t": 30.0,
+          "observed": 7.0,
+          "logarithmic": 6.995,
+          "nhpp": 6.556
         },
         {
-          "t": 40,
-          "observed": 9,
-          "logarithmic": 8.721,
-          "nhpp": 8.374
+          "t": 40.0,
+          "observed": 9.0,
+          "logarithmic": 8.717,
+          "nhpp": 8.37
         },
         {
-          "t": 50,
-          "observed": 10,
-          "logarithmic": 10.253,
-          "nhpp": 10.029
+          "t": 50.0,
+          "observed": 10.0,
+          "logarithmic": 10.249,
+          "nhpp": 10.024
         },
         {
-          "t": 60,
-          "observed": 11,
-          "logarithmic": 11.633,
-          "nhpp": 11.538
+          "t": 60.0,
+          "observed": 11.0,
+          "logarithmic": 11.629,
+          "nhpp": 11.533
         },
         {
-          "t": 70,
-          "observed": 12,
-          "logarithmic": 12.888,
-          "nhpp": 12.914
+          "t": 70.0,
+          "observed": 12.0,
+          "logarithmic": 12.884,
+          "nhpp": 12.909
         },
         {
-          "t": 80,
-          "observed": 12,
-          "logarithmic": 14.039,
-          "nhpp": 14.169
+          "t": 80.0,
+          "observed": 12.0,
+          "logarithmic": 14.036,
+          "nhpp": 14.165
         },
         {
-          "t": 90,
-          "observed": 15,
-          "logarithmic": 15.102,
-          "nhpp": 15.314
+          "t": 90.0,
+          "observed": 15.0,
+          "logarithmic": 15.099,
+          "nhpp": 15.31
         },
         {
-          "t": 100,
-          "observed": 17,
-          "logarithmic": 16.089,
-          "nhpp": 16.358
+          "t": 100.0,
+          "observed": 17.0,
+          "logarithmic": 16.087,
+          "nhpp": 16.355
         },
         {
-          "t": 110,
-          "observed": 17,
-          "logarithmic": 17.011,
-          "nhpp": 17.311
+          "t": 110.0,
+          "observed": 17.0,
+          "logarithmic": 17.009,
+          "nhpp": 17.308
         },
         {
-          "t": 120,
-          "observed": 18,
-          "logarithmic": 17.875,
-          "nhpp": 18.179
+          "t": 120.0,
+          "observed": 18.0,
+          "logarithmic": 17.874,
+          "nhpp": 18.178
         },
         {
-          "t": 130,
-          "observed": 21,
+          "t": 130.0,
+          "observed": 21.0,
           "logarithmic": 18.689,
           "nhpp": 18.971
         },
         {
-          "t": 140,
-          "observed": 21,
+          "t": 140.0,
+          "observed": 21.0,
           "logarithmic": 19.458,
           "nhpp": 19.694
         },
         {
-          "t": 150,
-          "observed": 21,
-          "logarithmic": 20.186,
-          "nhpp": 20.353
+          "t": 150.0,
+          "observed": 21.0,
+          "logarithmic": 20.187,
+          "nhpp": 20.354
         },
         {
-          "t": 160,
-          "observed": 21,
-          "logarithmic": 20.878,
-          "nhpp": 20.954
+          "t": 160.0,
+          "observed": 21.0,
+          "logarithmic": 20.88,
+          "nhpp": 20.956
         },
         {
-          "t": 170,
-          "observed": 21,
-          "logarithmic": 21.538,
-          "nhpp": 21.502
+          "t": 170.0,
+          "observed": 21.0,
+          "logarithmic": 21.54,
+          "nhpp": 21.506
         },
         {
-          "t": 180,
-          "observed": 21,
-          "logarithmic": 22.167,
-          "nhpp": 22.002
+          "t": 180.0,
+          "observed": 21.0,
+          "logarithmic": 22.17,
+          "nhpp": 22.007
         },
         {
-          "t": 190,
-          "observed": 22,
-          "logarithmic": 22.769,
-          "nhpp": 22.458
+          "t": 190.0,
+          "observed": 22.0,
+          "logarithmic": 22.773,
+          "nhpp": 22.464
         },
         {
-          "t": 200,
-          "observed": 23,
-          "logarithmic": 23.346,
-          "nhpp": 22.874
+          "t": 200.0,
+          "observed": 23.0,
+          "logarithmic": 23.35,
+          "nhpp": 22.88
         },
         {
-          "t": 210,
+          "t": 210.0,
           "observed": null,
-          "logarithmic": 23.9,
-          "nhpp": 23.254
+          "logarithmic": 23.905,
+          "nhpp": 23.261
         },
         {
-          "t": 220,
+          "t": 220.0,
           "observed": null,
-          "logarithmic": 24.433,
-          "nhpp": 23.6
+          "logarithmic": 24.438,
+          "nhpp": 23.608
         },
         {
-          "t": 230,
+          "t": 230.0,
           "observed": null,
-          "logarithmic": 24.947,
-          "nhpp": 23.915
+          "logarithmic": 24.952,
+          "nhpp": 23.924
         },
         {
-          "t": 240,
+          "t": 240.0,
           "observed": null,
-          "logarithmic": 25.441,
-          "nhpp": 24.203
+          "logarithmic": 25.447,
+          "nhpp": 24.213
         },
         {
-          "t": 250,
+          "t": 250.0,
           "observed": null,
-          "logarithmic": 25.919,
-          "nhpp": 24.466
+          "logarithmic": 25.926,
+          "nhpp": 24.476
         },
         {
-          "t": 260,
+          "t": 260.0,
           "observed": null,
-          "logarithmic": 26.381,
-          "nhpp": 24.705
+          "logarithmic": 26.388,
+          "nhpp": 24.716
         },
         {
-          "t": 270,
+          "t": 270.0,
           "observed": null,
-          "logarithmic": 26.829,
-          "nhpp": 24.924
+          "logarithmic": 26.836,
+          "nhpp": 24.935
         },
         {
-          "t": 280,
+          "t": 280.0,
           "observed": null,
-          "logarithmic": 27.262,
-          "nhpp": 25.123
+          "logarithmic": 27.27,
+          "nhpp": 25.135
         },
         {
-          "t": 290,
+          "t": 290.0,
           "observed": null,
-          "logarithmic": 27.682,
-          "nhpp": 25.304
+          "logarithmic": 27.69,
+          "nhpp": 25.317
         },
         {
-          "t": 300,
+          "t": 300.0,
           "observed": null,
-          "logarithmic": 28.09,
-          "nhpp": 25.47
+          "logarithmic": 28.098,
+          "nhpp": 25.484
         }
       ]
     },
     {
       "module": "Checkout",
-      "file": "src/hybrid-framework/services/CheckoutService.js",
+      "file": "CheckoutService.js",
       "cyclomaticComplexity": 7,
       "usageWeight": 0.35,
       "observedFailures": 27,
       "logarithmic": {
-        "lambda0": 0.707,
-        "theta": 0.102,
+        "lambda0": 0.708,
+        "theta": 0.1021,
         "rmse": 0.949
       },
       "nhpp": {
-        "a": 27.253,
-        "b": 0.01521,
+        "a": 27.244,
+        "b": 0.01522,
         "rmse": 1.35
       },
       "hybrid": {
@@ -246,211 +246,211 @@
         "residualFailuresNhpp": 1.28,
         "expectedFailuresNext100h": 3.62,
         "mtbfHours": 19.5,
-        "reliability24h": 0.3293,
+        "reliability24h": 0.3297,
         "release": "ROJO"
       },
       "backtest": {
         "holdoutWeeks": 4,
-        "logarithmicErrorPct": 0.26,
-        "nhppErrorPct": 6.78
+        "logarithmicErrorPct": 0.28,
+        "nhppErrorPct": 6.83
       },
       "curve": [
         {
-          "t": 10,
-          "observed": 6,
-          "logarithmic": 5.323,
-          "nhpp": 3.844
+          "t": 10.0,
+          "observed": 6.0,
+          "logarithmic": 5.328,
+          "nhpp": 3.847
         },
         {
-          "t": 20,
-          "observed": 9,
-          "logarithmic": 8.754,
-          "nhpp": 7.146
+          "t": 20.0,
+          "observed": 9.0,
+          "logarithmic": 8.76,
+          "nhpp": 7.15
         },
         {
-          "t": 30,
-          "observed": 13,
-          "logarithmic": 11.291,
-          "nhpp": 9.983
+          "t": 30.0,
+          "observed": 13.0,
+          "logarithmic": 11.296,
+          "nhpp": 9.987
         },
         {
-          "t": 40,
-          "observed": 14,
-          "logarithmic": 13.304,
-          "nhpp": 12.419
+          "t": 40.0,
+          "observed": 14.0,
+          "logarithmic": 13.309,
+          "nhpp": 12.424
         },
         {
-          "t": 50,
-          "observed": 14,
-          "logarithmic": 14.974,
-          "nhpp": 14.511
+          "t": 50.0,
+          "observed": 14.0,
+          "logarithmic": 14.978,
+          "nhpp": 14.516
         },
         {
-          "t": 60,
-          "observed": 16,
-          "logarithmic": 16.4,
-          "nhpp": 16.309
+          "t": 60.0,
+          "observed": 16.0,
+          "logarithmic": 16.403,
+          "nhpp": 16.313
         },
         {
-          "t": 70,
-          "observed": 16,
-          "logarithmic": 17.645,
-          "nhpp": 17.852
+          "t": 70.0,
+          "observed": 16.0,
+          "logarithmic": 17.648,
+          "nhpp": 17.857
         },
         {
-          "t": 80,
-          "observed": 17,
-          "logarithmic": 18.749,
-          "nhpp": 19.179
+          "t": 80.0,
+          "observed": 17.0,
+          "logarithmic": 18.751,
+          "nhpp": 19.182
         },
         {
-          "t": 90,
-          "observed": 18,
-          "logarithmic": 19.742,
-          "nhpp": 20.318
+          "t": 90.0,
+          "observed": 18.0,
+          "logarithmic": 19.743,
+          "nhpp": 20.32
         },
         {
-          "t": 100,
-          "observed": 21,
-          "logarithmic": 20.643,
-          "nhpp": 21.296
+          "t": 100.0,
+          "observed": 21.0,
+          "logarithmic": 20.644,
+          "nhpp": 21.298
         },
         {
-          "t": 110,
-          "observed": 23,
-          "logarithmic": 21.468,
-          "nhpp": 22.136
+          "t": 110.0,
+          "observed": 23.0,
+          "logarithmic": 21.469,
+          "nhpp": 22.137
         },
         {
-          "t": 120,
-          "observed": 23,
+          "t": 120.0,
+          "observed": 23.0,
           "logarithmic": 22.229,
           "nhpp": 22.858
         },
         {
-          "t": 130,
-          "observed": 23,
-          "logarithmic": 22.936,
+          "t": 130.0,
+          "observed": 23.0,
+          "logarithmic": 22.935,
           "nhpp": 23.478
         },
         {
-          "t": 140,
-          "observed": 24,
-          "logarithmic": 23.595,
-          "nhpp": 24.011
+          "t": 140.0,
+          "observed": 24.0,
+          "logarithmic": 23.594,
+          "nhpp": 24.009
         },
         {
-          "t": 150,
-          "observed": 25,
-          "logarithmic": 24.212,
-          "nhpp": 24.468
+          "t": 150.0,
+          "observed": 25.0,
+          "logarithmic": 24.21,
+          "nhpp": 24.466
         },
         {
-          "t": 160,
-          "observed": 25,
-          "logarithmic": 24.793,
-          "nhpp": 24.861
+          "t": 160.0,
+          "observed": 25.0,
+          "logarithmic": 24.791,
+          "nhpp": 24.858
         },
         {
-          "t": 170,
-          "observed": 25,
-          "logarithmic": 25.341,
-          "nhpp": 25.198
+          "t": 170.0,
+          "observed": 25.0,
+          "logarithmic": 25.339,
+          "nhpp": 25.195
         },
         {
-          "t": 180,
-          "observed": 26,
-          "logarithmic": 25.86,
-          "nhpp": 25.488
+          "t": 180.0,
+          "observed": 26.0,
+          "logarithmic": 25.857,
+          "nhpp": 25.484
         },
         {
-          "t": 190,
-          "observed": 26,
-          "logarithmic": 26.353,
-          "nhpp": 25.737
+          "t": 190.0,
+          "observed": 26.0,
+          "logarithmic": 26.35,
+          "nhpp": 25.733
         },
         {
-          "t": 200,
-          "observed": 27,
-          "logarithmic": 26.823,
-          "nhpp": 25.951
+          "t": 200.0,
+          "observed": 27.0,
+          "logarithmic": 26.819,
+          "nhpp": 25.946
         },
         {
-          "t": 210,
+          "t": 210.0,
           "observed": null,
-          "logarithmic": 27.271,
-          "nhpp": 26.135
+          "logarithmic": 27.267,
+          "nhpp": 26.129
         },
         {
-          "t": 220,
+          "t": 220.0,
           "observed": null,
-          "logarithmic": 27.699,
-          "nhpp": 26.292
+          "logarithmic": 27.695,
+          "nhpp": 26.287
         },
         {
-          "t": 230,
+          "t": 230.0,
           "observed": null,
-          "logarithmic": 28.11,
-          "nhpp": 26.428
+          "logarithmic": 28.105,
+          "nhpp": 26.422
         },
         {
-          "t": 240,
+          "t": 240.0,
           "observed": null,
-          "logarithmic": 28.504,
-          "nhpp": 26.544
+          "logarithmic": 28.499,
+          "nhpp": 26.538
         },
         {
-          "t": 250,
+          "t": 250.0,
           "observed": null,
-          "logarithmic": 28.883,
-          "nhpp": 26.644
+          "logarithmic": 28.877,
+          "nhpp": 26.638
         },
         {
-          "t": 260,
+          "t": 260.0,
           "observed": null,
-          "logarithmic": 29.247,
-          "nhpp": 26.73
+          "logarithmic": 29.242,
+          "nhpp": 26.723
         },
         {
-          "t": 270,
+          "t": 270.0,
           "observed": null,
-          "logarithmic": 29.599,
-          "nhpp": 26.804
+          "logarithmic": 29.593,
+          "nhpp": 26.797
         },
         {
-          "t": 280,
+          "t": 280.0,
           "observed": null,
-          "logarithmic": 29.938,
-          "nhpp": 26.867
+          "logarithmic": 29.932,
+          "nhpp": 26.86
         },
         {
-          "t": 290,
+          "t": 290.0,
           "observed": null,
-          "logarithmic": 30.267,
-          "nhpp": 26.922
+          "logarithmic": 30.26,
+          "nhpp": 26.914
         },
         {
-          "t": 300,
+          "t": 300.0,
           "observed": null,
-          "logarithmic": 30.584,
-          "nhpp": 26.969
+          "logarithmic": 30.577,
+          "nhpp": 26.961
         }
       ]
     },
     {
       "module": "BusquedaBinaria",
-      "file": "src/binary-search/busquedaBinaria.js",
+      "file": "#busquedaBinaria",
       "cyclomaticComplexity": 9,
       "usageWeight": 0.15,
       "observedFailures": 26,
       "logarithmic": {
-        "lambda0": 3.9437,
+        "lambda0": 3.9472,
         "theta": 0.1787,
         "rmse": 1.246
       },
       "nhpp": {
-        "a": 25.745,
-        "b": 0.03681,
+        "a": 25.741,
+        "b": 0.03686,
         "rmse": 0.679
       },
       "hybrid": {
@@ -459,211 +459,211 @@
         "complexityFactor": 1.05,
         "residualFailuresNhpp": 0.02,
         "expectedFailuresNext100h": 0.36,
-        "mtbfHours": 232.2,
-        "reliability24h": 0.9062,
+        "mtbfHours": 232.4,
+        "reliability24h": 0.9063,
         "release": "VERDE"
       },
       "backtest": {
         "holdoutWeeks": 4,
         "logarithmicErrorPct": 10.53,
-        "nhppErrorPct": 1.74
+        "nhppErrorPct": 1.73
       },
       "curve": [
         {
-          "t": 10,
-          "observed": 9,
-          "logarithmic": 11.67,
-          "nhpp": 7.929
+          "t": 10.0,
+          "observed": 9.0,
+          "logarithmic": 11.673,
+          "nhpp": 7.936
         },
         {
-          "t": 20,
-          "observed": 15,
-          "logarithmic": 15.19,
-          "nhpp": 13.416
+          "t": 20.0,
+          "observed": 15.0,
+          "logarithmic": 15.192,
+          "nhpp": 13.426
         },
         {
-          "t": 30,
-          "observed": 16,
-          "logarithmic": 17.334,
-          "nhpp": 17.213
+          "t": 30.0,
+          "observed": 16.0,
+          "logarithmic": 17.336,
+          "nhpp": 17.223
         },
         {
-          "t": 40,
-          "observed": 19,
-          "logarithmic": 18.881,
-          "nhpp": 19.841
+          "t": 40.0,
+          "observed": 19.0,
+          "logarithmic": 18.882,
+          "nhpp": 19.849
         },
         {
-          "t": 50,
-          "observed": 22,
-          "logarithmic": 20.091,
-          "nhpp": 21.659
+          "t": 50.0,
+          "observed": 22.0,
+          "logarithmic": 20.092,
+          "nhpp": 21.666
         },
         {
-          "t": 60,
-          "observed": 23,
+          "t": 60.0,
+          "observed": 23.0,
           "logarithmic": 21.086,
-          "nhpp": 22.918
+          "nhpp": 22.922
         },
         {
-          "t": 70,
-          "observed": 24,
+          "t": 70.0,
+          "observed": 24.0,
           "logarithmic": 21.93,
-          "nhpp": 23.789
+          "nhpp": 23.791
         },
         {
-          "t": 80,
-          "observed": 24,
-          "logarithmic": 22.663,
-          "nhpp": 24.391
+          "t": 80.0,
+          "observed": 24.0,
+          "logarithmic": 22.664,
+          "nhpp": 24.393
         },
         {
-          "t": 90,
-          "observed": 24,
+          "t": 90.0,
+          "observed": 24.0,
           "logarithmic": 23.312,
           "nhpp": 24.808
         },
         {
-          "t": 100,
-          "observed": 24,
+          "t": 100.0,
+          "observed": 24.0,
           "logarithmic": 23.893,
-          "nhpp": 25.097
+          "nhpp": 25.096
         },
         {
-          "t": 110,
-          "observed": 25,
+          "t": 110.0,
+          "observed": 25.0,
           "logarithmic": 24.419,
-          "nhpp": 25.297
+          "nhpp": 25.295
         },
         {
-          "t": 120,
-          "observed": 25,
+          "t": 120.0,
+          "observed": 25.0,
           "logarithmic": 24.9,
-          "nhpp": 25.435
+          "nhpp": 25.432
         },
         {
-          "t": 130,
-          "observed": 26,
-          "logarithmic": 25.343,
-          "nhpp": 25.53
+          "t": 130.0,
+          "observed": 26.0,
+          "logarithmic": 25.342,
+          "nhpp": 25.528
         },
         {
-          "t": 140,
-          "observed": 26,
+          "t": 140.0,
+          "observed": 26.0,
           "logarithmic": 25.753,
-          "nhpp": 25.597
+          "nhpp": 25.593
         },
         {
-          "t": 150,
-          "observed": 26,
-          "logarithmic": 26.136,
-          "nhpp": 25.642
+          "t": 150.0,
+          "observed": 26.0,
+          "logarithmic": 26.135,
+          "nhpp": 25.639
         },
         {
-          "t": 160,
-          "observed": 26,
+          "t": 160.0,
+          "observed": 26.0,
           "logarithmic": 26.493,
-          "nhpp": 25.674
+          "nhpp": 25.67
         },
         {
-          "t": 170,
-          "observed": 26,
-          "logarithmic": 26.83,
-          "nhpp": 25.696
+          "t": 170.0,
+          "observed": 26.0,
+          "logarithmic": 26.829,
+          "nhpp": 25.692
         },
         {
-          "t": 180,
-          "observed": 26,
-          "logarithmic": 27.147,
-          "nhpp": 25.711
+          "t": 180.0,
+          "observed": 26.0,
+          "logarithmic": 27.146,
+          "nhpp": 25.707
         },
         {
-          "t": 190,
-          "observed": 26,
-          "logarithmic": 27.447,
-          "nhpp": 25.722
+          "t": 190.0,
+          "observed": 26.0,
+          "logarithmic": 27.446,
+          "nhpp": 25.718
         },
         {
-          "t": 200,
-          "observed": 26,
-          "logarithmic": 27.732,
-          "nhpp": 25.729
+          "t": 200.0,
+          "observed": 26.0,
+          "logarithmic": 27.731,
+          "nhpp": 25.725
         },
         {
-          "t": 210,
+          "t": 210.0,
           "observed": null,
-          "logarithmic": 28.004,
-          "nhpp": 25.734
+          "logarithmic": 28.003,
+          "nhpp": 25.73
         },
         {
-          "t": 220,
+          "t": 220.0,
           "observed": null,
-          "logarithmic": 28.262,
-          "nhpp": 25.738
+          "logarithmic": 28.261,
+          "nhpp": 25.733
         },
         {
-          "t": 230,
+          "t": 230.0,
           "observed": null,
-          "logarithmic": 28.509,
+          "logarithmic": 28.508,
+          "nhpp": 25.736
+        },
+        {
+          "t": 240.0,
+          "observed": null,
+          "logarithmic": 28.745,
+          "nhpp": 25.737
+        },
+        {
+          "t": 250.0,
+          "observed": null,
+          "logarithmic": 28.972,
+          "nhpp": 25.739
+        },
+        {
+          "t": 260.0,
+          "observed": null,
+          "logarithmic": 29.19,
+          "nhpp": 25.739
+        },
+        {
+          "t": 270.0,
+          "observed": null,
+          "logarithmic": 29.4,
           "nhpp": 25.74
         },
         {
-          "t": 240,
+          "t": 280.0,
           "observed": null,
-          "logarithmic": 28.746,
-          "nhpp": 25.742
+          "logarithmic": 29.603,
+          "nhpp": 25.74
         },
         {
-          "t": 250,
+          "t": 290.0,
           "observed": null,
-          "logarithmic": 28.973,
-          "nhpp": 25.743
+          "logarithmic": 29.798,
+          "nhpp": 25.741
         },
         {
-          "t": 260,
+          "t": 300.0,
           "observed": null,
-          "logarithmic": 29.192,
-          "nhpp": 25.744
-        },
-        {
-          "t": 270,
-          "observed": null,
-          "logarithmic": 29.402,
-          "nhpp": 25.744
-        },
-        {
-          "t": 280,
-          "observed": null,
-          "logarithmic": 29.604,
-          "nhpp": 25.745
-        },
-        {
-          "t": 290,
-          "observed": null,
-          "logarithmic": 29.8,
-          "nhpp": 25.745
-        },
-        {
-          "t": 300,
-          "observed": null,
-          "logarithmic": 29.988,
-          "nhpp": 25.745
+          "logarithmic": 29.987,
+          "nhpp": 25.741
         }
       ]
     },
     {
       "module": "Pagos",
-      "file": "src/hybrid-framework/services/PaymentGateway.js",
+      "file": "PaymentGateway.js",
       "cyclomaticComplexity": 5,
       "usageWeight": 0.2,
       "observedFailures": 18,
       "logarithmic": {
-        "lambda0": 0.1498,
+        "lambda0": 0.1497,
         "theta": 0.0432,
         "rmse": 0.987
       },
       "nhpp": {
-        "a": 32.689,
+        "a": 32.657,
         "b": 0.00439,
         "rmse": 0.975
       },
@@ -671,197 +671,197 @@
         "weightLogarithmic": 0.494,
         "weightNhpp": 0.506,
         "complexityFactor": 0.917,
-        "residualFailuresNhpp": 12.47,
-        "expectedFailuresNext100h": 4,
+        "residualFailuresNhpp": 12.44,
+        "expectedFailuresNext100h": 4.0,
         "mtbfHours": 21.8,
-        "reliability24h": 0.3457,
+        "reliability24h": 0.3458,
         "release": "ROJO"
       },
       "backtest": {
         "holdoutWeeks": 4,
-        "logarithmicErrorPct": 12.51,
-        "nhppErrorPct": 11.92
+        "logarithmicErrorPct": 12.53,
+        "nhppErrorPct": 11.93
       },
       "curve": [
         {
-          "t": 10,
-          "observed": 2,
+          "t": 10.0,
+          "observed": 2.0,
           "logarithmic": 1.451,
           "nhpp": 1.403
         },
         {
-          "t": 20,
-          "observed": 4,
+          "t": 20.0,
+          "observed": 4.0,
           "logarithmic": 2.817,
-          "nhpp": 2.745
+          "nhpp": 2.746
         },
         {
-          "t": 30,
-          "observed": 5,
-          "logarithmic": 4.107,
-          "nhpp": 4.03
+          "t": 30.0,
+          "observed": 5.0,
+          "logarithmic": 4.106,
+          "nhpp": 4.031
         },
         {
-          "t": 40,
-          "observed": 6,
-          "logarithmic": 5.329,
-          "nhpp": 5.259
+          "t": 40.0,
+          "observed": 6.0,
+          "logarithmic": 5.328,
+          "nhpp": 5.261
         },
         {
-          "t": 50,
-          "observed": 6,
-          "logarithmic": 6.489,
-          "nhpp": 6.436
+          "t": 50.0,
+          "observed": 6.0,
+          "logarithmic": 6.488,
+          "nhpp": 6.438
         },
         {
-          "t": 60,
-          "observed": 6,
-          "logarithmic": 7.594,
-          "nhpp": 7.563
+          "t": 60.0,
+          "observed": 6.0,
+          "logarithmic": 7.593,
+          "nhpp": 7.564
         },
         {
-          "t": 70,
-          "observed": 7,
-          "logarithmic": 8.648,
-          "nhpp": 8.641
+          "t": 70.0,
+          "observed": 7.0,
+          "logarithmic": 8.647,
+          "nhpp": 8.642
         },
         {
-          "t": 80,
-          "observed": 8,
-          "logarithmic": 9.657,
-          "nhpp": 9.672
+          "t": 80.0,
+          "observed": 8.0,
+          "logarithmic": 9.656,
+          "nhpp": 9.674
         },
         {
-          "t": 90,
-          "observed": 10,
-          "logarithmic": 10.624,
-          "nhpp": 10.66
+          "t": 90.0,
+          "observed": 10.0,
+          "logarithmic": 10.623,
+          "nhpp": 10.661
         },
         {
-          "t": 100,
-          "observed": 13,
+          "t": 100.0,
+          "observed": 13.0,
           "logarithmic": 11.551,
-          "nhpp": 11.605
+          "nhpp": 11.606
         },
         {
-          "t": 110,
-          "observed": 14,
+          "t": 110.0,
+          "observed": 14.0,
           "logarithmic": 12.443,
-          "nhpp": 12.51
+          "nhpp": 12.511
         },
         {
-          "t": 120,
-          "observed": 14,
+          "t": 120.0,
+          "observed": 14.0,
           "logarithmic": 13.302,
-          "nhpp": 13.375
+          "nhpp": 13.376
         },
         {
-          "t": 130,
-          "observed": 14,
+          "t": 130.0,
+          "observed": 14.0,
           "logarithmic": 14.13,
-          "nhpp": 14.204
+          "nhpp": 14.205
         },
         {
-          "t": 140,
-          "observed": 15,
+          "t": 140.0,
+          "observed": 15.0,
           "logarithmic": 14.93,
           "nhpp": 14.997
         },
         {
-          "t": 150,
-          "observed": 16,
+          "t": 150.0,
+          "observed": 16.0,
           "logarithmic": 15.703,
           "nhpp": 15.756
         },
         {
-          "t": 160,
-          "observed": 17,
+          "t": 160.0,
+          "observed": 17.0,
           "logarithmic": 16.451,
-          "nhpp": 16.483
+          "nhpp": 16.482
         },
         {
-          "t": 170,
-          "observed": 18,
-          "logarithmic": 17.175,
-          "nhpp": 17.178
+          "t": 170.0,
+          "observed": 18.0,
+          "logarithmic": 17.176,
+          "nhpp": 17.177
         },
         {
-          "t": 180,
-          "observed": 18,
+          "t": 180.0,
+          "observed": 18.0,
           "logarithmic": 17.878,
-          "nhpp": 17.844
+          "nhpp": 17.842
         },
         {
-          "t": 190,
-          "observed": 18,
-          "logarithmic": 18.559,
-          "nhpp": 18.48
+          "t": 190.0,
+          "observed": 18.0,
+          "logarithmic": 18.56,
+          "nhpp": 18.479
         },
         {
-          "t": 200,
-          "observed": 18,
-          "logarithmic": 19.222,
-          "nhpp": 19.09
+          "t": 200.0,
+          "observed": 18.0,
+          "logarithmic": 19.223,
+          "nhpp": 19.088
         },
         {
-          "t": 210,
+          "t": 210.0,
           "observed": null,
-          "logarithmic": 19.866,
-          "nhpp": 19.674
+          "logarithmic": 19.867,
+          "nhpp": 19.671
         },
         {
-          "t": 220,
+          "t": 220.0,
           "observed": null,
-          "logarithmic": 20.492,
-          "nhpp": 20.232
+          "logarithmic": 20.494,
+          "nhpp": 20.229
         },
         {
-          "t": 230,
+          "t": 230.0,
           "observed": null,
-          "logarithmic": 21.102,
-          "nhpp": 20.766
+          "logarithmic": 21.104,
+          "nhpp": 20.763
         },
         {
-          "t": 240,
+          "t": 240.0,
           "observed": null,
-          "logarithmic": 21.696,
-          "nhpp": 21.278
+          "logarithmic": 21.698,
+          "nhpp": 21.274
         },
         {
-          "t": 250,
+          "t": 250.0,
           "observed": null,
-          "logarithmic": 22.276,
-          "nhpp": 21.768
+          "logarithmic": 22.278,
+          "nhpp": 21.763
         },
         {
-          "t": 260,
+          "t": 260.0,
           "observed": null,
-          "logarithmic": 22.841,
-          "nhpp": 22.236
+          "logarithmic": 22.844,
+          "nhpp": 22.231
         },
         {
-          "t": 270,
+          "t": 270.0,
           "observed": null,
-          "logarithmic": 23.393,
-          "nhpp": 22.685
+          "logarithmic": 23.396,
+          "nhpp": 22.679
         },
         {
-          "t": 280,
+          "t": 280.0,
           "observed": null,
-          "logarithmic": 23.932,
-          "nhpp": 23.114
+          "logarithmic": 23.935,
+          "nhpp": 23.107
         },
         {
-          "t": 290,
+          "t": 290.0,
           "observed": null,
-          "logarithmic": 24.458,
-          "nhpp": 23.525
+          "logarithmic": 24.462,
+          "nhpp": 23.518
         },
         {
-          "t": 300,
+          "t": 300.0,
           "observed": null,
-          "logarithmic": 24.973,
-          "nhpp": 23.918
+          "logarithmic": 24.977,
+          "nhpp": 23.91
         }
       ]
     }

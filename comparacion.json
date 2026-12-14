@@ -1,0 +1,958 @@
+{
+  "generatedAt": "2026-12-14T21:13:11.567861+00:00",
+  "synthetic": true,
+  "disclaimer": "Datos simulados: los resultados reflejan los supuestos del generador, no mediciones reales.",
+  "assumptions": [
+    "Muestras independientes",
+    "ANOVA y t suponen normalidad y varianzas homogéneas",
+    "El ROI se calcula con las horas de mantenimiento: su correlación es en parte estructural"
+  ],
+  "sprints": 24,
+  "metrics": {
+    "devHours": "Tiempo de desarrollo (h)",
+    "maintainability": "Mantenibilidad (0-100)",
+    "defectDetection": "Detección de defectos (%)",
+    "roi": "ROI a 6 meses (%)"
+  },
+  "descriptive": {
+    "TestCraft": {
+      "devHours": {
+        "mean": 28.67,
+        "variance": 22.34,
+        "sd": 4.73
+      },
+      "maintainability": {
+        "mean": 68.97,
+        "variance": 25.5,
+        "sd": 5.05
+      },
+      "defectDetection": {
+        "mean": 70.11,
+        "variance": 27.83,
+        "sd": 5.27
+      },
+      "roi": {
+        "mean": 88.77,
+        "variance": 371.06,
+        "sd": 19.26
+      },
+      "maintenanceHours": {
+        "mean": 13.19,
+        "variance": 6.02,
+        "sd": 2.45
+      }
+    },
+    "Jasmine": {
+      "devHours": {
+        "mean": 40.31,
+        "variance": 45.87,
+        "sd": 6.77
+      },
+      "maintainability": {
+        "mean": 83.17,
+        "variance": 20.67,
+        "sd": 4.55
+      },
+      "defectDetection": {
+        "mean": 79.82,
+        "variance": 23.71,
+        "sd": 4.87
+      },
+      "roi": {
+        "mean": 153.93,
+        "variance": 1305.14,
+        "sd": 36.13
+      },
+      "maintenanceHours": {
+        "mean": 9.96,
+        "variance": 1.92,
+        "sd": 1.39
+      }
+    },
+    "Selenium WebDriver": {
+      "devHours": {
+        "mean": 54.21,
+        "variance": 106.79,
+        "sd": 10.33
+      },
+      "maintainability": {
+        "mean": 57.97,
+        "variance": 84.89,
+        "sd": 9.21
+      },
+      "defectDetection": {
+        "mean": 82.99,
+        "variance": 23.12,
+        "sd": 4.81
+      },
+      "roi": {
+        "mean": 76.75,
+        "variance": 849.31,
+        "sd": 29.14
+      },
+      "maintenanceHours": {
+        "mean": 17.1,
+        "variance": 19.29,
+        "sd": 4.39
+      }
+    }
+  },
+  "hypothesis": [
+    {
+      "metric": "devHours",
+      "label": "Tiempo de desarrollo (h)",
+      "nullHypothesis": "Las medias de las tres herramientas son iguales",
+      "anova": {
+        "F": 67.301,
+        "dfBetween": 2,
+        "dfWithin": 69,
+        "p": 6.128516286513267e-17,
+        "pText": "< 0.0001",
+        "etaSquared": 0.661,
+        "rejectH0": true
+      },
+      "tTests": [
+        {
+          "pair": "TestCraft vs Jasmine",
+          "t": -6.906,
+          "df": 46,
+          "p": 1.2627549178092983e-08,
+          "pText": "< 0.0001",
+          "pBonferroni": 3.788264753427895e-08,
+          "significant": true
+        },
+        {
+          "pair": "TestCraft vs Selenium WebDriver",
+          "t": -11.014,
+          "df": 46,
+          "p": 1.7290985515985816e-14,
+          "pText": "< 0.0001",
+          "pBonferroni": 5.1872956547957447e-14,
+          "significant": true
+        },
+        {
+          "pair": "Jasmine vs Selenium WebDriver",
+          "t": -5.513,
+          "df": 46,
+          "p": 1.5443060210601926e-06,
+          "pText": "< 0.0001",
+          "pBonferroni": 4.632918063180577e-06,
+          "significant": true
+        }
+      ]
+    },
+    {
+      "metric": "maintainability",
+      "label": "Mantenibilidad (0-100)",
+      "nullHypothesis": "Las medias de las tres herramientas son iguales",
+      "anova": {
+        "F": 87.693,
+        "dfBetween": 2,
+        "dfWithin": 69,
+        "p": 1.1263864603851265e-19,
+        "pText": "< 0.0001",
+        "etaSquared": 0.718,
+        "rejectH0": true
+      },
+      "tTests": [
+        {
+          "pair": "TestCraft vs Jasmine",
+          "t": -10.242,
+          "df": 46,
+          "p": 1.8931598588734884e-13,
+          "pText": "< 0.0001",
+          "pBonferroni": 5.679479576620465e-13,
+          "significant": true
+        },
+        {
+          "pair": "TestCraft vs Selenium WebDriver",
+          "t": 5.127,
+          "df": 46,
+          "p": 5.730698168790347e-06,
+          "pText": "< 0.0001",
+          "pBonferroni": 1.7192094506371042e-05,
+          "significant": true
+        },
+        {
+          "pair": "Jasmine vs Selenium WebDriver",
+          "t": 12.016,
+          "df": 46,
+          "p": 8.655631566956885e-16,
+          "pText": "< 0.0001",
+          "pBonferroni": 2.5966894700870655e-15,
+          "significant": true
+        }
+      ]
+    },
+    {
+      "metric": "defectDetection",
+      "label": "Detección de defectos (%)",
+      "nullHypothesis": "Las medias de las tres herramientas son iguales",
+      "anova": {
+        "F": 43.45,
+        "dfBetween": 2,
+        "dfWithin": 69,
+        "p": 6.124216127708943e-13,
+        "pText": "< 0.0001",
+        "etaSquared": 0.557,
+        "rejectH0": true
+      },
+      "tTests": [
+        {
+          "pair": "TestCraft vs Jasmine",
+          "t": -6.625,
+          "df": 46,
+          "p": 3.3289710387728064e-08,
+          "pText": "< 0.0001",
+          "pBonferroni": 9.986913116318418e-08,
+          "significant": true
+        },
+        {
+          "pair": "TestCraft vs Selenium WebDriver",
+          "t": -8.843,
+          "df": 46,
+          "p": 1.7495971328029996e-11,
+          "pText": "< 0.0001",
+          "pBonferroni": 5.2487913984089984e-11,
+          "significant": true
+        },
+        {
+          "pair": "Jasmine vs Selenium WebDriver",
+          "t": -2.273,
+          "df": 46,
+          "p": 0.02774575947913727,
+          "pText": "0.0277",
+          "pBonferroni": 0.08323727843741181,
+          "significant": false
+        }
+      ]
+    },
+    {
+      "metric": "roi",
+      "label": "ROI a 6 meses (%)",
+      "nullHypothesis": "Las medias de las tres herramientas son iguales",
+      "anova": {
+        "F": 49.172,
+        "dfBetween": 2,
+        "dfWithin": 69,
+        "p": 5.318562705782905e-14,
+        "pText": "< 0.0001",
+        "etaSquared": 0.588,
+        "rejectH0": true
+      },
+      "tTests": [
+        {
+          "pair": "TestCraft vs Jasmine",
+          "t": -7.797,
+          "df": 46,
+          "p": 5.895655903021166e-10,
+          "pText": "< 0.0001",
+          "pBonferroni": 1.7686967709063498e-09,
+          "significant": true
+        },
+        {
+          "pair": "TestCraft vs Selenium WebDriver",
+          "t": 1.686,
+          "df": 46,
+          "p": 0.09850256959921616,
+          "pText": "0.0985",
+          "pBonferroni": 0.2955077087976485,
+          "significant": false
+        },
+        {
+          "pair": "Jasmine vs Selenium WebDriver",
+          "t": 8.147,
+          "df": 46,
+          "p": 1.7989017421052643e-10,
+          "pText": "< 0.0001",
+          "pBonferroni": 5.396705226315793e-10,
+          "significant": true
+        }
+      ]
+    }
+  ],
+  "correlation": {
+    "x": "maintenanceHours",
+    "y": "roi",
+    "pooled": {
+      "r": -0.737,
+      "rSquared": 0.544,
+      "n": 72,
+      "p": 1.4913772632045037e-13,
+      "pText": "< 0.0001"
+    },
+    "byTool": {
+      "TestCraft": {
+        "r": -0.538,
+        "rSquared": 0.29,
+        "n": 24,
+        "p": 0.0066455302539756575,
+        "pText": "0.0066"
+      },
+      "Jasmine": {
+        "r": -0.588,
+        "rSquared": 0.346,
+        "n": 24,
+        "p": 0.002491130202967411,
+        "pText": "0.0025"
+      },
+      "Selenium WebDriver": {
+        "r": -0.684,
+        "rSquared": 0.468,
+        "n": 24,
+        "p": 0.0002296246391995197,
+        "pText": "0.0002"
+      }
+    }
+  },
+  "dataset": [
+    {
+      "sprint": 1,
+      "tool": "TestCraft",
+      "devHours": 31.1,
+      "maintenanceHours": 12.2,
+      "maintainability": 68.9,
+      "defectDetection": 76.9,
+      "roi": 107.1
+    },
+    {
+      "sprint": 1,
+      "tool": "Jasmine",
+      "devHours": 41.6,
+      "maintenanceHours": 9.4,
+      "maintainability": 83.8,
+      "defectDetection": 79.3,
+      "roi": 149.9
+    },
+    {
+      "sprint": 1,
+      "tool": "Selenium WebDriver",
+      "devHours": 49.0,
+      "maintenanceHours": 17.1,
+      "maintainability": 68.5,
+      "defectDetection": 80.4,
+      "roi": 76.4
+    },
+    {
+      "sprint": 2,
+      "tool": "TestCraft",
+      "devHours": 33.6,
+      "maintenanceHours": 13.6,
+      "maintainability": 67.9,
+      "defectDetection": 66.3,
+      "roi": 65.0
+    },
+    {
+      "sprint": 2,
+      "tool": "Jasmine",
+      "devHours": 32.1,
+      "maintenanceHours": 11.3,
+      "maintainability": 80.6,
+      "defectDetection": 74.2,
+      "roi": 147.3
+    },
+    {
+      "sprint": 2,
+      "tool": "Selenium WebDriver",
+      "devHours": 54.6,
+      "maintenanceHours": 19.8,
+      "maintainability": 61.8,
+      "defectDetection": 83.2,
+      "roi": 60.6
+    },
+    {
+      "sprint": 3,
+      "tool": "TestCraft",
+      "devHours": 21.9,
+      "maintenanceHours": 12.0,
+      "maintainability": 61.4,
+      "defectDetection": 70.5,
+      "roi": 115.7
+    },
+    {
+      "sprint": 3,
+      "tool": "Jasmine",
+      "devHours": 38.3,
+      "maintenanceHours": 9.1,
+      "maintainability": 78.2,
+      "defectDetection": 77.5,
+      "roi": 159.9
+    },
+    {
+      "sprint": 3,
+      "tool": "Selenium WebDriver",
+      "devHours": 62.7,
+      "maintenanceHours": 22.6,
+      "maintainability": 64.1,
+      "defectDetection": 76.3,
+      "roi": 28.6
+    },
+    {
+      "sprint": 4,
+      "tool": "TestCraft",
+      "devHours": 35.8,
+      "maintenanceHours": 13.8,
+      "maintainability": 70.1,
+      "defectDetection": 71.4,
+      "roi": 72.2
+    },
+    {
+      "sprint": 4,
+      "tool": "Jasmine",
+      "devHours": 34.8,
+      "maintenanceHours": 9.3,
+      "maintainability": 83.7,
+      "defectDetection": 79.9,
+      "roi": 180.4
+    },
+    {
+      "sprint": 4,
+      "tool": "Selenium WebDriver",
+      "devHours": 66.2,
+      "maintenanceHours": 14.5,
+      "maintainability": 61.8,
+      "defectDetection": 75.8,
+      "roi": 52.0
+    },
+    {
+      "sprint": 5,
+      "tool": "TestCraft",
+      "devHours": 29.0,
+      "maintenanceHours": 15.0,
+      "maintainability": 74.5,
+      "defectDetection": 74.7,
+      "roi": 86.8
+    },
+    {
+      "sprint": 5,
+      "tool": "Jasmine",
+      "devHours": 41.1,
+      "maintenanceHours": 10.4,
+      "maintainability": 95.6,
+      "defectDetection": 75.4,
+      "roi": 129.4
+    },
+    {
+      "sprint": 5,
+      "tool": "Selenium WebDriver",
+      "devHours": 55.7,
+      "maintenanceHours": 15.8,
+      "maintainability": 64.2,
+      "defectDetection": 74.8,
+      "roi": 59.6
+    },
+    {
+      "sprint": 6,
+      "tool": "TestCraft",
+      "devHours": 30.4,
+      "maintenanceHours": 18.5,
+      "maintainability": 59.5,
+      "defectDetection": 72.5,
+      "roi": 59.7
+    },
+    {
+      "sprint": 6,
+      "tool": "Jasmine",
+      "devHours": 32.2,
+      "maintenanceHours": 10.2,
+      "maintainability": 82.1,
+      "defectDetection": 86.8,
+      "roi": 204.1
+    },
+    {
+      "sprint": 6,
+      "tool": "Selenium WebDriver",
+      "devHours": 67.3,
+      "maintenanceHours": 17.9,
+      "maintainability": 53.6,
+      "defectDetection": 84.7,
+      "roi": 54.0
+    },
+    {
+      "sprint": 7,
+      "tool": "TestCraft",
+      "devHours": 26.0,
+      "maintenanceHours": 12.7,
+      "maintainability": 68.9,
+      "defectDetection": 58.0,
+      "roi": 63.4
+    },
+    {
+      "sprint": 7,
+      "tool": "Jasmine",
+      "devHours": 48.4,
+      "maintenanceHours": 8.8,
+      "maintainability": 87.5,
+      "defectDetection": 80.8,
+      "roi": 137.6
+    },
+    {
+      "sprint": 7,
+      "tool": "Selenium WebDriver",
+      "devHours": 37.1,
+      "maintenanceHours": 21.6,
+      "maintainability": 65.1,
+      "defectDetection": 88.8,
+      "roi": 91.7
+    },
+    {
+      "sprint": 8,
+      "tool": "TestCraft",
+      "devHours": 30.4,
+      "maintenanceHours": 16.2,
+      "maintainability": 76.5,
+      "defectDetection": 75.7,
+      "roi": 79.1
+    },
+    {
+      "sprint": 8,
+      "tool": "Jasmine",
+      "devHours": 33.9,
+      "maintenanceHours": 11.8,
+      "maintainability": 90.9,
+      "defectDetection": 85.6,
+      "roi": 171.7
+    },
+    {
+      "sprint": 8,
+      "tool": "Selenium WebDriver",
+      "devHours": 60.5,
+      "maintenanceHours": 14.2,
+      "maintainability": 41.9,
+      "defectDetection": 78.7,
+      "roi": 67.9
+    },
+    {
+      "sprint": 9,
+      "tool": "TestCraft",
+      "devHours": 23.5,
+      "maintenanceHours": 12.7,
+      "maintainability": 61.5,
+      "defectDetection": 68.6,
+      "roi": 99.6
+    },
+    {
+      "sprint": 9,
+      "tool": "Jasmine",
+      "devHours": 30.1,
+      "maintenanceHours": 9.6,
+      "maintainability": 82.1,
+      "defectDetection": 77.7,
+      "roi": 190.2
+    },
+    {
+      "sprint": 9,
+      "tool": "Selenium WebDriver",
+      "devHours": 53.2,
+      "maintenanceHours": 15.4,
+      "maintainability": 58.2,
+      "defectDetection": 85.1,
+      "roi": 88.4
+    },
+    {
+      "sprint": 10,
+      "tool": "TestCraft",
+      "devHours": 31.5,
+      "maintenanceHours": 8.4,
+      "maintainability": 65.0,
+      "defectDetection": 70.5,
+      "roi": 119.4
+    },
+    {
+      "sprint": 10,
+      "tool": "Jasmine",
+      "devHours": 46.3,
+      "maintenanceHours": 8.8,
+      "maintainability": 86.8,
+      "defectDetection": 83.2,
+      "roi": 151.8
+    },
+    {
+      "sprint": 10,
+      "tool": "Selenium WebDriver",
+      "devHours": 43.1,
+      "maintenanceHours": 22.1,
+      "maintainability": 48.4,
+      "defectDetection": 76.7,
+      "roi": 54.2
+    },
+    {
+      "sprint": 11,
+      "tool": "TestCraft",
+      "devHours": 31.1,
+      "maintenanceHours": 13.4,
+      "maintainability": 71.8,
+      "defectDetection": 69.4,
+      "roi": 79.0
+    },
+    {
+      "sprint": 11,
+      "tool": "Jasmine",
+      "devHours": 30.8,
+      "maintenanceHours": 10.0,
+      "maintainability": 87.3,
+      "defectDetection": 87.0,
+      "roi": 214.8
+    },
+    {
+      "sprint": 11,
+      "tool": "Selenium WebDriver",
+      "devHours": 44.2,
+      "maintenanceHours": 18.7,
+      "maintainability": 58.7,
+      "defectDetection": 86.4,
+      "roi": 89.5
+    },
+    {
+      "sprint": 12,
+      "tool": "TestCraft",
+      "devHours": 30.2,
+      "maintenanceHours": 13.4,
+      "maintainability": 64.6,
+      "defectDetection": 71.4,
+      "roi": 86.1
+    },
+    {
+      "sprint": 12,
+      "tool": "Jasmine",
+      "devHours": 45.3,
+      "maintenanceHours": 11.9,
+      "maintainability": 81.9,
+      "defectDetection": 80.8,
+      "roi": 119.5
+    },
+    {
+      "sprint": 12,
+      "tool": "Selenium WebDriver",
+      "devHours": 58.6,
+      "maintenanceHours": 23.3,
+      "maintainability": 42.6,
+      "defectDetection": 86.1,
+      "roi": 47.4
+    },
+    {
+      "sprint": 13,
+      "tool": "TestCraft",
+      "devHours": 24.7,
+      "maintenanceHours": 10.9,
+      "maintainability": 66.7,
+      "defectDetection": 68.7,
+      "roi": 111.7
+    },
+    {
+      "sprint": 13,
+      "tool": "Jasmine",
+      "devHours": 41.6,
+      "maintenanceHours": 11.2,
+      "maintainability": 79.7,
+      "defectDetection": 72.0,
+      "roi": 110.6
+    },
+    {
+      "sprint": 13,
+      "tool": "Selenium WebDriver",
+      "devHours": 42.5,
+      "maintenanceHours": 14.5,
+      "maintainability": 70.5,
+      "defectDetection": 83.7,
+      "roi": 114.1
+    },
+    {
+      "sprint": 14,
+      "tool": "TestCraft",
+      "devHours": 33.6,
+      "maintenanceHours": 11.7,
+      "maintainability": 75.9,
+      "defectDetection": 66.5,
+      "roi": 76.9
+    },
+    {
+      "sprint": 14,
+      "tool": "Jasmine",
+      "devHours": 50.9,
+      "maintenanceHours": 11.1,
+      "maintainability": 83.1,
+      "defectDetection": 75.8,
+      "roi": 98.1
+    },
+    {
+      "sprint": 14,
+      "tool": "Selenium WebDriver",
+      "devHours": 50.9,
+      "maintenanceHours": 10.4,
+      "maintainability": 56.8,
+      "defectDetection": 76.7,
+      "roi": 105.5
+    },
+    {
+      "sprint": 15,
+      "tool": "TestCraft",
+      "devHours": 19.6,
+      "maintenanceHours": 14.3,
+      "maintainability": 73.9,
+      "defectDetection": 77.1,
+      "roi": 121.7
+    },
+    {
+      "sprint": 15,
+      "tool": "Jasmine",
+      "devHours": 44.1,
+      "maintenanceHours": 11.3,
+      "maintainability": 84.3,
+      "defectDetection": 86.8,
+      "roi": 144.8
+    },
+    {
+      "sprint": 15,
+      "tool": "Selenium WebDriver",
+      "devHours": 35.1,
+      "maintenanceHours": 18.9,
+      "maintainability": 65.6,
+      "defectDetection": 87.7,
+      "roi": 110.2
+    },
+    {
+      "sprint": 16,
+      "tool": "TestCraft",
+      "devHours": 19.8,
+      "maintenanceHours": 16.0,
+      "maintainability": 71.6,
+      "defectDetection": 65.7,
+      "roi": 76.7
+    },
+    {
+      "sprint": 16,
+      "tool": "Jasmine",
+      "devHours": 47.1,
+      "maintenanceHours": 10.5,
+      "maintainability": 80.8,
+      "defectDetection": 75.9,
+      "roi": 112.4
+    },
+    {
+      "sprint": 16,
+      "tool": "Selenium WebDriver",
+      "devHours": 46.3,
+      "maintenanceHours": 19.7,
+      "maintainability": 52.8,
+      "defectDetection": 84.7,
+      "roi": 76.8
+    },
+    {
+      "sprint": 17,
+      "tool": "TestCraft",
+      "devHours": 36.5,
+      "maintenanceHours": 11.6,
+      "maintainability": 59.7,
+      "defectDetection": 72.2,
+      "roi": 86.2
+    },
+    {
+      "sprint": 17,
+      "tool": "Jasmine",
+      "devHours": 30.3,
+      "maintenanceHours": 11.0,
+      "maintainability": 80.2,
+      "defectDetection": 77.1,
+      "roi": 168.0
+    },
+    {
+      "sprint": 17,
+      "tool": "Selenium WebDriver",
+      "devHours": 66.3,
+      "maintenanceHours": 18.8,
+      "maintainability": 53.2,
+      "defectDetection": 80.5,
+      "roi": 44.3
+    },
+    {
+      "sprint": 18,
+      "tool": "TestCraft",
+      "devHours": 27.6,
+      "maintenanceHours": 10.0,
+      "maintainability": 71.4,
+      "defectDetection": 63.1,
+      "roi": 93.9
+    },
+    {
+      "sprint": 18,
+      "tool": "Jasmine",
+      "devHours": 31.1,
+      "maintenanceHours": 5.9,
+      "maintainability": 87.6,
+      "defectDetection": 75.0,
+      "roi": 238.1
+    },
+    {
+      "sprint": 18,
+      "tool": "Selenium WebDriver",
+      "devHours": 67.7,
+      "maintenanceHours": 16.9,
+      "maintainability": 57.8,
+      "defectDetection": 94.2,
+      "roi": 75.0
+    },
+    {
+      "sprint": 19,
+      "tool": "TestCraft",
+      "devHours": 34.6,
+      "maintenanceHours": 11.9,
+      "maintainability": 69.9,
+      "defectDetection": 73.5,
+      "roi": 91.8
+    },
+    {
+      "sprint": 19,
+      "tool": "Jasmine",
+      "devHours": 49.6,
+      "maintenanceHours": 10.3,
+      "maintainability": 81.1,
+      "defectDetection": 80.4,
+      "roi": 119.7
+    },
+    {
+      "sprint": 19,
+      "tool": "Selenium WebDriver",
+      "devHours": 49.6,
+      "maintenanceHours": 12.0,
+      "maintainability": 47.8,
+      "defectDetection": 85.9,
+      "roi": 120.8
+    },
+    {
+      "sprint": 20,
+      "tool": "TestCraft",
+      "devHours": 26.9,
+      "maintenanceHours": 18.6,
+      "maintainability": 76.6,
+      "defectDetection": 73.8,
+      "roi": 67.9
+    },
+    {
+      "sprint": 20,
+      "tool": "Jasmine",
+      "devHours": 41.6,
+      "maintenanceHours": 9.5,
+      "maintainability": 78.4,
+      "defectDetection": 73.8,
+      "roi": 131.6
+    },
+    {
+      "sprint": 20,
+      "tool": "Selenium WebDriver",
+      "devHours": 65.0,
+      "maintenanceHours": 18.9,
+      "maintainability": 42.9,
+      "defectDetection": 84.1,
+      "roi": 52.0
+    },
+    {
+      "sprint": 21,
+      "tool": "TestCraft",
+      "devHours": 26.4,
+      "maintenanceHours": 12.8,
+      "maintainability": 67.0,
+      "defectDetection": 58.8,
+      "roi": 64.2
+    },
+    {
+      "sprint": 21,
+      "tool": "Jasmine",
+      "devHours": 45.9,
+      "maintenanceHours": 10.4,
+      "maintainability": 74.4,
+      "defectDetection": 85.7,
+      "roi": 144.5
+    },
+    {
+      "sprint": 21,
+      "tool": "Selenium WebDriver",
+      "devHours": 57.0,
+      "maintenanceHours": 16.0,
+      "maintainability": 74.8,
+      "defectDetection": 83.9,
+      "roi": 75.8
+    },
+    {
+      "sprint": 22,
+      "tool": "TestCraft",
+      "devHours": 29.7,
+      "maintenanceHours": 11.2,
+      "maintainability": 71.8,
+      "defectDetection": 75.9,
+      "roi": 116.0
+    },
+    {
+      "sprint": 22,
+      "tool": "Jasmine",
+      "devHours": 46.6,
+      "maintenanceHours": 9.8,
+      "maintainability": 83.7,
+      "defectDetection": 83.6,
+      "roi": 142.0
+    },
+    {
+      "sprint": 22,
+      "tool": "Selenium WebDriver",
+      "devHours": 39.8,
+      "maintenanceHours": 19.0,
+      "maintainability": 59.1,
+      "defectDetection": 88.7,
+      "roi": 101.6
+    },
+    {
+      "sprint": 23,
+      "tool": "TestCraft",
+      "devHours": 24.1,
+      "maintenanceHours": 14.7,
+      "maintainability": 69.3,
+      "defectDetection": 75.4,
+      "roi": 101.8
+    },
+    {
+      "sprint": 23,
+      "tool": "Jasmine",
+      "devHours": 41.4,
+      "maintenanceHours": 7.2,
+      "maintainability": 84.1,
+      "defectDetection": 86.9,
+      "roi": 203.5
+    },
+    {
+      "sprint": 23,
+      "tool": "Selenium WebDriver",
+      "devHours": 64.8,
+      "maintenanceHours": 19.3,
+      "maintainability": 70.2,
+      "defectDetection": 82.1,
+      "roi": 47.2
+    },
+    {
+      "sprint": 24,
+      "tool": "TestCraft",
+      "devHours": 30.0,
+      "maintenanceHours": 11.0,
+      "maintainability": 70.9,
+      "defectDetection": 66.0,
+      "roi": 88.6
+    },
+    {
+      "sprint": 24,
+      "tool": "Jasmine",
+      "devHours": 42.3,
+      "maintenanceHours": 10.2,
+      "maintainability": 78.3,
+      "defectDetection": 74.4,
+      "roi": 124.5
+    },
+    {
+      "sprint": 24,
+      "tool": "Selenium WebDriver",
+      "devHours": 63.9,
+      "maintenanceHours": 3.1,
+      "maintainability": 51.0,
+      "defectDetection": 82.6,
+      "roi": 148.3
+    }
+  ]
+}

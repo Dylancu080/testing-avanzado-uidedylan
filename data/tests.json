@@ -1,534 +1,647 @@
 {
-  "generatedAt": "2026-12-14T20:33:17.423Z",
+  "generatedAt": "2026-12-14T21:10:57.896Z",
   "overallStatus": "passed",
   "totals": {
-    "total": 75,
-    "passed": 75,
+    "total": 93,
+    "passed": 93,
     "failed": 0
   },
-  "durationMs": 6975.84,
+  "durationMs": 856.09,
   "suites": [
     {
-      "name": "[busquedaBinaria] ejemplos y bordes",
-      "durationMs": 39.86
+      "name": "Framework híbrido",
+      "durationMs": 62.014
     },
     {
-      "name": "[busquedaBinaria] property-based testing (fast-check, 100 ejecuciones)",
-      "durationMs": 161.804
+      "name": "Integración automática: subtotal → IVA → redondeo",
+      "durationMs": 2.28
     },
     {
-      "name": "[busquedaBinaria] contract testing",
-      "durationMs": 79.537
+      "name": "[auto-tipos] sumarHasta",
+      "durationMs": 13.456
+    },
+    {
+      "name": "Búsqueda binaria · ejemplos y bordes",
+      "durationMs": 4.168
+    },
+    {
+      "name": "Búsqueda binaria · pruebas basadas en propiedades",
+      "durationMs": 36.189
+    },
+    {
+      "name": "Búsqueda binaria · pruebas de contrato",
+      "durationMs": 2.729
     },
     {
       "name": "[auto-tipos] busquedaBinaria",
-      "durationMs": 208.102
+      "durationMs": 6.69
     },
     {
       "name": "[integración] Checkout + PaymentGateway + InventoryService",
-      "durationMs": 130.612
+      "durationMs": 23.07
     },
     {
       "name": "[integración] ciclo de vida del registro",
-      "durationMs": 13.64
+      "durationMs": 2.169
     },
     {
       "name": "[espías] createAdvancedSpy",
-      "durationMs": 61.563
+      "durationMs": 26.823
     },
     {
       "name": "[integración] AuthService",
-      "durationMs": 978.438
+      "durationMs": 528.374
     },
     {
       "name": "[auto-tipos] sumaHasta",
-      "durationMs": 55.647
+      "durationMs": 11.294
     },
     {
       "name": "[auto-tipos] buildTypeCases",
-      "durationMs": 4.122
-    },
-    {
-      "name": "[orquestador] pairwise y ML",
-      "durationMs": 4116.669
-    },
-    {
-      "name": "[confiabilidad] modelos",
-      "durationMs": 466.122
-    },
-    {
-      "name": "[estadística] contra valores de tablas",
-      "durationMs": 26.742
+      "durationMs": 2.879
     }
   ],
   "cases": [
     {
-      "name": "[busquedaBinaria] ejemplos y bordes encuentra cada posición de un arreglo",
+      "name": "Framework híbrido el espía registra la notificación del pedido",
       "status": "passed",
-      "durationMs": 18.158,
+      "durationMs": 7.13,
       "failures": []
     },
     {
-      "name": "[busquedaBinaria] ejemplos y bordes devuelve -1 en ausentes, extremos y arreglo vacío",
+      "name": "Framework híbrido el espía respeta secuencias de retorno e inyecta fallos",
       "status": "passed",
-      "durationMs": 8.546,
+      "durationMs": 4.299,
       "failures": []
     },
     {
-      "name": "[busquedaBinaria] ejemplos y bordes rechaza tipos inválidos",
+      "name": "Framework híbrido el espía simula latencia en milisegundos",
       "status": "passed",
-      "durationMs": 5.502,
+      "durationMs": 6.823,
       "failures": []
     },
     {
-      "name": "[busquedaBinaria] property-based testing (fast-check, 100 ejecuciones) índice >= 0 implica arr[idx] === target",
+      "name": "Framework híbrido genera 100 valores del tipo pedido",
       "status": "passed",
-      "durationMs": 69.674,
+      "durationMs": 2.313,
       "failures": []
     },
     {
-      "name": "[busquedaBinaria] property-based testing (fast-check, 100 ejecuciones) -1 implica que target no está en el arreglo",
+      "name": "Framework híbrido propiedad: el total nunca es menor que el subtotal (100 pedidos generados)",
       "status": "passed",
-      "durationMs": 36.526,
+      "durationMs": 11.271,
       "failures": []
     },
     {
-      "name": "[busquedaBinaria] property-based testing (fast-check, 100 ejecuciones) todo elemento presente es encontrado",
+      "name": "Framework híbrido propiedad con fast-check: el orden de los artículos no cambia el total",
       "status": "passed",
-      "durationMs": 28.914,
+      "durationMs": 23.94,
       "failures": []
     },
     {
-      "name": "[busquedaBinaria] property-based testing (fast-check, 100 ejecuciones) lee como máximo floor(log2 n) + 1 elementos",
+      "name": "Integración automática: subtotal → IVA → redondeo [{\"precio\":10,\"cantidad\":2}] → 23",
       "status": "passed",
-      "durationMs": 19.444,
+      "durationMs": 0.643,
       "failures": []
     },
     {
-      "name": "[busquedaBinaria] contract testing cumple el contrato con entradas válidas",
+      "name": "Integración automática: subtotal → IVA → redondeo [] → 0",
       "status": "passed",
-      "durationMs": 2.483,
+      "durationMs": 0.472,
       "failures": []
     },
     {
-      "name": "[busquedaBinaria] contract testing detecta violaciones de precondición",
+      "name": "Integración automática: subtotal → IVA → redondeo [{\"precio\":0.1,\"cantidad\":3}] → 0.35",
       "status": "passed",
-      "durationMs": 11.815,
+      "durationMs": 0.408,
       "failures": []
     },
     {
-      "name": "[busquedaBinaria] contract testing detecta violaciones de postcondición",
+      "name": "[auto-tipos] sumarHasta valid: ([1,3,5,7,9], 7)",
       "status": "passed",
-      "durationMs": 21.003,
+      "durationMs": 2.9,
       "failures": []
     },
     {
-      "name": "[busquedaBinaria] contract testing detecta violaciones de invariante",
+      "name": "[auto-tipos] sumarHasta valid: ([2,4,6], 7)",
       "status": "passed",
-      "durationMs": 32.795,
+      "durationMs": 0.564,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta edge: ([], 7)",
+      "status": "passed",
+      "durationMs": 0.494,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta edge: ([0], 7)",
+      "status": "passed",
+      "durationMs": 0.539,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta edge: ([-9,-5,-1], 7)",
+      "status": "passed",
+      "durationMs": 0.405,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta edge: ([7,7,7], 7)",
+      "status": "passed",
+      "durationMs": 0.257,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta invalid: (null, 7)",
+      "status": "passed",
+      "durationMs": 0.524,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta invalid: (undefined, 7)",
+      "status": "passed",
+      "durationMs": 0.28,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta invalid: (\"abc\", 7)",
+      "status": "passed",
+      "durationMs": 0.238,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta invalid: (42, 7)",
+      "status": "passed",
+      "durationMs": 0.247,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta invalid: ([\"a\",\"b\"], 7)",
+      "status": "passed",
+      "durationMs": 0.267,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta valid: ([1,3,5,7,9], 42.5)",
+      "status": "passed",
+      "durationMs": 0.306,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta edge: ([1,3,5,7,9], 0)",
+      "status": "passed",
+      "durationMs": 0.245,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta edge: ([1,3,5,7,9], -1)",
+      "status": "passed",
+      "durationMs": 0.24,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta edge: ([1,3,5,7,9], -1000000)",
+      "status": "passed",
+      "durationMs": 0.231,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta edge: ([1,3,5,7,9], 9007199254740991)",
+      "status": "passed",
+      "durationMs": 0.212,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], null)",
+      "status": "passed",
+      "durationMs": 0.325,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], undefined)",
+      "status": "passed",
+      "durationMs": 0.681,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], \"5\")",
+      "status": "passed",
+      "durationMs": 0.89,
+      "failures": []
+    },
+    {
+      "name": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], NaN)",
+      "status": "passed",
+      "durationMs": 0.46,
+      "failures": []
+    },
+    {
+      "name": "Búsqueda binaria · ejemplos y bordes encuentra cada posición de un arreglo",
+      "status": "passed",
+      "durationMs": 1.152,
+      "failures": []
+    },
+    {
+      "name": "Búsqueda binaria · ejemplos y bordes devuelve -1 en ausentes, extremos y arreglo vacío",
+      "status": "passed",
+      "durationMs": 0.577,
+      "failures": []
+    },
+    {
+      "name": "Búsqueda binaria · ejemplos y bordes rechaza tipos inválidos con un mensaje específico",
+      "status": "passed",
+      "durationMs": 1.783,
+      "failures": []
+    },
+    {
+      "name": "Búsqueda binaria · pruebas basadas en propiedades si devuelve una posición, en esa posición está el valor",
+      "status": "passed",
+      "durationMs": 9.497,
+      "failures": []
+    },
+    {
+      "name": "Búsqueda binaria · pruebas basadas en propiedades si devuelve -1, el valor no está en la lista",
+      "status": "passed",
+      "durationMs": 8.105,
+      "failures": []
+    },
+    {
+      "name": "Búsqueda binaria · pruebas basadas en propiedades es determinista y no modifica la lista",
+      "status": "passed",
+      "durationMs": 8.247,
+      "failures": []
+    },
+    {
+      "name": "Búsqueda binaria · pruebas basadas en propiedades lee como máximo floor(log2 n) + 1 elementos",
+      "status": "passed",
+      "durationMs": 8.947,
+      "failures": []
+    },
+    {
+      "name": "Búsqueda binaria · pruebas de contrato acepta entradas válidas",
+      "status": "passed",
+      "durationMs": 0.826,
+      "failures": []
+    },
+    {
+      "name": "Búsqueda binaria · pruebas de contrato detecta violaciones de precondición",
+      "status": "passed",
+      "durationMs": 0.741,
+      "failures": []
+    },
+    {
+      "name": "Búsqueda binaria · pruebas de contrato detecta violaciones de postcondición e invariante",
+      "status": "passed",
+      "durationMs": 0.771,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria valid: ([1,3,5,7,9], 7)",
       "status": "passed",
-      "durationMs": 5.173,
+      "durationMs": 0.321,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria valid: ([2,4,6], 7)",
       "status": "passed",
-      "durationMs": 9.172,
+      "durationMs": 0.224,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria edge: ([], 7)",
       "status": "passed",
-      "durationMs": 3.352,
+      "durationMs": 0.201,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria edge: ([0], 7)",
       "status": "passed",
-      "durationMs": 1.111,
+      "durationMs": 0.232,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria edge: ([-9,-5,-1], 7)",
       "status": "passed",
-      "durationMs": 95.593,
+      "durationMs": 0.257,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria edge: ([7,7,7], 7)",
       "status": "passed",
-      "durationMs": 1.814,
+      "durationMs": 0.246,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria invalid: (null, 7)",
       "status": "passed",
-      "durationMs": 14.015,
+      "durationMs": 0.209,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria invalid: (undefined, 7)",
       "status": "passed",
-      "durationMs": 7.199,
+      "durationMs": 0.209,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria invalid: (\"abc\", 7)",
       "status": "passed",
-      "durationMs": 7.665,
+      "durationMs": 0.167,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria invalid: (42, 7)",
       "status": "passed",
-      "durationMs": 1.303,
+      "durationMs": 0.151,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria invalid: ([\"a\",\"b\"], 7)",
       "status": "passed",
-      "durationMs": 0.907,
+      "durationMs": 0.169,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria valid: ([1,3,5,7,9], 42.5)",
       "status": "passed",
-      "durationMs": 0.985,
+      "durationMs": 0.225,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], 0)",
       "status": "passed",
-      "durationMs": 0.883,
+      "durationMs": 0.223,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], -1)",
       "status": "passed",
-      "durationMs": 0.857,
+      "durationMs": 0.236,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], -1000000)",
       "status": "passed",
-      "durationMs": 33.193,
+      "durationMs": 0.253,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], 9007199254740991)",
       "status": "passed",
-      "durationMs": 1.407,
+      "durationMs": 0.338,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], null)",
       "status": "passed",
-      "durationMs": 10.183,
+      "durationMs": 0.216,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], undefined)",
       "status": "passed",
-      "durationMs": 1.728,
+      "durationMs": 0.171,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], \"5\")",
       "status": "passed",
-      "durationMs": 1.371,
+      "durationMs": 0.584,
       "failures": []
     },
     {
       "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], NaN)",
       "status": "passed",
-      "durationMs": 0.84,
+      "durationMs": 0.327,
       "failures": []
     },
     {
       "name": "[integración] Checkout + PaymentGateway + InventoryService completa el flujo y descuenta inventario",
       "status": "passed",
-      "durationMs": 27.702,
+      "durationMs": 4.375,
       "failures": []
     },
     {
       "name": "[integración] Checkout + PaymentGateway + InventoryService revierte la reserva cuando el pago es rechazado",
       "status": "passed",
-      "durationMs": 63.694,
+      "durationMs": 0.674,
       "failures": []
     },
     {
       "name": "[integración] Checkout + PaymentGateway + InventoryService revierte la reserva cuando la pasarela lanza un error",
       "status": "passed",
-      "durationMs": 14.851,
+      "durationMs": 13.071,
       "failures": []
     },
     {
       "name": "[integración] Checkout + PaymentGateway + InventoryService no cobra si no hay existencias y libera lo ya reservado",
       "status": "passed",
-      "durationMs": 5.581,
+      "durationMs": 0.927,
       "failures": []
     },
     {
       "name": "[integración] Checkout + PaymentGateway + InventoryService reserva antes de cobrar",
       "status": "passed",
-      "durationMs": 8.45,
+      "durationMs": 1.787,
       "failures": []
     },
     {
       "name": "[integración] Checkout + PaymentGateway + InventoryService rechaza montos sobre el límite y pedidos vacíos",
       "status": "passed",
-      "durationMs": 4.262,
+      "durationMs": 1.381,
       "failures": []
     },
     {
       "name": "[integración] ciclo de vida del registro construye por dependencias y destruye en orden inverso",
       "status": "passed",
-      "durationMs": 7.042,
+      "durationMs": 1.043,
       "failures": []
     },
     {
       "name": "[integración] ciclo de vida del registro detecta dependencias circulares, ausentes y duplicadas",
       "status": "passed",
-      "durationMs": 3.406,
+      "durationMs": 0.825,
       "failures": []
     },
     {
       "name": "[espías] createAdvancedSpy registra argumentos y respeta returnSequence repitiendo el último valor",
       "status": "passed",
-      "durationMs": 4.724,
+      "durationMs": 0.751,
       "failures": []
     },
     {
       "name": "[espías] createAdvancedSpy simula latencia dentro del rango e inyecta fallos en la llamada indicada",
       "status": "passed",
-      "durationMs": 42.362,
+      "durationMs": 24.146,
       "failures": []
     },
     {
       "name": "[espías] createAdvancedSpy failRate = 1 falla siempre con el error indicado",
       "status": "passed",
-      "durationMs": 12.111,
+      "durationMs": 1.228,
       "failures": []
     },
     {
       "name": "[integración] AuthService autentica, rechaza y bloquea tras tres intentos",
       "status": "passed",
-      "durationMs": 976.047,
+      "durationMs": 528.086,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta valid: ([1,3,5,7,9], 7)",
       "status": "passed",
-      "durationMs": 1.835,
+      "durationMs": 0.649,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta valid: ([2,4,6], 7)",
       "status": "passed",
-      "durationMs": 0.653,
+      "durationMs": 0.296,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta edge: ([], 7)",
       "status": "passed",
-      "durationMs": 0.43,
+      "durationMs": 0.228,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta edge: ([0], 7)",
       "status": "passed",
-      "durationMs": 0.412,
+      "durationMs": 0.238,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta edge: ([-9,-5,-1], 7)",
       "status": "passed",
-      "durationMs": 0.55,
+      "durationMs": 0.247,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta edge: ([7,7,7], 7)",
       "status": "passed",
-      "durationMs": 0.51,
+      "durationMs": 0.203,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta invalid: (null, 7)",
       "status": "passed",
-      "durationMs": 0.836,
+      "durationMs": 0.301,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta invalid: (undefined, 7)",
       "status": "passed",
-      "durationMs": 5.005,
+      "durationMs": 0.253,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta invalid: (\"abc\", 7)",
       "status": "passed",
-      "durationMs": 6.428,
+      "durationMs": 0.258,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta invalid: (42, 7)",
       "status": "passed",
-      "durationMs": 1.16,
+      "durationMs": 0.254,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta invalid: ([\"a\",\"b\"], 7)",
       "status": "passed",
-      "durationMs": 2.227,
+      "durationMs": 0.278,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta valid: ([1,3,5,7,9], 42.5)",
       "status": "passed",
-      "durationMs": 1.717,
+      "durationMs": 0.365,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], 0)",
       "status": "passed",
-      "durationMs": 8.104,
+      "durationMs": 0.395,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], -1)",
       "status": "passed",
-      "durationMs": 1.299,
+      "durationMs": 1.203,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], -1000000)",
       "status": "passed",
-      "durationMs": 1.08,
+      "durationMs": 0.639,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], 9007199254740991)",
       "status": "passed",
-      "durationMs": 1.931,
+      "durationMs": 0.57,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], null)",
       "status": "passed",
-      "durationMs": 0.749,
+      "durationMs": 0.527,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], undefined)",
       "status": "passed",
-      "durationMs": 4.529,
+      "durationMs": 0.442,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], \"5\")",
       "status": "passed",
-      "durationMs": 1.861,
+      "durationMs": 0.409,
       "failures": []
     },
     {
       "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], NaN)",
       "status": "passed",
-      "durationMs": 0.824,
+      "durationMs": 0.416,
       "failures": []
     },
     {
       "name": "[auto-tipos] buildTypeCases cubre valores válidos, de borde e inválidos",
       "status": "passed",
-      "durationMs": 2.404,
+      "durationMs": 1.648,
       "failures": []
     },
     {
       "name": "[auto-tipos] buildTypeCases rechaza tipos no soportados",
       "status": "passed",
-      "durationMs": 1.102,
-      "failures": []
-    },
-    {
-      "name": "[orquestador] pairwise y ML cubre el 100% de los pares con muchos menos casos que la combinatoria total",
-      "status": "passed",
-      "durationMs": 317.032,
-      "failures": []
-    },
-    {
-      "name": "[orquestador] pairwise y ML la regresión logística aprende una señal simple",
-      "status": "passed",
-      "durationMs": 5.906,
-      "failures": []
-    },
-    {
-      "name": "[orquestador] pairwise y ML ordena la cola de mayor a menor riesgo predicho",
-      "status": "passed",
-      "durationMs": 3792.611,
-      "failures": []
-    },
-    {
-      "name": "[confiabilidad] modelos recupera los parámetros Goel-Okumoto de datos sin ruido",
-      "status": "passed",
-      "durationMs": 35.392,
-      "failures": []
-    },
-    {
-      "name": "[confiabilidad] modelos recupera los parámetros Musa-Okumoto de datos sin ruido",
-      "status": "passed",
-      "durationMs": 30.053,
-      "failures": []
-    },
-    {
-      "name": "[confiabilidad] modelos asigna semáforo y predice los cuatro módulos",
-      "status": "passed",
-      "durationMs": 393.803,
-      "failures": []
-    },
-    {
-      "name": "[estadística] contra valores de tablas varianza muestral",
-      "status": "passed",
-      "durationMs": 2.76,
-      "failures": []
-    },
-    {
-      "name": "[estadística] contra valores de tablas valores críticos de t y F al 5%",
-      "status": "passed",
-      "durationMs": 2.934,
-      "failures": []
-    },
-    {
-      "name": "[estadística] contra valores de tablas ANOVA, t y Pearson en casos calculables a mano",
-      "status": "passed",
-      "durationMs": 4.181,
-      "failures": []
-    },
-    {
-      "name": "[estadística] contra valores de tablas analiza 24 sprints por herramienta",
-      "status": "passed",
-      "durationMs": 14.825,
+      "durationMs": 0.778,
       "failures": []
     }
   ],
   "evidence": [
     {
+      "category": "hybrid",
+      "name": "conmutatividad del pedido",
+      "passed": true
+    },
+    {
       "category": "property",
-      "name": "idx >= 0 ⇒ arr[idx] === target",
+      "name": "idx >= 0 ⇒ lista[idx] === valor",
       "runs": 100,
       "passed": true
     },
     {
       "category": "property",
-      "name": "-1 ⇒ target ∉ arr",
+      "name": "-1 ⇒ valor ∉ lista",
       "runs": 100,
       "passed": true
     },
     {
       "category": "property",
-      "name": "x ∈ arr ⇒ se encuentra",
+      "name": "determinismo e inmutabilidad",
       "runs": 100,
       "passed": true
     },
@@ -568,13 +681,6 @@
     },
     {
       "category": "contract",
-      "clause": "target no numérico",
-      "kind": "precondition",
-      "expected": "violación detectada",
-      "passed": true
-    },
-    {
-      "category": "contract",
       "clause": "índice que no corresponde",
       "kind": "postcondition",
       "expected": "violación detectada",
@@ -596,21 +702,7 @@
     },
     {
       "category": "contract",
-      "clause": "resultado no entero",
-      "kind": "postcondition",
-      "expected": "violación detectada",
-      "passed": true
-    },
-    {
-      "category": "contract",
-      "clause": "mutación de valores",
-      "kind": "invariant",
-      "expected": "violación detectada",
-      "passed": true
-    },
-    {
-      "category": "contract",
-      "clause": "cambio de longitud",
+      "clause": "mutación del arreglo",
       "kind": "invariant",
       "expected": "violación detectada",
       "passed": true
