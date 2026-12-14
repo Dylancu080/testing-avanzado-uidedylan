@@ -74,7 +74,7 @@ const VIEWS = {
       + `<div class="grid">${card('Duración por etapa', canvas('c-stages', 'Duración por etapa en milisegundos'))}
         ${card('Flujos codeless', table(['Flujo', 'Estado', 'Pasos', 'ms'], codeless.flows.map((f) => [f.name, badge(f.status), f.steps.length, f.durationMs])), 'casos_sin_codigo.csv y steps.json')}</div>`
       + (lint.issues.length ? card('Hallazgos de análisis estático', table(['Archivo', 'Línea', 'Regla', 'Mensaje'], lint.issues.map((i) => [i.file, i.line, i.rule, i.message]))) : '');
-    return [html, () => chart('c-stages', 'bar', { labels: p.stages.map((s) => s.name), datasets: [bars('ms', p.stages.map((s) => s.durationMs), '--s1')] }, { horizontal: true, x: 'ms' })];
+    return [html, () => chart('c-stages', 'bar', { labels: p.stages.map((s) => s.name.split(' · ').pop()), datasets: [bars('ms', p.stages.map((s) => s.durationMs), '--s1')] }, { horizontal: true, x: 'ms' })];
   },
 
   framework() {
@@ -187,9 +187,9 @@ function show(tab) {
   const name = VIEWS[tab] ? tab : 'resumen';
   charts.forEach((c) => c.destroy());
   charts = [];
-  document.querySelectorAll('main section').forEach((s) => { s.hidden = s.id !== name; });
+  document.querySelectorAll('main section').forEach((s) => { s.hidden = s.id !== `view-${name}`; });
   document.querySelectorAll('nav button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === name)));
-  const section = document.getElementById(name);
+  const section = document.getElementById(`view-${name}`);
   try {
     const [html, draw] = VIEWS[name]();
     section.innerHTML = html;

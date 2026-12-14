@@ -36,7 +36,7 @@
     .tile b { display: block; font-size: 26px; font-weight: 600; }
     .tile span { color: var(--ink-2); }
     .chart { position: relative; height: 300px; }
-    .scroll { overflow: auto; max-height: 420px; }
+    .scroll { overflow: auto; max-height: 640px; }
     table { width: 100%; border-collapse: collapse; }
     th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--grid); vertical-align: top; }
     th { color: var(--ink-2); font-weight: 500; position: sticky; top: 0; background: var(--surface); }
@@ -64,11 +64,11 @@
     <button role="tab" id="tab-estadistica" data-tab="estadistica">Estadística y confiabilidad</button>
   </nav>
   <main>
-    <section id="resumen"></section>
-    <section id="framework"></section>
-    <section id="metricas"></section>
-    <section id="combinatorio"></section>
-    <section id="estadistica"></section>
+    <section id="view-resumen"></section>
+    <section id="view-framework"></section>
+    <section id="view-metricas"></section>
+    <section id="view-combinatorio"></section>
+    <section id="view-estadistica"></section>
   </main>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
   <script src="app.js"></script>
