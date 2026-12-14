@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:13:06.147Z",
+  "generatedAt": "2026-12-14T21:39:46.497Z",
   "totalFlows": 15,
   "passed": 15,
   "failed": 0,
@@ -8,7 +8,7 @@
     {
       "name": "CSV: valor en el medio",
       "status": "PASS",
-      "durationMs": 0.184,
+      "durationMs": 0.123,
       "steps": [
         {
           "action": "buscar",
@@ -19,7 +19,7 @@
     {
       "name": "CSV: no esta",
       "status": "PASS",
-      "durationMs": 0.018,
+      "durationMs": 0.011,
       "steps": [
         {
           "action": "buscar",
@@ -30,7 +30,7 @@
     {
       "name": "CSV: primer elemento",
       "status": "PASS",
-      "durationMs": 0.009,
+      "durationMs": 0.005,
       "steps": [
         {
           "action": "buscar",
@@ -41,7 +41,7 @@
     {
       "name": "CSV: ultimo elemento",
       "status": "PASS",
-      "durationMs": 0.01,
+      "durationMs": 0.005,
       "steps": [
         {
           "action": "buscar",
@@ -52,7 +52,7 @@
     {
       "name": "CSV: lista vacia",
       "status": "PASS",
-      "durationMs": 0.012,
+      "durationMs": 0.006,
       "steps": [
         {
           "action": "buscar",
@@ -63,7 +63,7 @@
     {
       "name": "CSV: un solo elemento",
       "status": "PASS",
-      "durationMs": 0.023,
+      "durationMs": 0.013,
       "steps": [
         {
           "action": "buscar",
@@ -74,7 +74,7 @@
     {
       "name": "CSV: numeros negativos",
       "status": "PASS",
-      "durationMs": 0.01,
+      "durationMs": 0.005,
       "steps": [
         {
           "action": "buscar",
@@ -85,7 +85,7 @@
     {
       "name": "CSV: menor que todos",
       "status": "PASS",
-      "durationMs": 0.008,
+      "durationMs": 0.004,
       "steps": [
         {
           "action": "buscar",
@@ -96,7 +96,7 @@
     {
       "name": "CSV: mayor que todos",
       "status": "PASS",
-      "durationMs": 0.009,
+      "durationMs": 0.005,
       "steps": [
         {
           "action": "buscar",
@@ -107,7 +107,7 @@
     {
       "name": "CSV: lista par",
       "status": "PASS",
-      "durationMs": 0.017,
+      "durationMs": 0.009,
       "steps": [
         {
           "action": "buscar",
@@ -118,7 +118,7 @@
     {
       "name": "UI: la tienda muestra el formulario de acceso",
       "status": "PASS",
-      "durationMs": 116.07,
+      "durationMs": 70.98,
       "steps": [
         {
           "action": "request",
@@ -145,7 +145,7 @@
     {
       "name": "API: login y compra exitosa descuenta stock",
       "status": "PASS",
-      "durationMs": 197.4,
+      "durationMs": 122.88,
       "steps": [
         {
           "action": "request",
@@ -184,7 +184,7 @@
     {
       "name": "API: pago rechazado no consume inventario",
       "status": "PASS",
-      "durationMs": 140.2,
+      "durationMs": 72.39,
       "steps": [
         {
           "action": "request",
@@ -219,7 +219,7 @@
     {
       "name": "API: compra sin sesión es rechazada",
       "status": "PASS",
-      "durationMs": 12.81,
+      "durationMs": 6.57,
       "steps": [
         {
           "action": "request",
@@ -234,7 +234,7 @@
     {
       "name": "UI: el dashboard expone sus cinco pestañas",
       "status": "PASS",
-      "durationMs": 44.92,
+      "durationMs": 24.43,
       "steps": [
         {
           "action": "request",

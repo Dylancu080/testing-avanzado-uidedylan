@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:12:45.249Z",
+  "generatedAt": "2026-12-14T21:39:32.028Z",
   "target": "p1s2_busqueda_avanzada.spec.js",
   "total": 11,
   "killed": 10,
@@ -7,7 +7,7 @@
   "mutationScore": 90.91,
   "equivalentSurvivors": 1,
   "scoreExcludingEquivalents": 100,
-  "durationMs": 31276.16,
+  "durationMs": 24275.96,
   "mutants": [
     {
       "id": 1,

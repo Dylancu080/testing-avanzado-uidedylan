@@ -161,659 +161,659 @@
       "prueba": "Framework híbrido el espía registra la notificación del pedido",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 3.315,
-      "tiempo_max_ms": 5.342
+      "tiempo_ms": 2.257,
+      "tiempo_max_ms": 3.415
     },
     {
       "prueba": "Framework híbrido el espía respeta secuencias de retorno e inyecta fallos",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 2.921,
-      "tiempo_max_ms": 4.332
+      "tiempo_ms": 2.08,
+      "tiempo_max_ms": 3.68
     },
     {
       "prueba": "Framework híbrido el espía simula latencia en milisegundos",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 12.876,
-      "tiempo_max_ms": 19.767
+      "tiempo_ms": 16.609,
+      "tiempo_max_ms": 22.188
     },
     {
       "prueba": "Framework híbrido genera 100 valores del tipo pedido",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 1.38,
-      "tiempo_max_ms": 1.815
+      "tiempo_ms": 0.933,
+      "tiempo_max_ms": 1.427
     },
     {
       "prueba": "Framework híbrido propiedad: el total nunca es menor que el subtotal (100 pedidos generados)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 3.8,
-      "tiempo_max_ms": 4.4
+      "tiempo_ms": 2.49,
+      "tiempo_max_ms": 4.131
     },
     {
       "prueba": "Framework híbrido propiedad con fast-check: el orden de los artículos no cambia el total",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 11.654,
-      "tiempo_max_ms": 15.599
+      "tiempo_ms": 7.014,
+      "tiempo_max_ms": 11.812
     },
     {
       "prueba": "Integración automática: subtotal → IVA → redondeo [{\"precio\":10,\"cantidad\":2}] → 23",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.328,
-      "tiempo_max_ms": 0.502
+      "tiempo_ms": 0.171,
+      "tiempo_max_ms": 0.323
     },
     {
       "prueba": "Integración automática: subtotal → IVA → redondeo [] → 0",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.254,
-      "tiempo_max_ms": 0.358
+      "tiempo_ms": 0.134,
+      "tiempo_max_ms": 0.226
     },
     {
       "prueba": "Integración automática: subtotal → IVA → redondeo [{\"precio\":0.1,\"cantidad\":3}] → 0.35",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.267,
-      "tiempo_max_ms": 0.432
+      "tiempo_ms": 0.155,
+      "tiempo_max_ms": 0.283
     },
     {
       "prueba": "[auto-tipos] sumarHasta valid: ([1,3,5,7,9], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.792,
-      "tiempo_max_ms": 0.894
+      "tiempo_ms": 0.459,
+      "tiempo_max_ms": 0.75
     },
     {
       "prueba": "[auto-tipos] sumarHasta valid: ([2,4,6], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.202,
-      "tiempo_max_ms": 0.251
+      "tiempo_ms": 0.123,
+      "tiempo_max_ms": 0.208
     },
     {
       "prueba": "[auto-tipos] sumarHasta edge: ([], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.153,
-      "tiempo_max_ms": 0.183
+      "tiempo_ms": 0.1,
+      "tiempo_max_ms": 0.168
     },
     {
       "prueba": "[auto-tipos] sumarHasta edge: ([0], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.17,
-      "tiempo_max_ms": 0.222
+      "tiempo_ms": 0.112,
+      "tiempo_max_ms": 0.178
     },
     {
       "prueba": "[auto-tipos] sumarHasta edge: ([-9,-5,-1], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.157,
-      "tiempo_max_ms": 0.228
+      "tiempo_ms": 0.091,
+      "tiempo_max_ms": 0.137
     },
     {
       "prueba": "[auto-tipos] sumarHasta edge: ([7,7,7], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.14,
-      "tiempo_max_ms": 0.21
+      "tiempo_ms": 0.083,
+      "tiempo_max_ms": 0.13
     },
     {
       "prueba": "[auto-tipos] sumarHasta invalid: (null, 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.369,
-      "tiempo_max_ms": 0.672
+      "tiempo_ms": 0.206,
+      "tiempo_max_ms": 0.351
     },
     {
       "prueba": "[auto-tipos] sumarHasta invalid: (undefined, 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.154,
-      "tiempo_max_ms": 0.175
+      "tiempo_ms": 0.089,
+      "tiempo_max_ms": 0.145
     },
     {
       "prueba": "[auto-tipos] sumarHasta invalid: (\"abc\", 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.124,
-      "tiempo_max_ms": 0.148
+      "tiempo_ms": 0.079,
+      "tiempo_max_ms": 0.153
     },
     {
       "prueba": "[auto-tipos] sumarHasta invalid: (42, 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.132,
-      "tiempo_max_ms": 0.177
+      "tiempo_ms": 0.077,
+      "tiempo_max_ms": 0.127
     },
     {
       "prueba": "[auto-tipos] sumarHasta invalid: ([\"a\",\"b\"], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.143,
-      "tiempo_max_ms": 0.182
+      "tiempo_ms": 0.078,
+      "tiempo_max_ms": 0.128
     },
     {
       "prueba": "[auto-tipos] sumarHasta valid: ([1,3,5,7,9], 42.5)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.159,
-      "tiempo_max_ms": 0.187
+      "tiempo_ms": 0.092,
+      "tiempo_max_ms": 0.143
     },
     {
       "prueba": "[auto-tipos] sumarHasta edge: ([1,3,5,7,9], 0)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.142,
-      "tiempo_max_ms": 0.169
+      "tiempo_ms": 0.088,
+      "tiempo_max_ms": 0.148
     },
     {
       "prueba": "[auto-tipos] sumarHasta edge: ([1,3,5,7,9], -1)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.166,
-      "tiempo_max_ms": 0.189
+      "tiempo_ms": 0.113,
+      "tiempo_max_ms": 0.259
     },
     {
       "prueba": "[auto-tipos] sumarHasta edge: ([1,3,5,7,9], -1000000)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.268,
-      "tiempo_max_ms": 0.437
+      "tiempo_ms": 0.162,
+      "tiempo_max_ms": 0.38
     },
     {
       "prueba": "[auto-tipos] sumarHasta edge: ([1,3,5,7,9], 9007199254740991)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.166,
-      "tiempo_max_ms": 0.19
+      "tiempo_ms": 0.107,
+      "tiempo_max_ms": 0.215
     },
     {
       "prueba": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], null)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.17,
-      "tiempo_max_ms": 0.238
+      "tiempo_ms": 0.115,
+      "tiempo_max_ms": 0.227
     },
     {
       "prueba": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], undefined)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.147,
-      "tiempo_max_ms": 0.169
+      "tiempo_ms": 0.095,
+      "tiempo_max_ms": 0.164
     },
     {
       "prueba": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], \"5\")",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.19,
-      "tiempo_max_ms": 0.341
+      "tiempo_ms": 0.098,
+      "tiempo_max_ms": 0.146
     },
     {
       "prueba": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], NaN)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.159,
-      "tiempo_max_ms": 0.275
+      "tiempo_ms": 0.091,
+      "tiempo_max_ms": 0.166
     },
     {
       "prueba": "Búsqueda binaria · ejemplos y bordes encuentra cada posición de un arreglo",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.507,
-      "tiempo_max_ms": 0.836
+      "tiempo_ms": 0.309,
+      "tiempo_max_ms": 0.478
     },
     {
       "prueba": "Búsqueda binaria · ejemplos y bordes devuelve -1 en ausentes, extremos y arreglo vacío",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.252,
-      "tiempo_max_ms": 0.56
+      "tiempo_ms": 0.145,
+      "tiempo_max_ms": 0.236
     },
     {
       "prueba": "Búsqueda binaria · ejemplos y bordes rechaza tipos inválidos con un mensaje específico",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.74,
-      "tiempo_max_ms": 1.278
+      "tiempo_ms": 0.419,
+      "tiempo_max_ms": 0.708
     },
     {
       "prueba": "Búsqueda binaria · pruebas basadas en propiedades si devuelve una posición, en esa posición está el valor",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 2.775,
-      "tiempo_max_ms": 3.774
+      "tiempo_ms": 1.703,
+      "tiempo_max_ms": 2.963
     },
     {
       "prueba": "Búsqueda binaria · pruebas basadas en propiedades si devuelve -1, el valor no está en la lista",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 2.948,
-      "tiempo_max_ms": 4.696
+      "tiempo_ms": 1.475,
+      "tiempo_max_ms": 3.302
     },
     {
       "prueba": "Búsqueda binaria · pruebas basadas en propiedades es determinista y no modifica la lista",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 2.641,
-      "tiempo_max_ms": 3.561
+      "tiempo_ms": 2.428,
+      "tiempo_max_ms": 4.278
     },
     {
       "prueba": "Búsqueda binaria · pruebas basadas en propiedades lee como máximo floor(log2 n) + 1 elementos",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 2.54,
-      "tiempo_max_ms": 3.34
+      "tiempo_ms": 1.539,
+      "tiempo_max_ms": 2.614
     },
     {
       "prueba": "Búsqueda binaria · pruebas de contrato acepta entradas válidas",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.743,
-      "tiempo_max_ms": 0.927
+      "tiempo_ms": 0.462,
+      "tiempo_max_ms": 0.736
     },
     {
       "prueba": "Búsqueda binaria · pruebas de contrato detecta violaciones de precondición",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.658,
-      "tiempo_max_ms": 1.004
+      "tiempo_ms": 0.406,
+      "tiempo_max_ms": 0.658
     },
     {
       "prueba": "Búsqueda binaria · pruebas de contrato detecta violaciones de postcondición e invariante",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.647,
-      "tiempo_max_ms": 0.802
+      "tiempo_ms": 0.416,
+      "tiempo_max_ms": 0.69
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria valid: ([1,3,5,7,9], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.352,
-      "tiempo_max_ms": 1.175
+      "tiempo_ms": 0.192,
+      "tiempo_max_ms": 0.308
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria valid: ([2,4,6], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.243,
-      "tiempo_max_ms": 0.729
+      "tiempo_ms": 0.101,
+      "tiempo_max_ms": 0.166
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria edge: ([], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.244,
-      "tiempo_max_ms": 0.625
+      "tiempo_ms": 0.124,
+      "tiempo_max_ms": 0.214
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria edge: ([0], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.177,
-      "tiempo_max_ms": 0.243
+      "tiempo_ms": 0.101,
+      "tiempo_max_ms": 0.162
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria edge: ([-9,-5,-1], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.147,
-      "tiempo_max_ms": 0.226
+      "tiempo_ms": 0.097,
+      "tiempo_max_ms": 0.161
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria edge: ([7,7,7], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.136,
-      "tiempo_max_ms": 0.172
+      "tiempo_ms": 0.092,
+      "tiempo_max_ms": 0.148
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria invalid: (null, 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.163,
-      "tiempo_max_ms": 0.29
+      "tiempo_ms": 0.106,
+      "tiempo_max_ms": 0.219
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria invalid: (undefined, 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.121,
-      "tiempo_max_ms": 0.207
+      "tiempo_ms": 0.084,
+      "tiempo_max_ms": 0.178
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria invalid: (\"abc\", 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.11,
-      "tiempo_max_ms": 0.18
+      "tiempo_ms": 0.075,
+      "tiempo_max_ms": 0.126
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria invalid: (42, 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.105,
-      "tiempo_max_ms": 0.191
+      "tiempo_ms": 0.071,
+      "tiempo_max_ms": 0.112
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria invalid: ([\"a\",\"b\"], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.112,
-      "tiempo_max_ms": 0.183
+      "tiempo_ms": 0.075,
+      "tiempo_max_ms": 0.118
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria valid: ([1,3,5,7,9], 42.5)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.161,
-      "tiempo_max_ms": 0.264
+      "tiempo_ms": 0.106,
+      "tiempo_max_ms": 0.18
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], 0)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.208,
-      "tiempo_max_ms": 0.511
+      "tiempo_ms": 0.107,
+      "tiempo_max_ms": 0.219
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], -1)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.31,
-      "tiempo_max_ms": 1.272
+      "tiempo_ms": 0.117,
+      "tiempo_max_ms": 0.191
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], -1000000)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.185,
-      "tiempo_max_ms": 0.288
+      "tiempo_ms": 0.118,
+      "tiempo_max_ms": 0.186
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], 9007199254740991)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.183,
-      "tiempo_max_ms": 0.384
+      "tiempo_ms": 0.103,
+      "tiempo_max_ms": 0.235
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], null)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.164,
-      "tiempo_max_ms": 0.3
+      "tiempo_ms": 0.086,
+      "tiempo_max_ms": 0.152
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], undefined)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.128,
-      "tiempo_max_ms": 0.228
+      "tiempo_ms": 0.073,
+      "tiempo_max_ms": 0.115
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], \"5\")",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.126,
-      "tiempo_max_ms": 0.168
+      "tiempo_ms": 0.079,
+      "tiempo_max_ms": 0.12
     },
     {
       "prueba": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], NaN)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.11,
-      "tiempo_max_ms": 0.144
+      "tiempo_ms": 0.069,
+      "tiempo_max_ms": 0.114
     },
     {
       "prueba": "[integración] Checkout + PaymentGateway + InventoryService completa el flujo y descuenta inventario",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 1.992,
-      "tiempo_max_ms": 2.43
+      "tiempo_ms": 1.371,
+      "tiempo_max_ms": 3.095
     },
     {
       "prueba": "[integración] Checkout + PaymentGateway + InventoryService revierte la reserva cuando el pago es rechazado",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.779,
-      "tiempo_max_ms": 1.207
+      "tiempo_ms": 0.471,
+      "tiempo_max_ms": 0.753
     },
     {
       "prueba": "[integración] Checkout + PaymentGateway + InventoryService revierte la reserva cuando la pasarela lanza un error",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 10.309,
-      "tiempo_max_ms": 18.718
+      "tiempo_ms": 8.317,
+      "tiempo_max_ms": 14.872
     },
     {
       "prueba": "[integración] Checkout + PaymentGateway + InventoryService no cobra si no hay existencias y libera lo ya reservado",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.666,
-      "tiempo_max_ms": 1.168
+      "tiempo_ms": 0.457,
+      "tiempo_max_ms": 0.914
     },
     {
       "prueba": "[integración] Checkout + PaymentGateway + InventoryService reserva antes de cobrar",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.713,
-      "tiempo_max_ms": 1.118
+      "tiempo_ms": 0.46,
+      "tiempo_max_ms": 0.667
     },
     {
       "prueba": "[integración] Checkout + PaymentGateway + InventoryService rechaza montos sobre el límite y pedidos vacíos",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.98,
-      "tiempo_max_ms": 1.352
+      "tiempo_ms": 0.642,
+      "tiempo_max_ms": 1
     },
     {
       "prueba": "[integración] ciclo de vida del registro construye por dependencias y destruye en orden inverso",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.656,
-      "tiempo_max_ms": 1.023
+      "tiempo_ms": 0.427,
+      "tiempo_max_ms": 0.674
     },
     {
       "prueba": "[integración] ciclo de vida del registro detecta dependencias circulares, ausentes y duplicadas",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.515,
-      "tiempo_max_ms": 1
+      "tiempo_ms": 0.311,
+      "tiempo_max_ms": 0.499
     },
     {
       "prueba": "[espías] createAdvancedSpy registra argumentos y respeta returnSequence repitiendo el último valor",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.455,
-      "tiempo_max_ms": 0.569
+      "tiempo_ms": 0.313,
+      "tiempo_max_ms": 0.604
     },
     {
       "prueba": "[espías] createAdvancedSpy simula latencia dentro del rango e inyecta fallos en la llamada indicada",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 16.778,
-      "tiempo_max_ms": 28.147
+      "tiempo_ms": 23.934,
+      "tiempo_max_ms": 31.006
     },
     {
       "prueba": "[espías] createAdvancedSpy failRate = 1 falla siempre con el error indicado",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.477,
-      "tiempo_max_ms": 0.716
+      "tiempo_ms": 0.292,
+      "tiempo_max_ms": 0.438
     },
     {
       "prueba": "[integración] AuthService autentica, rechaza y bloquea tras tres intentos",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 410.865,
-      "tiempo_max_ms": 533.856
+      "tiempo_ms": 274.793,
+      "tiempo_max_ms": 425.919
     },
     {
       "prueba": "[auto-tipos] sumaHasta valid: ([1,3,5,7,9], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.395,
-      "tiempo_max_ms": 0.714
+      "tiempo_ms": 0.237,
+      "tiempo_max_ms": 0.428
     },
     {
       "prueba": "[auto-tipos] sumaHasta valid: ([2,4,6], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.241,
-      "tiempo_max_ms": 0.388
+      "tiempo_ms": 0.134,
+      "tiempo_max_ms": 0.251
     },
     {
       "prueba": "[auto-tipos] sumaHasta edge: ([], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.158,
-      "tiempo_max_ms": 0.278
+      "tiempo_ms": 0.083,
+      "tiempo_max_ms": 0.21
     },
     {
       "prueba": "[auto-tipos] sumaHasta edge: ([0], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.198,
-      "tiempo_max_ms": 0.511
+      "tiempo_ms": 0.076,
+      "tiempo_max_ms": 0.157
     },
     {
       "prueba": "[auto-tipos] sumaHasta edge: ([-9,-5,-1], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.164,
-      "tiempo_max_ms": 0.293
+      "tiempo_ms": 0.075,
+      "tiempo_max_ms": 0.165
     },
     {
       "prueba": "[auto-tipos] sumaHasta edge: ([7,7,7], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.184,
-      "tiempo_max_ms": 0.308
+      "tiempo_ms": 0.127,
+      "tiempo_max_ms": 0.272
     },
     {
       "prueba": "[auto-tipos] sumaHasta invalid: (null, 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.204,
-      "tiempo_max_ms": 0.384
+      "tiempo_ms": 0.114,
+      "tiempo_max_ms": 0.192
     },
     {
       "prueba": "[auto-tipos] sumaHasta invalid: (undefined, 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.139,
-      "tiempo_max_ms": 0.235
+      "tiempo_ms": 0.103,
+      "tiempo_max_ms": 0.175
     },
     {
       "prueba": "[auto-tipos] sumaHasta invalid: (\"abc\", 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.133,
-      "tiempo_max_ms": 0.226
+      "tiempo_ms": 0.074,
+      "tiempo_max_ms": 0.13
     },
     {
       "prueba": "[auto-tipos] sumaHasta invalid: (42, 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.126,
-      "tiempo_max_ms": 0.225
+      "tiempo_ms": 0.065,
+      "tiempo_max_ms": 0.087
     },
     {
       "prueba": "[auto-tipos] sumaHasta invalid: ([\"a\",\"b\"], 7)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.123,
-      "tiempo_max_ms": 0.222
+      "tiempo_ms": 0.068,
+      "tiempo_max_ms": 0.088
     },
     {
       "prueba": "[auto-tipos] sumaHasta valid: ([1,3,5,7,9], 42.5)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.162,
-      "tiempo_max_ms": 0.292
+      "tiempo_ms": 0.097,
+      "tiempo_max_ms": 0.134
     },
     {
       "prueba": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], 0)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.129,
-      "tiempo_max_ms": 0.254
+      "tiempo_ms": 0.077,
+      "tiempo_max_ms": 0.156
     },
     {
       "prueba": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], -1)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.124,
-      "tiempo_max_ms": 0.254
+      "tiempo_ms": 0.073,
+      "tiempo_max_ms": 0.161
     },
     {
       "prueba": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], -1000000)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.131,
-      "tiempo_max_ms": 0.242
+      "tiempo_ms": 0.076,
+      "tiempo_max_ms": 0.163
     },
     {
       "prueba": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], 9007199254740991)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.138,
-      "tiempo_max_ms": 0.311
+      "tiempo_ms": 0.077,
+      "tiempo_max_ms": 0.202
     },
     {
       "prueba": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], null)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.197,
-      "tiempo_max_ms": 0.466
+      "tiempo_ms": 0.104,
+      "tiempo_max_ms": 0.187
     },
     {
       "prueba": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], undefined)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.143,
-      "tiempo_max_ms": 0.26
+      "tiempo_ms": 0.087,
+      "tiempo_max_ms": 0.17
     },
     {
       "prueba": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], \"5\")",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.132,
-      "tiempo_max_ms": 0.245
+      "tiempo_ms": 0.073,
+      "tiempo_max_ms": 0.094
     },
     {
       "prueba": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], NaN)",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.159,
-      "tiempo_max_ms": 0.419
+      "tiempo_ms": 0.07,
+      "tiempo_max_ms": 0.098
     },
     {
       "prueba": "[auto-tipos] buildTypeCases cubre valores válidos, de borde e inválidos",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.792,
-      "tiempo_max_ms": 1.264
+      "tiempo_ms": 0.404,
+      "tiempo_max_ms": 0.502
     },
     {
       "prueba": "[auto-tipos] buildTypeCases rechaza tipos no soportados",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.274,
-      "tiempo_max_ms": 0.451
+      "tiempo_ms": 0.144,
+      "tiempo_max_ms": 0.243
     },
     {
       "prueba": "[flaky-simulada] red responde antes del timeout (latencia variable 20-180 ms)",
       "inestable": true,
       "fallas": 2,
-      "tiempo_ms": 0.591,
-      "tiempo_max_ms": 2.512
+      "tiempo_ms": 0.284,
+      "tiempo_max_ms": 1.096
     }
   ],
   "cobertura_vs_defectos": [

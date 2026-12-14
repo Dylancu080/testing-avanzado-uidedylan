@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14T21:13:11.797263+00:00",
+  "generatedAt": "2026-12-14T21:39:50.548156+00:00",
   "overall": "WARN",
-  "durationMs": 141870.6,
+  "durationMs": 112111.51,
   "stages": [
     {
       "id": "ESLint (reglas estilo SonarQube)",
       "group": "1. Análisis estático",
       "name": "1. Análisis estático · ESLint (reglas estilo SonarQube)",
       "status": "PASS",
-      "durationMs": 4076.21,
+      "durationMs": 2246.04,
       "metrics": {
         "archivos": 23,
         "errores": 0,
@@ -21,7 +21,7 @@
       "group": "2. Unitarias, cobertura y mutación",
       "name": "2. Unitarias, cobertura y mutación · Unitarias + cobertura (Jasmine + c8)",
       "status": "PASS",
-      "durationMs": 4473.65,
+      "durationMs": 2907.81,
       "metrics": {
         "pruebas": "93/93",
         "líneas %": 99.82,
@@ -34,7 +34,7 @@
       "group": "2. Unitarias, cobertura y mutación",
       "name": "2. Unitarias, cobertura y mutación · Mutación (Stryker)",
       "status": "PASS",
-      "durationMs": 74414.01,
+      "durationMs": 63491.64,
       "metrics": {
         "mutation score %": 97.67,
         "mutantes": "42/43"
@@ -46,7 +46,7 @@
       "group": "2. Unitarias, cobertura y mutación",
       "name": "2. Unitarias, cobertura y mutación · Mutación (motor propio)",
       "status": "PASS",
-      "durationMs": 32406.89,
+      "durationMs": 24977.06,
       "metrics": {
         "mutation score %": 90.91,
         "mutantes": "10/11"
@@ -58,7 +58,7 @@
       "group": "2. Unitarias, cobertura y mutación",
       "name": "2. Unitarias, cobertura y mutación · Métricas de calidad (p1s3)",
       "status": "WARN",
-      "durationMs": 12563.67,
+      "durationMs": 8163.21,
       "metrics": {
         "flaky": 1,
         "flakiness %": 1.06
@@ -72,7 +72,7 @@
       "group": "3. Combinatorias con ML",
       "name": "3. Combinatorias con ML · Pairwise, riesgo y predicción (p2s1)",
       "status": "PASS",
-      "durationMs": 6735.22,
+      "durationMs": 5243.0,
       "metrics": {
         "casos": 30,
         "pares %": 100.0,
@@ -86,7 +86,7 @@
       "group": "4. Automatización sin código",
       "name": "4. Automatización sin código · Tabla CSV y flujos JSON",
       "status": "PASS",
-      "durationMs": 1630.29,
+      "durationMs": 1066.33,
       "metrics": {
         "flujos": "15/15"
       },
@@ -97,7 +97,7 @@
       "group": "5. Confiabilidad y estadística",
       "name": "5. Confiabilidad y estadística · Modelo de confiabilidad (p3s2)",
       "status": "WARN",
-      "durationMs": 2680.09,
+      "durationMs": 1479.2,
       "metrics": {
         "Auth": "ROJO",
         "Checkout": "ROJO",
@@ -115,7 +115,7 @@
       "group": "5. Confiabilidad y estadística",
       "name": "5. Confiabilidad y estadística · Codeless vs. tradicional (p3s1)",
       "status": "PASS",
-      "durationMs": 2889.63,
+      "durationMs": 2535.07,
       "metrics": {
         "Pearson r": -0.737
       },

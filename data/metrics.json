@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:12:57.751Z",
+  "generatedAt": "2026-12-14T21:39:40.161Z",
   "complexity": {
     "modules": [
       {
@@ -343,70 +343,70 @@
         "total": 94,
         "passed": 94,
         "failed": 0,
-        "durationMs": 751.63
+        "durationMs": 462.43
       },
       {
         "run": 2,
         "total": 94,
         "passed": 93,
         "failed": 1,
-        "durationMs": 792.14
+        "durationMs": 482.43
       },
       {
         "run": 3,
         "total": 94,
         "passed": 93,
         "failed": 1,
-        "durationMs": 711.88
+        "durationMs": 636.16
       },
       {
         "run": 4,
         "total": 94,
         "passed": 94,
         "failed": 0,
-        "durationMs": 611.25
+        "durationMs": 477
       },
       {
         "run": 5,
         "total": 94,
         "passed": 94,
         "failed": 0,
-        "durationMs": 537.93
+        "durationMs": 389.25
       },
       {
         "run": 6,
         "total": 94,
         "passed": 94,
         "failed": 0,
-        "durationMs": 561.56
+        "durationMs": 377.41
       },
       {
         "run": 7,
         "total": 94,
         "passed": 94,
         "failed": 0,
-        "durationMs": 587.59
+        "durationMs": 363.75
       },
       {
         "run": 8,
         "total": 94,
         "passed": 94,
         "failed": 0,
-        "durationMs": 548.98
+        "durationMs": 410.25
       },
       {
         "run": 9,
         "total": 94,
         "passed": 94,
         "failed": 0,
-        "durationMs": 600.23
+        "durationMs": 398.38
       },
       {
         "run": 10,
         "total": 94,
         "passed": 94,
         "failed": 0,
-        "durationMs": 621.24
+        "durationMs": 380.92
       }
     ],
     "note": "La prueba [flaky-simulada] es artificial y existe para validar el detector."
@@ -415,548 +415,548 @@
     "suites": [
       {
         "name": "[integración] AuthService",
-        "avgMs": 411.036,
-        "maxMs": 534.087
+        "avgMs": 274.898,
+        "maxMs": 426.062
       },
       {
         "name": "Framework híbrido",
-        "avgMs": 38.705,
-        "maxMs": 52.083
+        "avgMs": 33.145,
+        "maxMs": 39.331
       },
       {
         "name": "[espías] createAdvancedSpy",
-        "avgMs": 18.079,
-        "maxMs": 29.054
+        "avgMs": 24.757,
+        "maxMs": 31.876
       },
       {
         "name": "[integración] Checkout + PaymentGateway + InventoryService",
-        "avgMs": 16.031,
-        "maxMs": 24.459
+        "avgMs": 12.119,
+        "maxMs": 18.414
       },
       {
         "name": "Búsqueda binaria · pruebas basadas en propiedades",
-        "avgMs": 11.65,
-        "maxMs": 13.512
+        "avgMs": 7.446,
+        "maxMs": 13.657
       },
       {
         "name": "[auto-tipos] sumarHasta",
-        "avgMs": 5.47,
-        "maxMs": 6.546
-      },
-      {
-        "name": "[auto-tipos] sumaHasta",
-        "avgMs": 4.728,
-        "maxMs": 7.99
+        "avgMs": 3.298,
+        "maxMs": 5.732
       },
       {
         "name": "[auto-tipos] busquedaBinaria",
-        "avgMs": 4.648,
-        "maxMs": 6.794
+        "avgMs": 2.682,
+        "maxMs": 4.565
+      },
+      {
+        "name": "[auto-tipos] sumaHasta",
+        "avgMs": 2.642,
+        "maxMs": 4.729
       },
       {
         "name": "Búsqueda binaria · pruebas de contrato",
-        "avgMs": 2.3,
-        "maxMs": 2.925
+        "avgMs": 1.447,
+        "maxMs": 2.427
       },
       {
         "name": "Búsqueda binaria · ejemplos y bordes",
-        "avgMs": 1.764,
-        "maxMs": 2.812
+        "avgMs": 1.032,
+        "maxMs": 1.684
       },
       {
         "name": "[integración] ciclo de vida del registro",
-        "avgMs": 1.401,
-        "maxMs": 2.433
+        "avgMs": 0.896,
+        "maxMs": 1.42
       },
       {
         "name": "Integración automática: subtotal → IVA → redondeo",
-        "avgMs": 1.344,
-        "maxMs": 2.082
+        "avgMs": 0.734,
+        "maxMs": 1.302
       },
       {
         "name": "[auto-tipos] buildTypeCases",
-        "avgMs": 1.243,
-        "maxMs": 2.019
+        "avgMs": 0.634,
+        "maxMs": 0.859
       },
       {
         "name": "[flaky-simulada] red",
-        "avgMs": 0.723,
-        "maxMs": 2.926
+        "avgMs": 0.353,
+        "maxMs": 1.262
       }
     ],
     "cases": [
       {
         "name": "[integración] AuthService autentica, rechaza y bloquea tras tres intentos",
-        "avgMs": 410.865,
-        "maxMs": 533.856
+        "avgMs": 274.793,
+        "maxMs": 425.919
       },
       {
         "name": "[espías] createAdvancedSpy simula latencia dentro del rango e inyecta fallos en la llamada indicada",
-        "avgMs": 16.778,
-        "maxMs": 28.147
+        "avgMs": 23.934,
+        "maxMs": 31.006
       },
       {
         "name": "Framework híbrido el espía simula latencia en milisegundos",
-        "avgMs": 12.876,
-        "maxMs": 19.767
-      },
-      {
-        "name": "Framework híbrido propiedad con fast-check: el orden de los artículos no cambia el total",
-        "avgMs": 11.654,
-        "maxMs": 15.599
+        "avgMs": 16.609,
+        "maxMs": 22.188
       },
       {
         "name": "[integración] Checkout + PaymentGateway + InventoryService revierte la reserva cuando la pasarela lanza un error",
-        "avgMs": 10.309,
-        "maxMs": 18.718
+        "avgMs": 8.317,
+        "maxMs": 14.872
+      },
+      {
+        "name": "Framework híbrido propiedad con fast-check: el orden de los artículos no cambia el total",
+        "avgMs": 7.014,
+        "maxMs": 11.812
       },
       {
         "name": "Framework híbrido propiedad: el total nunca es menor que el subtotal (100 pedidos generados)",
-        "avgMs": 3.8,
-        "maxMs": 4.4
-      },
-      {
-        "name": "Framework híbrido el espía registra la notificación del pedido",
-        "avgMs": 3.315,
-        "maxMs": 5.342
-      },
-      {
-        "name": "Búsqueda binaria · pruebas basadas en propiedades si devuelve -1, el valor no está en la lista",
-        "avgMs": 2.948,
-        "maxMs": 4.696
-      },
-      {
-        "name": "Framework híbrido el espía respeta secuencias de retorno e inyecta fallos",
-        "avgMs": 2.921,
-        "maxMs": 4.332
-      },
-      {
-        "name": "Búsqueda binaria · pruebas basadas en propiedades si devuelve una posición, en esa posición está el valor",
-        "avgMs": 2.775,
-        "maxMs": 3.774
+        "avgMs": 2.49,
+        "maxMs": 4.131
       },
       {
         "name": "Búsqueda binaria · pruebas basadas en propiedades es determinista y no modifica la lista",
-        "avgMs": 2.641,
-        "maxMs": 3.561
+        "avgMs": 2.428,
+        "maxMs": 4.278
+      },
+      {
+        "name": "Framework híbrido el espía registra la notificación del pedido",
+        "avgMs": 2.257,
+        "maxMs": 3.415
+      },
+      {
+        "name": "Framework híbrido el espía respeta secuencias de retorno e inyecta fallos",
+        "avgMs": 2.08,
+        "maxMs": 3.68
+      },
+      {
+        "name": "Búsqueda binaria · pruebas basadas en propiedades si devuelve una posición, en esa posición está el valor",
+        "avgMs": 1.703,
+        "maxMs": 2.963
       },
       {
         "name": "Búsqueda binaria · pruebas basadas en propiedades lee como máximo floor(log2 n) + 1 elementos",
-        "avgMs": 2.54,
-        "maxMs": 3.34
+        "avgMs": 1.539,
+        "maxMs": 2.614
+      },
+      {
+        "name": "Búsqueda binaria · pruebas basadas en propiedades si devuelve -1, el valor no está en la lista",
+        "avgMs": 1.475,
+        "maxMs": 3.302
       },
       {
         "name": "[integración] Checkout + PaymentGateway + InventoryService completa el flujo y descuenta inventario",
-        "avgMs": 1.992,
-        "maxMs": 2.43
+        "avgMs": 1.371,
+        "maxMs": 3.095
       },
       {
         "name": "Framework híbrido genera 100 valores del tipo pedido",
-        "avgMs": 1.38,
-        "maxMs": 1.815
+        "avgMs": 0.933,
+        "maxMs": 1.427
       },
       {
         "name": "[integración] Checkout + PaymentGateway + InventoryService rechaza montos sobre el límite y pedidos vacíos",
-        "avgMs": 0.98,
-        "maxMs": 1.352
-      },
-      {
-        "name": "[auto-tipos] sumarHasta valid: ([1,3,5,7,9], 7)",
-        "avgMs": 0.792,
-        "maxMs": 0.894
-      },
-      {
-        "name": "[auto-tipos] buildTypeCases cubre valores válidos, de borde e inválidos",
-        "avgMs": 0.792,
-        "maxMs": 1.264
-      },
-      {
-        "name": "[integración] Checkout + PaymentGateway + InventoryService revierte la reserva cuando el pago es rechazado",
-        "avgMs": 0.779,
-        "maxMs": 1.207
-      },
-      {
-        "name": "Búsqueda binaria · pruebas de contrato acepta entradas válidas",
-        "avgMs": 0.743,
-        "maxMs": 0.927
-      },
-      {
-        "name": "Búsqueda binaria · ejemplos y bordes rechaza tipos inválidos con un mensaje específico",
-        "avgMs": 0.74,
-        "maxMs": 1.278
-      },
-      {
-        "name": "[integración] Checkout + PaymentGateway + InventoryService reserva antes de cobrar",
-        "avgMs": 0.713,
-        "maxMs": 1.118
-      },
-      {
-        "name": "[integración] Checkout + PaymentGateway + InventoryService no cobra si no hay existencias y libera lo ya reservado",
-        "avgMs": 0.666,
-        "maxMs": 1.168
-      },
-      {
-        "name": "Búsqueda binaria · pruebas de contrato detecta violaciones de precondición",
-        "avgMs": 0.658,
-        "maxMs": 1.004
-      },
-      {
-        "name": "[integración] ciclo de vida del registro construye por dependencias y destruye en orden inverso",
-        "avgMs": 0.656,
-        "maxMs": 1.023
-      },
-      {
-        "name": "Búsqueda binaria · pruebas de contrato detecta violaciones de postcondición e invariante",
-        "avgMs": 0.647,
-        "maxMs": 0.802
-      },
-      {
-        "name": "[flaky-simulada] red responde antes del timeout (latencia variable 20-180 ms)",
-        "avgMs": 0.591,
-        "maxMs": 2.512
-      },
-      {
-        "name": "[integración] ciclo de vida del registro detecta dependencias circulares, ausentes y duplicadas",
-        "avgMs": 0.515,
+        "avgMs": 0.642,
         "maxMs": 1
       },
       {
-        "name": "Búsqueda binaria · ejemplos y bordes encuentra cada posición de un arreglo",
-        "avgMs": 0.507,
-        "maxMs": 0.836
+        "name": "[integración] Checkout + PaymentGateway + InventoryService revierte la reserva cuando el pago es rechazado",
+        "avgMs": 0.471,
+        "maxMs": 0.753
       },
       {
-        "name": "[espías] createAdvancedSpy failRate = 1 falla siempre con el error indicado",
-        "avgMs": 0.477,
-        "maxMs": 0.716
+        "name": "Búsqueda binaria · pruebas de contrato acepta entradas válidas",
+        "avgMs": 0.462,
+        "maxMs": 0.736
       },
       {
-        "name": "[espías] createAdvancedSpy registra argumentos y respeta returnSequence repitiendo el último valor",
-        "avgMs": 0.455,
-        "maxMs": 0.569
+        "name": "[integración] Checkout + PaymentGateway + InventoryService reserva antes de cobrar",
+        "avgMs": 0.46,
+        "maxMs": 0.667
       },
       {
-        "name": "[auto-tipos] sumaHasta valid: ([1,3,5,7,9], 7)",
-        "avgMs": 0.395,
-        "maxMs": 0.714
+        "name": "[auto-tipos] sumarHasta valid: ([1,3,5,7,9], 7)",
+        "avgMs": 0.459,
+        "maxMs": 0.75
       },
       {
-        "name": "[auto-tipos] sumarHasta invalid: (null, 7)",
-        "avgMs": 0.369,
-        "maxMs": 0.672
+        "name": "[integración] Checkout + PaymentGateway + InventoryService no cobra si no hay existencias y libera lo ya reservado",
+        "avgMs": 0.457,
+        "maxMs": 0.914
       },
       {
-        "name": "[auto-tipos] busquedaBinaria valid: ([1,3,5,7,9], 7)",
-        "avgMs": 0.352,
-        "maxMs": 1.175
+        "name": "[integración] ciclo de vida del registro construye por dependencias y destruye en orden inverso",
+        "avgMs": 0.427,
+        "maxMs": 0.674
       },
       {
-        "name": "Integración automática: subtotal → IVA → redondeo [{\"precio\":10,\"cantidad\":2}] → 23",
-        "avgMs": 0.328,
+        "name": "Búsqueda binaria · ejemplos y bordes rechaza tipos inválidos con un mensaje específico",
+        "avgMs": 0.419,
+        "maxMs": 0.708
+      },
+      {
+        "name": "Búsqueda binaria · pruebas de contrato detecta violaciones de postcondición e invariante",
+        "avgMs": 0.416,
+        "maxMs": 0.69
+      },
+      {
+        "name": "Búsqueda binaria · pruebas de contrato detecta violaciones de precondición",
+        "avgMs": 0.406,
+        "maxMs": 0.658
+      },
+      {
+        "name": "[auto-tipos] buildTypeCases cubre valores válidos, de borde e inválidos",
+        "avgMs": 0.404,
         "maxMs": 0.502
       },
       {
-        "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], -1)",
-        "avgMs": 0.31,
-        "maxMs": 1.272
+        "name": "[espías] createAdvancedSpy registra argumentos y respeta returnSequence repitiendo el último valor",
+        "avgMs": 0.313,
+        "maxMs": 0.604
       },
       {
-        "name": "[auto-tipos] buildTypeCases rechaza tipos no soportados",
-        "avgMs": 0.274,
-        "maxMs": 0.451
+        "name": "[integración] ciclo de vida del registro detecta dependencias circulares, ausentes y duplicadas",
+        "avgMs": 0.311,
+        "maxMs": 0.499
       },
       {
-        "name": "[auto-tipos] sumarHasta edge: ([1,3,5,7,9], -1000000)",
-        "avgMs": 0.268,
-        "maxMs": 0.437
+        "name": "Búsqueda binaria · ejemplos y bordes encuentra cada posición de un arreglo",
+        "avgMs": 0.309,
+        "maxMs": 0.478
       },
       {
-        "name": "Integración automática: subtotal → IVA → redondeo [{\"precio\":0.1,\"cantidad\":3}] → 0.35",
-        "avgMs": 0.267,
-        "maxMs": 0.432
+        "name": "[espías] createAdvancedSpy failRate = 1 falla siempre con el error indicado",
+        "avgMs": 0.292,
+        "maxMs": 0.438
       },
       {
-        "name": "Integración automática: subtotal → IVA → redondeo [] → 0",
-        "avgMs": 0.254,
-        "maxMs": 0.358
+        "name": "[flaky-simulada] red responde antes del timeout (latencia variable 20-180 ms)",
+        "avgMs": 0.284,
+        "maxMs": 1.096
       },
       {
-        "name": "Búsqueda binaria · ejemplos y bordes devuelve -1 en ausentes, extremos y arreglo vacío",
-        "avgMs": 0.252,
-        "maxMs": 0.56
+        "name": "[auto-tipos] sumaHasta valid: ([1,3,5,7,9], 7)",
+        "avgMs": 0.237,
+        "maxMs": 0.428
       },
       {
-        "name": "[auto-tipos] busquedaBinaria edge: ([], 7)",
-        "avgMs": 0.244,
-        "maxMs": 0.625
+        "name": "[auto-tipos] sumarHasta invalid: (null, 7)",
+        "avgMs": 0.206,
+        "maxMs": 0.351
       },
       {
-        "name": "[auto-tipos] busquedaBinaria valid: ([2,4,6], 7)",
-        "avgMs": 0.243,
-        "maxMs": 0.729
-      },
-      {
-        "name": "[auto-tipos] sumaHasta valid: ([2,4,6], 7)",
-        "avgMs": 0.241,
-        "maxMs": 0.388
-      },
-      {
-        "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], 0)",
-        "avgMs": 0.208,
-        "maxMs": 0.511
-      },
-      {
-        "name": "[auto-tipos] sumaHasta invalid: (null, 7)",
-        "avgMs": 0.204,
-        "maxMs": 0.384
-      },
-      {
-        "name": "[auto-tipos] sumarHasta valid: ([2,4,6], 7)",
-        "avgMs": 0.202,
-        "maxMs": 0.251
-      },
-      {
-        "name": "[auto-tipos] sumaHasta edge: ([0], 7)",
-        "avgMs": 0.198,
-        "maxMs": 0.511
-      },
-      {
-        "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], null)",
-        "avgMs": 0.197,
-        "maxMs": 0.466
-      },
-      {
-        "name": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], \"5\")",
-        "avgMs": 0.19,
-        "maxMs": 0.341
-      },
-      {
-        "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], -1000000)",
-        "avgMs": 0.185,
-        "maxMs": 0.288
-      },
-      {
-        "name": "[auto-tipos] sumaHasta edge: ([7,7,7], 7)",
-        "avgMs": 0.184,
+        "name": "[auto-tipos] busquedaBinaria valid: ([1,3,5,7,9], 7)",
+        "avgMs": 0.192,
         "maxMs": 0.308
       },
       {
-        "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], 9007199254740991)",
-        "avgMs": 0.183,
-        "maxMs": 0.384
+        "name": "Integración automática: subtotal → IVA → redondeo [{\"precio\":10,\"cantidad\":2}] → 23",
+        "avgMs": 0.171,
+        "maxMs": 0.323
       },
       {
-        "name": "[auto-tipos] busquedaBinaria edge: ([0], 7)",
-        "avgMs": 0.177,
+        "name": "[auto-tipos] sumarHasta edge: ([1,3,5,7,9], -1000000)",
+        "avgMs": 0.162,
+        "maxMs": 0.38
+      },
+      {
+        "name": "Integración automática: subtotal → IVA → redondeo [{\"precio\":0.1,\"cantidad\":3}] → 0.35",
+        "avgMs": 0.155,
+        "maxMs": 0.283
+      },
+      {
+        "name": "Búsqueda binaria · ejemplos y bordes devuelve -1 en ausentes, extremos y arreglo vacío",
+        "avgMs": 0.145,
+        "maxMs": 0.236
+      },
+      {
+        "name": "[auto-tipos] buildTypeCases rechaza tipos no soportados",
+        "avgMs": 0.144,
         "maxMs": 0.243
       },
       {
-        "name": "[auto-tipos] sumarHasta edge: ([0], 7)",
-        "avgMs": 0.17,
-        "maxMs": 0.222
+        "name": "Integración automática: subtotal → IVA → redondeo [] → 0",
+        "avgMs": 0.134,
+        "maxMs": 0.226
+      },
+      {
+        "name": "[auto-tipos] sumaHasta valid: ([2,4,6], 7)",
+        "avgMs": 0.134,
+        "maxMs": 0.251
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([7,7,7], 7)",
+        "avgMs": 0.127,
+        "maxMs": 0.272
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([], 7)",
+        "avgMs": 0.124,
+        "maxMs": 0.214
+      },
+      {
+        "name": "[auto-tipos] sumarHasta valid: ([2,4,6], 7)",
+        "avgMs": 0.123,
+        "maxMs": 0.208
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], -1000000)",
+        "avgMs": 0.118,
+        "maxMs": 0.186
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], -1)",
+        "avgMs": 0.117,
+        "maxMs": 0.191
       },
       {
         "name": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], null)",
-        "avgMs": 0.17,
-        "maxMs": 0.238
+        "avgMs": 0.115,
+        "maxMs": 0.227
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: (null, 7)",
+        "avgMs": 0.114,
+        "maxMs": 0.192
       },
       {
         "name": "[auto-tipos] sumarHasta edge: ([1,3,5,7,9], -1)",
-        "avgMs": 0.166,
-        "maxMs": 0.189
+        "avgMs": 0.113,
+        "maxMs": 0.259
+      },
+      {
+        "name": "[auto-tipos] sumarHasta edge: ([0], 7)",
+        "avgMs": 0.112,
+        "maxMs": 0.178
       },
       {
         "name": "[auto-tipos] sumarHasta edge: ([1,3,5,7,9], 9007199254740991)",
-        "avgMs": 0.166,
-        "maxMs": 0.19
+        "avgMs": 0.107,
+        "maxMs": 0.215
       },
       {
-        "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], null)",
-        "avgMs": 0.164,
-        "maxMs": 0.3
-      },
-      {
-        "name": "[auto-tipos] sumaHasta edge: ([-9,-5,-1], 7)",
-        "avgMs": 0.164,
-        "maxMs": 0.293
+        "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], 0)",
+        "avgMs": 0.107,
+        "maxMs": 0.219
       },
       {
         "name": "[auto-tipos] busquedaBinaria invalid: (null, 7)",
-        "avgMs": 0.163,
-        "maxMs": 0.29
-      },
-      {
-        "name": "[auto-tipos] sumaHasta valid: ([1,3,5,7,9], 42.5)",
-        "avgMs": 0.162,
-        "maxMs": 0.292
+        "avgMs": 0.106,
+        "maxMs": 0.219
       },
       {
         "name": "[auto-tipos] busquedaBinaria valid: ([1,3,5,7,9], 42.5)",
-        "avgMs": 0.161,
-        "maxMs": 0.264
-      },
-      {
-        "name": "[auto-tipos] sumarHasta valid: ([1,3,5,7,9], 42.5)",
-        "avgMs": 0.159,
-        "maxMs": 0.187
-      },
-      {
-        "name": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], NaN)",
-        "avgMs": 0.159,
-        "maxMs": 0.275
-      },
-      {
-        "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], NaN)",
-        "avgMs": 0.159,
-        "maxMs": 0.419
-      },
-      {
-        "name": "[auto-tipos] sumaHasta edge: ([], 7)",
-        "avgMs": 0.158,
-        "maxMs": 0.278
-      },
-      {
-        "name": "[auto-tipos] sumarHasta edge: ([-9,-5,-1], 7)",
-        "avgMs": 0.157,
-        "maxMs": 0.228
-      },
-      {
-        "name": "[auto-tipos] sumarHasta invalid: (undefined, 7)",
-        "avgMs": 0.154,
-        "maxMs": 0.175
-      },
-      {
-        "name": "[auto-tipos] sumarHasta edge: ([], 7)",
-        "avgMs": 0.153,
-        "maxMs": 0.183
-      },
-      {
-        "name": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], undefined)",
-        "avgMs": 0.147,
-        "maxMs": 0.169
-      },
-      {
-        "name": "[auto-tipos] busquedaBinaria edge: ([-9,-5,-1], 7)",
-        "avgMs": 0.147,
-        "maxMs": 0.226
-      },
-      {
-        "name": "[auto-tipos] sumarHasta invalid: ([\"a\",\"b\"], 7)",
-        "avgMs": 0.143,
-        "maxMs": 0.182
-      },
-      {
-        "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], undefined)",
-        "avgMs": 0.143,
-        "maxMs": 0.26
-      },
-      {
-        "name": "[auto-tipos] sumarHasta edge: ([1,3,5,7,9], 0)",
-        "avgMs": 0.142,
-        "maxMs": 0.169
-      },
-      {
-        "name": "[auto-tipos] sumarHasta edge: ([7,7,7], 7)",
-        "avgMs": 0.14,
-        "maxMs": 0.21
-      },
-      {
-        "name": "[auto-tipos] sumaHasta invalid: (undefined, 7)",
-        "avgMs": 0.139,
-        "maxMs": 0.235
-      },
-      {
-        "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], 9007199254740991)",
-        "avgMs": 0.138,
-        "maxMs": 0.311
-      },
-      {
-        "name": "[auto-tipos] busquedaBinaria edge: ([7,7,7], 7)",
-        "avgMs": 0.136,
-        "maxMs": 0.172
-      },
-      {
-        "name": "[auto-tipos] sumaHasta invalid: (\"abc\", 7)",
-        "avgMs": 0.133,
-        "maxMs": 0.226
-      },
-      {
-        "name": "[auto-tipos] sumarHasta invalid: (42, 7)",
-        "avgMs": 0.132,
-        "maxMs": 0.177
-      },
-      {
-        "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], \"5\")",
-        "avgMs": 0.132,
-        "maxMs": 0.245
-      },
-      {
-        "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], -1000000)",
-        "avgMs": 0.131,
-        "maxMs": 0.242
-      },
-      {
-        "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], 0)",
-        "avgMs": 0.129,
-        "maxMs": 0.254
-      },
-      {
-        "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], undefined)",
-        "avgMs": 0.128,
-        "maxMs": 0.228
-      },
-      {
-        "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], \"5\")",
-        "avgMs": 0.126,
-        "maxMs": 0.168
-      },
-      {
-        "name": "[auto-tipos] sumaHasta invalid: (42, 7)",
-        "avgMs": 0.126,
-        "maxMs": 0.225
-      },
-      {
-        "name": "[auto-tipos] sumarHasta invalid: (\"abc\", 7)",
-        "avgMs": 0.124,
-        "maxMs": 0.148
-      },
-      {
-        "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], -1)",
-        "avgMs": 0.124,
-        "maxMs": 0.254
-      },
-      {
-        "name": "[auto-tipos] sumaHasta invalid: ([\"a\",\"b\"], 7)",
-        "avgMs": 0.123,
-        "maxMs": 0.222
-      },
-      {
-        "name": "[auto-tipos] busquedaBinaria invalid: (undefined, 7)",
-        "avgMs": 0.121,
-        "maxMs": 0.207
-      },
-      {
-        "name": "[auto-tipos] busquedaBinaria invalid: ([\"a\",\"b\"], 7)",
-        "avgMs": 0.112,
-        "maxMs": 0.183
-      },
-      {
-        "name": "[auto-tipos] busquedaBinaria invalid: (\"abc\", 7)",
-        "avgMs": 0.11,
+        "avgMs": 0.106,
         "maxMs": 0.18
       },
       {
-        "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], NaN)",
-        "avgMs": 0.11,
-        "maxMs": 0.144
+        "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], null)",
+        "avgMs": 0.104,
+        "maxMs": 0.187
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], 9007199254740991)",
+        "avgMs": 0.103,
+        "maxMs": 0.235
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: (undefined, 7)",
+        "avgMs": 0.103,
+        "maxMs": 0.175
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria valid: ([2,4,6], 7)",
+        "avgMs": 0.101,
+        "maxMs": 0.166
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([0], 7)",
+        "avgMs": 0.101,
+        "maxMs": 0.162
+      },
+      {
+        "name": "[auto-tipos] sumarHasta edge: ([], 7)",
+        "avgMs": 0.1,
+        "maxMs": 0.168
+      },
+      {
+        "name": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], \"5\")",
+        "avgMs": 0.098,
+        "maxMs": 0.146
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([-9,-5,-1], 7)",
+        "avgMs": 0.097,
+        "maxMs": 0.161
+      },
+      {
+        "name": "[auto-tipos] sumaHasta valid: ([1,3,5,7,9], 42.5)",
+        "avgMs": 0.097,
+        "maxMs": 0.134
+      },
+      {
+        "name": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], undefined)",
+        "avgMs": 0.095,
+        "maxMs": 0.164
+      },
+      {
+        "name": "[auto-tipos] sumarHasta valid: ([1,3,5,7,9], 42.5)",
+        "avgMs": 0.092,
+        "maxMs": 0.143
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([7,7,7], 7)",
+        "avgMs": 0.092,
+        "maxMs": 0.148
+      },
+      {
+        "name": "[auto-tipos] sumarHasta edge: ([-9,-5,-1], 7)",
+        "avgMs": 0.091,
+        "maxMs": 0.137
+      },
+      {
+        "name": "[auto-tipos] sumarHasta invalid: ([1,3,5,7,9], NaN)",
+        "avgMs": 0.091,
+        "maxMs": 0.166
+      },
+      {
+        "name": "[auto-tipos] sumarHasta invalid: (undefined, 7)",
+        "avgMs": 0.089,
+        "maxMs": 0.145
+      },
+      {
+        "name": "[auto-tipos] sumarHasta edge: ([1,3,5,7,9], 0)",
+        "avgMs": 0.088,
+        "maxMs": 0.148
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], undefined)",
+        "avgMs": 0.087,
+        "maxMs": 0.17
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], null)",
+        "avgMs": 0.086,
+        "maxMs": 0.152
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: (undefined, 7)",
+        "avgMs": 0.084,
+        "maxMs": 0.178
+      },
+      {
+        "name": "[auto-tipos] sumarHasta edge: ([7,7,7], 7)",
+        "avgMs": 0.083,
+        "maxMs": 0.13
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([], 7)",
+        "avgMs": 0.083,
+        "maxMs": 0.21
+      },
+      {
+        "name": "[auto-tipos] sumarHasta invalid: (\"abc\", 7)",
+        "avgMs": 0.079,
+        "maxMs": 0.153
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], \"5\")",
+        "avgMs": 0.079,
+        "maxMs": 0.12
+      },
+      {
+        "name": "[auto-tipos] sumarHasta invalid: ([\"a\",\"b\"], 7)",
+        "avgMs": 0.078,
+        "maxMs": 0.128
+      },
+      {
+        "name": "[auto-tipos] sumarHasta invalid: (42, 7)",
+        "avgMs": 0.077,
+        "maxMs": 0.127
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], 0)",
+        "avgMs": 0.077,
+        "maxMs": 0.156
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], 9007199254740991)",
+        "avgMs": 0.077,
+        "maxMs": 0.202
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([0], 7)",
+        "avgMs": 0.076,
+        "maxMs": 0.157
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], -1000000)",
+        "avgMs": 0.076,
+        "maxMs": 0.163
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: (\"abc\", 7)",
+        "avgMs": 0.075,
+        "maxMs": 0.126
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: ([\"a\",\"b\"], 7)",
+        "avgMs": 0.075,
+        "maxMs": 0.118
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([-9,-5,-1], 7)",
+        "avgMs": 0.075,
+        "maxMs": 0.165
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: (\"abc\", 7)",
+        "avgMs": 0.074,
+        "maxMs": 0.13
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], undefined)",
+        "avgMs": 0.073,
+        "maxMs": 0.115
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], -1)",
+        "avgMs": 0.073,
+        "maxMs": 0.161
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], \"5\")",
+        "avgMs": 0.073,
+        "maxMs": 0.094
       },
       {
         "name": "[auto-tipos] busquedaBinaria invalid: (42, 7)",
-        "avgMs": 0.105,
-        "maxMs": 0.191
+        "avgMs": 0.071,
+        "maxMs": 0.112
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], NaN)",
+        "avgMs": 0.07,
+        "maxMs": 0.098
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], NaN)",
+        "avgMs": 0.069,
+        "maxMs": 0.114
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: ([\"a\",\"b\"], 7)",
+        "avgMs": 0.068,
+        "maxMs": 0.088
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: (42, 7)",
+        "avgMs": 0.065,
+        "maxMs": 0.087
       }
     ],
-    "avgRunMs": 632.44
+    "avgRunMs": 437.8
   },
   "coverageVsDefects": {
     "total": {
