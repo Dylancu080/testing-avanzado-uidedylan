@@ -1,7 +1,8 @@
 'use strict';
 /**
- * Motor codeless estilo TestCraft: ejecuta flujos descritos en steps.json → data/codeless.json
- * Valida API y el HTML servido (no abre un navegador real).
+ * Motor codeless estilo TestCraft → data/codeless.json. Dos fuentes, ninguna requiere programar:
+ *   1) casos_sin_codigo.csv: una fila por caso de búsqueda binaria,
+ *   2) steps.json: flujos de API y del HTML servido (no abre un navegador real).
  */
 const fs = require('node:fs');
 const path = require('node:path');
@@ -75,10 +76,36 @@ const listen = (app) => new Promise((resolve, reject) => {
   const server = app.listen(0, '127.0.0.1', (error) => (error ? reject(error) : resolve(server)));
 });
 
+/** Carga la función de p1s2 sin registrar sus pruebas (fuera de Jasmine no existe `describe`). */
+function loadBinarySearch() {
+  globalThis.describe ??= () => {}; // sustituto vacío: aquí solo interesa la función
+  return require('../../p1s2_busqueda_avanzada.spec.js').busquedaBinaria;
+}
+
+/** Ejecuta cada fila de la tabla `descripcion;lista;valor;esperado`. */
+function runTable(csvFile = path.join(__dirname, '..', '..', 'casos_sin_codigo.csv')) {
+  const search = loadBinarySearch(); // función bajo prueba
+  const rows = fs.readFileSync(csvFile, 'utf8').split(/\r?\n/).slice(1).filter((l) => l.trim()); // sin encabezado
+  return rows.map((row) => {
+    const [description, list, value, expected] = row.split(';'); // columnas separadas por ;
+    const numbers = list.trim() ? list.trim().split(/\s+/).map(Number) : []; // "1 3 5" → [1, 3, 5]
+    const startedAt = performance.now();
+    let step;
+    try {
+      const actual = search(numbers, Number(value)); // ejecuta el caso
+      check(actual === Number(expected), `devolvió ${actual}, se esperaba ${expected}`);
+      step = { action: 'buscar', status: 'PASS' };
+    } catch (error) {
+      step = { action: 'buscar', status: 'FAIL', error: error.message };
+    }
+    return { name: `CSV: ${description}`, status: step.status, durationMs: round(performance.now() - startedAt, 3), steps: [step] };
+  });
+}
+
 async function runCodeless(definitionFile = path.join(__dirname, 'steps.json')) {
   const { flows } = JSON.parse(fs.readFileSync(definitionFile, 'utf8'));
   const servers = { shop: await listen(createShop()), dashboard: await listen(createApp()) };
-  const results = [];
+  const results = runTable(); // primero la tabla CSV
   try {
     for (const flow of flows) {
       results.push(await runFlow(flow, `http://127.0.0.1:${servers[flow.target].address().port}`));
@@ -107,4 +134,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { runCodeless };
+module.exports = { runCodeless, runTable };

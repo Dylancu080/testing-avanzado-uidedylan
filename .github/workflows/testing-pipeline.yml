@@ -12,27 +12,35 @@ jobs:
   quality:
     name: Pipeline de calidad (5 etapas)
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5 # descarga el repositorio
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5 # Node para Jasmine, c8, Stryker y ESLint
         with:
           node-version: 22
           cache: npm
 
-      - name: Instalar dependencias
-        run: npm ci
+      - uses: actions/setup-python@v6 # Python para combinatoria, estadística y confiabilidad
+        with:
+          python-version: '3.11'
+          cache: pip
 
-      # Estático → unitarias/cobertura/mutación → combinatorias ML → codeless → confiabilidad
+      - name: Instalar dependencias
+        run: |
+          npm ci
+          pip install -r requirements.txt
+
       - name: Ejecutar pipeline
-        run: npm run pipeline
+        run: python p2s2_pipeline.py
 
       - name: Publicar resultados
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: quality-reports
           path: |
+            dashboard.html
             data/*.json
+            reports/mutation/mutation.json
             coverage/coverage-summary.json

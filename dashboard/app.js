@@ -1,4 +1,4 @@
-/* Dashboard: lee data/*.json y dibuja cada pestaña con Chart.js. */
+/* Dashboard: usa los datos incrustados en dashboard.html o, si se sirve con Express, lee data/*.json. */
 'use strict';
 
 const FILES = ['pipeline', 'lint', 'tests', 'mutation', 'metrics', 'codeless', 'orchestrator', 'statistics', 'reliability'];
@@ -72,7 +72,7 @@ const VIEWS = {
         Object.entries(s.metrics).map(([k, v]) => `${k}: ${v}`).join(' · '), s.notes.join(' · '),
       ])))
       + `<div class="grid">${card('Duración por etapa', canvas('c-stages', 'Duración por etapa en milisegundos'))}
-        ${card('Flujos codeless', table(['Flujo', 'Estado', 'Pasos', 'ms'], codeless.flows.map((f) => [f.name, badge(f.status), f.steps.length, f.durationMs])), 'Definidos en steps.json; validan API y HTML servido')}</div>`
+        ${card('Flujos codeless', table(['Flujo', 'Estado', 'Pasos', 'ms'], codeless.flows.map((f) => [f.name, badge(f.status), f.steps.length, f.durationMs])), 'casos_sin_codigo.csv y steps.json')}</div>`
       + (lint.issues.length ? card('Hallazgos de análisis estático', table(['Archivo', 'Línea', 'Regla', 'Mensaje'], lint.issues.map((i) => [i.file, i.line, i.rule, i.message]))) : '');
     return [html, () => chart('c-stages', 'bar', { labels: p.stages.map((s) => s.name), datasets: [bars('ms', p.stages.map((s) => s.durationMs), '--s1')] }, { horizontal: true, x: 'ms' })];
   },
@@ -85,7 +85,7 @@ const VIEWS = {
     const html = tiles([
       ['Pruebas superadas', `${t.totals.passed}/${t.totals.total}`],
       ['Mutation Score', `${m.mutationScore}%`],
-      ['Sin mutantes equivalentes', `${m.scoreExcludingEquivalents}%`],
+      ['Stryker', `${data.metrics.coverageVsDefects.target.defectDetection}%`],
       ['Casos auto-generados', t.cases.filter((c) => c.name.startsWith('[auto-tipos]')).length],
     ])
       + `<div class="grid">${card('Property-Based Testing', table(['Invariante', 'Ejecuciones', 'Resultado'], of('property').map((e) => [e.name, e.runs, yesNo(e.passed)])))}
@@ -95,7 +95,7 @@ const VIEWS = {
           x.id, x.line, { html: `<code>${escapeHtml(x.mutated)}</code>` },
           badge(x.status, x.status === 'killed' ? `muerto (${x.reason})` : `sobrevive${x.equivalent ? ' (equivalente)' : ''}`),
         ])))}</div>`
-      + card('Framework híbrido: integración y espías', table(['Caso', 'Estado', 'ms'], t.cases.filter((c) => /integración|espías/.test(c.name)).map((c) => [c.name, badge(c.status), c.durationMs])));
+      + card('Framework híbrido: integración y espías', table(['Caso', 'Estado', 'ms'], t.cases.filter((c) => /integra|espía/i.test(c.name)).map((c) => [c.name, badge(c.status), c.durationMs])));
     return [html, () => chart('c-mutants', 'bar', { labels: operators, datasets: [
       { ...bars('Muertos', operators.map((o) => count(o, 'killed')), '--s1'), stack: 'a' },
       { ...bars('Sobreviven', operators.map((o) => count(o, 'survived')), '--s2'), stack: 'a' },
@@ -155,7 +155,7 @@ const VIEWS = {
     const tools = Object.keys(s.descriptive);
     const colors = ['--s1', '--s2', '--s3'];
     const metrics = Object.entries(s.metrics);
-    const html = `<div class="card notice"><b>Datos simulados.</b> ${escapeHtml(s.disclaimer)} El historial de fallos también es sintético.</div>`
+    const html = `<div class="card notice">${escapeHtml(s.disclaimer)} El historial de fallos de confiabilidad es sintético.</div>`
       + `<div class="grid">${metrics.map(([key, label]) => card(label, canvas(`c-${key}`, `${label} por herramienta`), 'Media de 24 sprints')).join('')}</div>`
       + card('Media y varianza (σ²)', table(['Métrica', ...tools.flatMap((t) => [`${t}: media`, `${t}: σ²`])], metrics.map(([key, label]) => [
         label, ...tools.flatMap((t) => [s.descriptive[t][key].mean, s.descriptive[t][key].variance]),
@@ -208,8 +208,9 @@ function setTheme(theme) {
 }
 
 async function load() {
-  setTheme(localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
-  await Promise.all(FILES.map(async (name) => {
+  setTheme(new URLSearchParams(window.location.search).get('theme') || localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  Object.assign(data, window.DASHBOARD_DATA || {});
+  if (!window.DASHBOARD_DATA) await Promise.all(FILES.map(async (name) => {
     const response = await fetch(`data/${name}.json`, { cache: 'no-store' });
     if (response.ok) data[name] = await response.json();
   }));

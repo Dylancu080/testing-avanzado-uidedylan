@@ -4,7 +4,7 @@ const js = require('@eslint/js');
 const globals = require('globals');
 
 module.exports = [
-  { ignores: ['node_modules/**', 'coverage/**', 'data/**'] },
+  { ignores: ['node_modules/**', 'coverage/**', 'data/**', 'reports/**', '.stryker-tmp/**', '.mutants/**', 'Recursos_Evaluacion_Contacto/**', 'entregables/**', 'dashboard.html'] },
   js.configs.recommended,
   {
     files: ['**/*.js'],
