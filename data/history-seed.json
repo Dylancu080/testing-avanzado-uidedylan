@@ -1,0 +1,7207 @@
+{
+  "synthetic": true,
+  "seed": 2026,
+  "description": "Historial simulado de ejecuciones previas",
+  "runs": [
+    {
+      "id": "H-1",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-2",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-3",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-4",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-5",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-6",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-7",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-8",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-9",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-10",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-11",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-12",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-13",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-14",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-15",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-16",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-17",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-18",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-19",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-20",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-21",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-22",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-23",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-24",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-25",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-26",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-27",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-28",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-29",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-30",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-31",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-32",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-33",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-34",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-35",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-36",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-37",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-38",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-39",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-40",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-41",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-42",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-43",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-44",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-45",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-46",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-47",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-48",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-49",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-50",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-51",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-52",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-53",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-54",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-55",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-56",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-57",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-58",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-59",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-60",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-61",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-62",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-63",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-64",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-65",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-66",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-67",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-68",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-69",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-70",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-71",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-72",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-73",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-74",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-75",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-76",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-77",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-78",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-79",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-80",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-81",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-82",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-83",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-84",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-85",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-86",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-87",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-88",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-89",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-90",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-91",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-92",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-93",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-94",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-95",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-96",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-97",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-98",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-99",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-100",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-101",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-102",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-103",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-104",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-105",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-106",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-107",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-108",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-109",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-110",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-111",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-112",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-113",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-114",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-115",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-116",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-117",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-118",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-119",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-120",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-121",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-122",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-123",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-124",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-125",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-126",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-127",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-128",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-129",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-130",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-131",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-132",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-133",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-134",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-135",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-136",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-137",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-138",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-139",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-140",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-141",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-142",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-143",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-144",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-145",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-146",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-147",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-148",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-149",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-150",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-151",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-152",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-153",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-154",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-155",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-156",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-157",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-158",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-159",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-160",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-161",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-162",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-163",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-164",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-165",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-166",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-167",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-168",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-169",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-170",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-171",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-172",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-173",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-174",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-175",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-176",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-177",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-178",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-179",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-180",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-181",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-182",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-183",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-184",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-185",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-186",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-187",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-188",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-189",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-190",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-191",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-192",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-193",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-194",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-195",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-196",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-197",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-198",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-199",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-200",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-201",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-202",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-203",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-204",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-205",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-206",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-207",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-208",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-209",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-210",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-211",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-212",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-213",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-214",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-215",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-216",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-217",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-218",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-219",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-220",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-221",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-222",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-223",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-224",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-225",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-226",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-227",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-228",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-229",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-230",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-231",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-232",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-233",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-234",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-235",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-236",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-237",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-238",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-239",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-240",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-241",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-242",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-243",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-244",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-245",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-246",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-247",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-248",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-249",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-250",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-251",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-252",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-253",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-254",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-255",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-256",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-257",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-258",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-259",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-260",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-261",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-262",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-263",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-264",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-265",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-266",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-267",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-268",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-269",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-270",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-271",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-272",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-273",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-274",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-275",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-276",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-277",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-278",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-279",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-280",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-281",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-282",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-283",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-284",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-285",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-286",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-287",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-288",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-289",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-290",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-291",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-292",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-293",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-294",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-295",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-296",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-297",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-298",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-299",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-300",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-301",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-302",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-303",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-304",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-305",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-306",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-307",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-308",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-309",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-310",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-311",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-312",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-313",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-314",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-315",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-316",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-317",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-318",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-319",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-320",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-321",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-322",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-323",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-324",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-325",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-326",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-327",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-328",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-329",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-330",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-331",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-332",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-333",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-334",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-335",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-336",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-337",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-338",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-339",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-340",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-341",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-342",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-343",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-344",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-345",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-346",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-347",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-348",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-349",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-350",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-351",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-352",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-353",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-354",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-355",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-356",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-357",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-358",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-359",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-360",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-361",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-362",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-363",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-364",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-365",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-366",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-367",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-368",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-369",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-370",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-371",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-372",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-373",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-374",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-375",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-376",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-377",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-378",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-379",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-380",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-381",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-382",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-383",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-384",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-385",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-386",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-387",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-388",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-389",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-390",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-391",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-392",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-393",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-394",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-395",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-396",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-397",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-398",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-399",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-400",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-401",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-402",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-403",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-404",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-405",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-406",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-407",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-408",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-409",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-410",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-411",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-412",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-413",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-414",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-415",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-416",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-417",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-418",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-419",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-420",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-421",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-422",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-423",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-424",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-425",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-426",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-427",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-428",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-429",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-430",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-431",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-432",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-433",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-434",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-435",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-436",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-437",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-438",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-439",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-440",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-441",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-442",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-443",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-444",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-445",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-446",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-447",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-448",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-449",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-450",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-451",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-452",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-453",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-454",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-455",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-456",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-457",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-458",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-459",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-460",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-461",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-462",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-463",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-464",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-465",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-466",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-467",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-468",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-469",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-470",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-471",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-472",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-473",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-474",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-475",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-476",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-477",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-478",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-479",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-480",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-481",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-482",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-483",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-484",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-485",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-486",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-487",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-488",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-489",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-490",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-491",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-492",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-493",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-494",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-495",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-496",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-497",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-498",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-499",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-500",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-501",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-502",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-503",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-504",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-505",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-506",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-507",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-508",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-509",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-510",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-511",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-512",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-513",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-514",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-515",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-516",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-517",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-518",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-519",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-520",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-521",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-522",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-523",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-524",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-525",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-526",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-527",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-528",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-529",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-530",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-531",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-532",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-533",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-534",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-535",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-536",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-537",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-538",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-539",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-540",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-541",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-542",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-543",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-544",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-545",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-546",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-547",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-548",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-549",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-550",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-551",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-552",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-553",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-554",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-555",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-556",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-557",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-558",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-559",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-560",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-561",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-562",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-563",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-564",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-565",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-566",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-567",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-568",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-569",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-570",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-571",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-572",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-573",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-574",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-575",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-576",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-577",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-578",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-579",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-580",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-581",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-582",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-583",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-584",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-585",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-586",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-587",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-588",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-589",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-590",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-591",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-592",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-593",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-594",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-595",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-596",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-597",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-598",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-599",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-600",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-601",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-602",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-603",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-604",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-605",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-606",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-607",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-608",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-609",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-610",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-611",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-612",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-613",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-614",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-615",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-616",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-617",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-618",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-619",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-620",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-621",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-622",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-623",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-624",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-625",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-626",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-627",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-628",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-629",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-630",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-631",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-632",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-633",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-634",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-635",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-636",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-637",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-638",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-639",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-640",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-641",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-642",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-643",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-644",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-645",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-646",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-647",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-648",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-649",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-650",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-651",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-652",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-653",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-654",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-655",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-656",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-657",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-658",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-659",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-660",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-661",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-662",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-663",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-664",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-665",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-666",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-667",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-668",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-669",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-670",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-671",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-672",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-673",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-674",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-675",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-676",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-677",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-678",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-679",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-680",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-681",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-682",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-683",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-684",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-685",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-686",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-687",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-688",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-689",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-690",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-691",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-692",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-693",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-694",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-695",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-696",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-697",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-698",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-699",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-700",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-701",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-702",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-703",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-704",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-705",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-706",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-707",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-708",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-709",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-710",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-711",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-712",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-713",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-714",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-715",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-716",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-717",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-718",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-719",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-720",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-721",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-722",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-723",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-724",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-725",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-726",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-727",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-728",
+      "region": "Oceania",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-729",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-730",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-731",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-732",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-733",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-734",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-735",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-736",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-737",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-738",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-739",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-740",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-741",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-742",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-743",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-744",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-745",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-746",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-747",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-748",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-749",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-750",
+      "region": "Oceania",
+      "envio": "Estandar",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-751",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-752",
+      "region": "Europa",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-753",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-754",
+      "region": "Europa",
+      "envio": "RecogidaTienda",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-755",
+      "region": "Asia",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-756",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-757",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-758",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-759",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-760",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "TarjetaCredito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-761",
+      "region": "Norteamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-762",
+      "region": "Latinoamerica",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-763",
+      "region": "Asia",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-764",
+      "region": "Norteamerica",
+      "envio": "Express",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-765",
+      "region": "Oceania",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-766",
+      "region": "Norteamerica",
+      "envio": "Estandar",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-767",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Nuevo",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-768",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-769",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Mayorista",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-770",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-771",
+      "region": "Latinoamerica",
+      "envio": "Internacional",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-772",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-773",
+      "region": "Asia",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 0
+    },
+    {
+      "id": "H-774",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-775",
+      "region": "Latinoamerica",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-776",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-777",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-778",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-779",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Mayorista",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-780",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-781",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-782",
+      "region": "Latinoamerica",
+      "envio": "Express",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-783",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-784",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-785",
+      "region": "Oceania",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-786",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-787",
+      "region": "Oceania",
+      "envio": "RecogidaTienda",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-788",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "Transferencia",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-789",
+      "region": "Europa",
+      "envio": "MismoDia",
+      "cliente": "Mayorista",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-790",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 1
+    },
+    {
+      "id": "H-791",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Pesado",
+      "failed": 0
+    },
+    {
+      "id": "H-792",
+      "region": "Asia",
+      "envio": "Internacional",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-793",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Nuevo",
+      "pago": "Cripto",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-794",
+      "region": "Asia",
+      "envio": "MismoDia",
+      "cliente": "Invitado",
+      "pago": "TarjetaCredito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-795",
+      "region": "Norteamerica",
+      "envio": "Internacional",
+      "cliente": "Invitado",
+      "pago": "Cripto",
+      "peso": "Medio",
+      "failed": 1
+    },
+    {
+      "id": "H-796",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "VIP",
+      "pago": "TarjetaDebito",
+      "peso": "Pesado",
+      "failed": 1
+    },
+    {
+      "id": "H-797",
+      "region": "Latinoamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "PayPal",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-798",
+      "region": "Europa",
+      "envio": "Express",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-799",
+      "region": "Europa",
+      "envio": "Estandar",
+      "cliente": "VIP",
+      "pago": "Transferencia",
+      "peso": "Ligero",
+      "failed": 0
+    },
+    {
+      "id": "H-800",
+      "region": "Norteamerica",
+      "envio": "MismoDia",
+      "cliente": "Recurrente",
+      "pago": "TarjetaDebito",
+      "peso": "Medio",
+      "failed": 1
+    }
+  ]
+}

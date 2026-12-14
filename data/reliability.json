@@ -1,0 +1,869 @@
+{
+  "generatedAt": "2026-12-14T20:34:15.185Z",
+  "dataSource": "Historial de fallos SINTÉTICO (proceso de Poisson no homogéneo con semilla)",
+  "testingHours": 200,
+  "horizonHours": 24,
+  "thresholds": {
+    "VERDE": "R(24h) ≥ 0.90",
+    "AMARILLO": "R(24h) ≥ 0.75",
+    "ROJO": "R(24h) < 0.75"
+  },
+  "modules": [
+    {
+      "module": "Auth",
+      "file": "src/hybrid-framework/services/AuthService.js",
+      "cyclomaticComplexity": 9,
+      "usageWeight": 0.3,
+      "observedFailures": 23,
+      "logarithmic": {
+        "lambda0": 0.3033,
+        "theta": 0.072,
+        "rmse": 0.966
+      },
+      "nhpp": {
+        "a": 27.189,
+        "b": 0.0092,
+        "rmse": 0.937
+      },
+      "hybrid": {
+        "weightLogarithmic": 0.484,
+        "weightNhpp": 0.516,
+        "complexityFactor": 1.05,
+        "residualFailuresNhpp": 4.53,
+        "expectedFailuresNext100h": 4.37,
+        "mtbfHours": 16.6,
+        "reliability24h": 0.2653,
+        "release": "ROJO"
+      },
+      "backtest": {
+        "holdoutWeeks": 4,
+        "logarithmicErrorPct": 7.57,
+        "nhppErrorPct": 4.56
+      },
+      "curve": [
+        {
+          "t": 10,
+          "observed": 4,
+          "logarithmic": 2.744,
+          "nhpp": 2.391
+        },
+        {
+          "t": 20,
+          "observed": 5,
+          "logarithmic": 5.034,
+          "nhpp": 4.571
+        },
+        {
+          "t": 30,
+          "observed": 7,
+          "logarithmic": 7,
+          "nhpp": 6.56
+        },
+        {
+          "t": 40,
+          "observed": 9,
+          "logarithmic": 8.721,
+          "nhpp": 8.374
+        },
+        {
+          "t": 50,
+          "observed": 10,
+          "logarithmic": 10.253,
+          "nhpp": 10.029
+        },
+        {
+          "t": 60,
+          "observed": 11,
+          "logarithmic": 11.633,
+          "nhpp": 11.538
+        },
+        {
+          "t": 70,
+          "observed": 12,
+          "logarithmic": 12.888,
+          "nhpp": 12.914
+        },
+        {
+          "t": 80,
+          "observed": 12,
+          "logarithmic": 14.039,
+          "nhpp": 14.169
+        },
+        {
+          "t": 90,
+          "observed": 15,
+          "logarithmic": 15.102,
+          "nhpp": 15.314
+        },
+        {
+          "t": 100,
+          "observed": 17,
+          "logarithmic": 16.089,
+          "nhpp": 16.358
+        },
+        {
+          "t": 110,
+          "observed": 17,
+          "logarithmic": 17.011,
+          "nhpp": 17.311
+        },
+        {
+          "t": 120,
+          "observed": 18,
+          "logarithmic": 17.875,
+          "nhpp": 18.179
+        },
+        {
+          "t": 130,
+          "observed": 21,
+          "logarithmic": 18.689,
+          "nhpp": 18.971
+        },
+        {
+          "t": 140,
+          "observed": 21,
+          "logarithmic": 19.458,
+          "nhpp": 19.694
+        },
+        {
+          "t": 150,
+          "observed": 21,
+          "logarithmic": 20.186,
+          "nhpp": 20.353
+        },
+        {
+          "t": 160,
+          "observed": 21,
+          "logarithmic": 20.878,
+          "nhpp": 20.954
+        },
+        {
+          "t": 170,
+          "observed": 21,
+          "logarithmic": 21.538,
+          "nhpp": 21.502
+        },
+        {
+          "t": 180,
+          "observed": 21,
+          "logarithmic": 22.167,
+          "nhpp": 22.002
+        },
+        {
+          "t": 190,
+          "observed": 22,
+          "logarithmic": 22.769,
+          "nhpp": 22.458
+        },
+        {
+          "t": 200,
+          "observed": 23,
+          "logarithmic": 23.346,
+          "nhpp": 22.874
+        },
+        {
+          "t": 210,
+          "observed": null,
+          "logarithmic": 23.9,
+          "nhpp": 23.254
+        },
+        {
+          "t": 220,
+          "observed": null,
+          "logarithmic": 24.433,
+          "nhpp": 23.6
+        },
+        {
+          "t": 230,
+          "observed": null,
+          "logarithmic": 24.947,
+          "nhpp": 23.915
+        },
+        {
+          "t": 240,
+          "observed": null,
+          "logarithmic": 25.441,
+          "nhpp": 24.203
+        },
+        {
+          "t": 250,
+          "observed": null,
+          "logarithmic": 25.919,
+          "nhpp": 24.466
+        },
+        {
+          "t": 260,
+          "observed": null,
+          "logarithmic": 26.381,
+          "nhpp": 24.705
+        },
+        {
+          "t": 270,
+          "observed": null,
+          "logarithmic": 26.829,
+          "nhpp": 24.924
+        },
+        {
+          "t": 280,
+          "observed": null,
+          "logarithmic": 27.262,
+          "nhpp": 25.123
+        },
+        {
+          "t": 290,
+          "observed": null,
+          "logarithmic": 27.682,
+          "nhpp": 25.304
+        },
+        {
+          "t": 300,
+          "observed": null,
+          "logarithmic": 28.09,
+          "nhpp": 25.47
+        }
+      ]
+    },
+    {
+      "module": "Checkout",
+      "file": "src/hybrid-framework/services/CheckoutService.js",
+      "cyclomaticComplexity": 7,
+      "usageWeight": 0.35,
+      "observedFailures": 27,
+      "logarithmic": {
+        "lambda0": 0.707,
+        "theta": 0.102,
+        "rmse": 0.949
+      },
+      "nhpp": {
+        "a": 27.253,
+        "b": 0.01521,
+        "rmse": 1.35
+      },
+      "hybrid": {
+        "weightLogarithmic": 0.669,
+        "weightNhpp": 0.331,
+        "complexityFactor": 0.983,
+        "residualFailuresNhpp": 1.28,
+        "expectedFailuresNext100h": 3.62,
+        "mtbfHours": 19.5,
+        "reliability24h": 0.3293,
+        "release": "ROJO"
+      },
+      "backtest": {
+        "holdoutWeeks": 4,
+        "logarithmicErrorPct": 0.26,
+        "nhppErrorPct": 6.78
+      },
+      "curve": [
+        {
+          "t": 10,
+          "observed": 6,
+          "logarithmic": 5.323,
+          "nhpp": 3.844
+        },
+        {
+          "t": 20,
+          "observed": 9,
+          "logarithmic": 8.754,
+          "nhpp": 7.146
+        },
+        {
+          "t": 30,
+          "observed": 13,
+          "logarithmic": 11.291,
+          "nhpp": 9.983
+        },
+        {
+          "t": 40,
+          "observed": 14,
+          "logarithmic": 13.304,
+          "nhpp": 12.419
+        },
+        {
+          "t": 50,
+          "observed": 14,
+          "logarithmic": 14.974,
+          "nhpp": 14.511
+        },
+        {
+          "t": 60,
+          "observed": 16,
+          "logarithmic": 16.4,
+          "nhpp": 16.309
+        },
+        {
+          "t": 70,
+          "observed": 16,
+          "logarithmic": 17.645,
+          "nhpp": 17.852
+        },
+        {
+          "t": 80,
+          "observed": 17,
+          "logarithmic": 18.749,
+          "nhpp": 19.179
+        },
+        {
+          "t": 90,
+          "observed": 18,
+          "logarithmic": 19.742,
+          "nhpp": 20.318
+        },
+        {
+          "t": 100,
+          "observed": 21,
+          "logarithmic": 20.643,
+          "nhpp": 21.296
+        },
+        {
+          "t": 110,
+          "observed": 23,
+          "logarithmic": 21.468,
+          "nhpp": 22.136
+        },
+        {
+          "t": 120,
+          "observed": 23,
+          "logarithmic": 22.229,
+          "nhpp": 22.858
+        },
+        {
+          "t": 130,
+          "observed": 23,
+          "logarithmic": 22.936,
+          "nhpp": 23.478
+        },
+        {
+          "t": 140,
+          "observed": 24,
+          "logarithmic": 23.595,
+          "nhpp": 24.011
+        },
+        {
+          "t": 150,
+          "observed": 25,
+          "logarithmic": 24.212,
+          "nhpp": 24.468
+        },
+        {
+          "t": 160,
+          "observed": 25,
+          "logarithmic": 24.793,
+          "nhpp": 24.861
+        },
+        {
+          "t": 170,
+          "observed": 25,
+          "logarithmic": 25.341,
+          "nhpp": 25.198
+        },
+        {
+          "t": 180,
+          "observed": 26,
+          "logarithmic": 25.86,
+          "nhpp": 25.488
+        },
+        {
+          "t": 190,
+          "observed": 26,
+          "logarithmic": 26.353,
+          "nhpp": 25.737
+        },
+        {
+          "t": 200,
+          "observed": 27,
+          "logarithmic": 26.823,
+          "nhpp": 25.951
+        },
+        {
+          "t": 210,
+          "observed": null,
+          "logarithmic": 27.271,
+          "nhpp": 26.135
+        },
+        {
+          "t": 220,
+          "observed": null,
+          "logarithmic": 27.699,
+          "nhpp": 26.292
+        },
+        {
+          "t": 230,
+          "observed": null,
+          "logarithmic": 28.11,
+          "nhpp": 26.428
+        },
+        {
+          "t": 240,
+          "observed": null,
+          "logarithmic": 28.504,
+          "nhpp": 26.544
+        },
+        {
+          "t": 250,
+          "observed": null,
+          "logarithmic": 28.883,
+          "nhpp": 26.644
+        },
+        {
+          "t": 260,
+          "observed": null,
+          "logarithmic": 29.247,
+          "nhpp": 26.73
+        },
+        {
+          "t": 270,
+          "observed": null,
+          "logarithmic": 29.599,
+          "nhpp": 26.804
+        },
+        {
+          "t": 280,
+          "observed": null,
+          "logarithmic": 29.938,
+          "nhpp": 26.867
+        },
+        {
+          "t": 290,
+          "observed": null,
+          "logarithmic": 30.267,
+          "nhpp": 26.922
+        },
+        {
+          "t": 300,
+          "observed": null,
+          "logarithmic": 30.584,
+          "nhpp": 26.969
+        }
+      ]
+    },
+    {
+      "module": "BusquedaBinaria",
+      "file": "src/binary-search/busquedaBinaria.js",
+      "cyclomaticComplexity": 9,
+      "usageWeight": 0.15,
+      "observedFailures": 26,
+      "logarithmic": {
+        "lambda0": 3.9437,
+        "theta": 0.1787,
+        "rmse": 1.246
+      },
+      "nhpp": {
+        "a": 25.745,
+        "b": 0.03681,
+        "rmse": 0.679
+      },
+      "hybrid": {
+        "weightLogarithmic": 0.229,
+        "weightNhpp": 0.771,
+        "complexityFactor": 1.05,
+        "residualFailuresNhpp": 0.02,
+        "expectedFailuresNext100h": 0.36,
+        "mtbfHours": 232.2,
+        "reliability24h": 0.9062,
+        "release": "VERDE"
+      },
+      "backtest": {
+        "holdoutWeeks": 4,
+        "logarithmicErrorPct": 10.53,
+        "nhppErrorPct": 1.74
+      },
+      "curve": [
+        {
+          "t": 10,
+          "observed": 9,
+          "logarithmic": 11.67,
+          "nhpp": 7.929
+        },
+        {
+          "t": 20,
+          "observed": 15,
+          "logarithmic": 15.19,
+          "nhpp": 13.416
+        },
+        {
+          "t": 30,
+          "observed": 16,
+          "logarithmic": 17.334,
+          "nhpp": 17.213
+        },
+        {
+          "t": 40,
+          "observed": 19,
+          "logarithmic": 18.881,
+          "nhpp": 19.841
+        },
+        {
+          "t": 50,
+          "observed": 22,
+          "logarithmic": 20.091,
+          "nhpp": 21.659
+        },
+        {
+          "t": 60,
+          "observed": 23,
+          "logarithmic": 21.086,
+          "nhpp": 22.918
+        },
+        {
+          "t": 70,
+          "observed": 24,
+          "logarithmic": 21.93,
+          "nhpp": 23.789
+        },
+        {
+          "t": 80,
+          "observed": 24,
+          "logarithmic": 22.663,
+          "nhpp": 24.391
+        },
+        {
+          "t": 90,
+          "observed": 24,
+          "logarithmic": 23.312,
+          "nhpp": 24.808
+        },
+        {
+          "t": 100,
+          "observed": 24,
+          "logarithmic": 23.893,
+          "nhpp": 25.097
+        },
+        {
+          "t": 110,
+          "observed": 25,
+          "logarithmic": 24.419,
+          "nhpp": 25.297
+        },
+        {
+          "t": 120,
+          "observed": 25,
+          "logarithmic": 24.9,
+          "nhpp": 25.435
+        },
+        {
+          "t": 130,
+          "observed": 26,
+          "logarithmic": 25.343,
+          "nhpp": 25.53
+        },
+        {
+          "t": 140,
+          "observed": 26,
+          "logarithmic": 25.753,
+          "nhpp": 25.597
+        },
+        {
+          "t": 150,
+          "observed": 26,
+          "logarithmic": 26.136,
+          "nhpp": 25.642
+        },
+        {
+          "t": 160,
+          "observed": 26,
+          "logarithmic": 26.493,
+          "nhpp": 25.674
+        },
+        {
+          "t": 170,
+          "observed": 26,
+          "logarithmic": 26.83,
+          "nhpp": 25.696
+        },
+        {
+          "t": 180,
+          "observed": 26,
+          "logarithmic": 27.147,
+          "nhpp": 25.711
+        },
+        {
+          "t": 190,
+          "observed": 26,
+          "logarithmic": 27.447,
+          "nhpp": 25.722
+        },
+        {
+          "t": 200,
+          "observed": 26,
+          "logarithmic": 27.732,
+          "nhpp": 25.729
+        },
+        {
+          "t": 210,
+          "observed": null,
+          "logarithmic": 28.004,
+          "nhpp": 25.734
+        },
+        {
+          "t": 220,
+          "observed": null,
+          "logarithmic": 28.262,
+          "nhpp": 25.738
+        },
+        {
+          "t": 230,
+          "observed": null,
+          "logarithmic": 28.509,
+          "nhpp": 25.74
+        },
+        {
+          "t": 240,
+          "observed": null,
+          "logarithmic": 28.746,
+          "nhpp": 25.742
+        },
+        {
+          "t": 250,
+          "observed": null,
+          "logarithmic": 28.973,
+          "nhpp": 25.743
+        },
+        {
+          "t": 260,
+          "observed": null,
+          "logarithmic": 29.192,
+          "nhpp": 25.744
+        },
+        {
+          "t": 270,
+          "observed": null,
+          "logarithmic": 29.402,
+          "nhpp": 25.744
+        },
+        {
+          "t": 280,
+          "observed": null,
+          "logarithmic": 29.604,
+          "nhpp": 25.745
+        },
+        {
+          "t": 290,
+          "observed": null,
+          "logarithmic": 29.8,
+          "nhpp": 25.745
+        },
+        {
+          "t": 300,
+          "observed": null,
+          "logarithmic": 29.988,
+          "nhpp": 25.745
+        }
+      ]
+    },
+    {
+      "module": "Pagos",
+      "file": "src/hybrid-framework/services/PaymentGateway.js",
+      "cyclomaticComplexity": 5,
+      "usageWeight": 0.2,
+      "observedFailures": 18,
+      "logarithmic": {
+        "lambda0": 0.1498,
+        "theta": 0.0432,
+        "rmse": 0.987
+      },
+      "nhpp": {
+        "a": 32.689,
+        "b": 0.00439,
+        "rmse": 0.975
+      },
+      "hybrid": {
+        "weightLogarithmic": 0.494,
+        "weightNhpp": 0.506,
+        "complexityFactor": 0.917,
+        "residualFailuresNhpp": 12.47,
+        "expectedFailuresNext100h": 4,
+        "mtbfHours": 21.8,
+        "reliability24h": 0.3457,
+        "release": "ROJO"
+      },
+      "backtest": {
+        "holdoutWeeks": 4,
+        "logarithmicErrorPct": 12.51,
+        "nhppErrorPct": 11.92
+      },
+      "curve": [
+        {
+          "t": 10,
+          "observed": 2,
+          "logarithmic": 1.451,
+          "nhpp": 1.403
+        },
+        {
+          "t": 20,
+          "observed": 4,
+          "logarithmic": 2.817,
+          "nhpp": 2.745
+        },
+        {
+          "t": 30,
+          "observed": 5,
+          "logarithmic": 4.107,
+          "nhpp": 4.03
+        },
+        {
+          "t": 40,
+          "observed": 6,
+          "logarithmic": 5.329,
+          "nhpp": 5.259
+        },
+        {
+          "t": 50,
+          "observed": 6,
+          "logarithmic": 6.489,
+          "nhpp": 6.436
+        },
+        {
+          "t": 60,
+          "observed": 6,
+          "logarithmic": 7.594,
+          "nhpp": 7.563
+        },
+        {
+          "t": 70,
+          "observed": 7,
+          "logarithmic": 8.648,
+          "nhpp": 8.641
+        },
+        {
+          "t": 80,
+          "observed": 8,
+          "logarithmic": 9.657,
+          "nhpp": 9.672
+        },
+        {
+          "t": 90,
+          "observed": 10,
+          "logarithmic": 10.624,
+          "nhpp": 10.66
+        },
+        {
+          "t": 100,
+          "observed": 13,
+          "logarithmic": 11.551,
+          "nhpp": 11.605
+        },
+        {
+          "t": 110,
+          "observed": 14,
+          "logarithmic": 12.443,
+          "nhpp": 12.51
+        },
+        {
+          "t": 120,
+          "observed": 14,
+          "logarithmic": 13.302,
+          "nhpp": 13.375
+        },
+        {
+          "t": 130,
+          "observed": 14,
+          "logarithmic": 14.13,
+          "nhpp": 14.204
+        },
+        {
+          "t": 140,
+          "observed": 15,
+          "logarithmic": 14.93,
+          "nhpp": 14.997
+        },
+        {
+          "t": 150,
+          "observed": 16,
+          "logarithmic": 15.703,
+          "nhpp": 15.756
+        },
+        {
+          "t": 160,
+          "observed": 17,
+          "logarithmic": 16.451,
+          "nhpp": 16.483
+        },
+        {
+          "t": 170,
+          "observed": 18,
+          "logarithmic": 17.175,
+          "nhpp": 17.178
+        },
+        {
+          "t": 180,
+          "observed": 18,
+          "logarithmic": 17.878,
+          "nhpp": 17.844
+        },
+        {
+          "t": 190,
+          "observed": 18,
+          "logarithmic": 18.559,
+          "nhpp": 18.48
+        },
+        {
+          "t": 200,
+          "observed": 18,
+          "logarithmic": 19.222,
+          "nhpp": 19.09
+        },
+        {
+          "t": 210,
+          "observed": null,
+          "logarithmic": 19.866,
+          "nhpp": 19.674
+        },
+        {
+          "t": 220,
+          "observed": null,
+          "logarithmic": 20.492,
+          "nhpp": 20.232
+        },
+        {
+          "t": 230,
+          "observed": null,
+          "logarithmic": 21.102,
+          "nhpp": 20.766
+        },
+        {
+          "t": 240,
+          "observed": null,
+          "logarithmic": 21.696,
+          "nhpp": 21.278
+        },
+        {
+          "t": 250,
+          "observed": null,
+          "logarithmic": 22.276,
+          "nhpp": 21.768
+        },
+        {
+          "t": 260,
+          "observed": null,
+          "logarithmic": 22.841,
+          "nhpp": 22.236
+        },
+        {
+          "t": 270,
+          "observed": null,
+          "logarithmic": 23.393,
+          "nhpp": 22.685
+        },
+        {
+          "t": 280,
+          "observed": null,
+          "logarithmic": 23.932,
+          "nhpp": 23.114
+        },
+        {
+          "t": 290,
+          "observed": null,
+          "logarithmic": 24.458,
+          "nhpp": 23.525
+        },
+        {
+          "t": 300,
+          "observed": null,
+          "logarithmic": 24.973,
+          "nhpp": 23.918
+        }
+      ]
+    }
+  ]
+}

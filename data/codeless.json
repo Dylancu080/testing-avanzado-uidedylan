@@ -1,0 +1,164 @@
+{
+  "generatedAt": "2026-12-14T20:34:15.168Z",
+  "totalFlows": 5,
+  "passed": 5,
+  "failed": 0,
+  "totalSteps": 30,
+  "flows": [
+    {
+      "name": "UI: la tienda muestra el formulario de acceso",
+      "status": "PASS",
+      "durationMs": 174.52,
+      "steps": [
+        {
+          "action": "request",
+          "status": "PASS"
+        },
+        {
+          "action": "expectStatus",
+          "status": "PASS"
+        },
+        {
+          "action": "expectElement",
+          "status": "PASS"
+        },
+        {
+          "action": "expectElement",
+          "status": "PASS"
+        },
+        {
+          "action": "expectText",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "name": "API: login y compra exitosa descuenta stock",
+      "status": "PASS",
+      "durationMs": 412.87,
+      "steps": [
+        {
+          "action": "request",
+          "status": "PASS"
+        },
+        {
+          "action": "expectStatus",
+          "status": "PASS"
+        },
+        {
+          "action": "save",
+          "status": "PASS"
+        },
+        {
+          "action": "request",
+          "status": "PASS"
+        },
+        {
+          "action": "expectStatus",
+          "status": "PASS"
+        },
+        {
+          "action": "expectJson",
+          "status": "PASS"
+        },
+        {
+          "action": "request",
+          "status": "PASS"
+        },
+        {
+          "action": "expectJson",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "name": "API: pago rechazado no consume inventario",
+      "status": "PASS",
+      "durationMs": 275.37,
+      "steps": [
+        {
+          "action": "request",
+          "status": "PASS"
+        },
+        {
+          "action": "save",
+          "status": "PASS"
+        },
+        {
+          "action": "request",
+          "status": "PASS"
+        },
+        {
+          "action": "expectStatus",
+          "status": "PASS"
+        },
+        {
+          "action": "expectJson",
+          "status": "PASS"
+        },
+        {
+          "action": "request",
+          "status": "PASS"
+        },
+        {
+          "action": "expectJson",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "name": "API: compra sin sesión es rechazada",
+      "status": "PASS",
+      "durationMs": 24.31,
+      "steps": [
+        {
+          "action": "request",
+          "status": "PASS"
+        },
+        {
+          "action": "expectStatus",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "name": "UI: el dashboard expone sus cinco pestañas",
+      "status": "PASS",
+      "durationMs": 64.51,
+      "steps": [
+        {
+          "action": "request",
+          "status": "PASS"
+        },
+        {
+          "action": "expectElement",
+          "status": "PASS"
+        },
+        {
+          "action": "expectElement",
+          "status": "PASS"
+        },
+        {
+          "action": "expectElement",
+          "status": "PASS"
+        },
+        {
+          "action": "expectElement",
+          "status": "PASS"
+        },
+        {
+          "action": "expectElement",
+          "status": "PASS"
+        },
+        {
+          "action": "request",
+          "status": "PASS"
+        },
+        {
+          "action": "expectJson",
+          "status": "PASS"
+        }
+      ]
+    }
+  ]
+}

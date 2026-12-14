@@ -1,0 +1,77 @@
+{
+  "generatedAt": "2026-12-14T20:34:15.591Z",
+  "overall": "WARN",
+  "durationMs": 69736.81,
+  "stages": [
+    {
+      "id": "static",
+      "name": "1. Análisis estático (ESLint)",
+      "durationMs": 1603.64,
+      "notes": [],
+      "status": "PASS",
+      "metrics": {
+        "archivos": 34,
+        "errores": 0,
+        "advertencias": 0
+      }
+    },
+    {
+      "id": "unit",
+      "name": "2. Unitarias + cobertura + mutación",
+      "durationMs": 65555.21,
+      "notes": [
+        "Flaky: [flaky-simulada] red responde antes del timeout (latencia variable 20-180 ms) (20%)"
+      ],
+      "status": "WARN",
+      "metrics": {
+        "pruebas": "75/75",
+        "coberturaLineas": 95.89,
+        "coberturaRamas": 96.4,
+        "mutationScore": 91.67,
+        "flakyTests": 1
+      }
+    },
+    {
+      "id": "combinatorial",
+      "name": "3. Combinatorias con ML",
+      "durationMs": 912.34,
+      "notes": [],
+      "status": "PASS",
+      "metrics": {
+        "casos": 30,
+        "coberturaPares": 100,
+        "auc": 0.723,
+        "accuracy": 0.713
+      }
+    },
+    {
+      "id": "codeless",
+      "name": "4. Automatización codeless",
+      "durationMs": 1237.96,
+      "notes": [],
+      "status": "PASS",
+      "metrics": {
+        "flujos": "5/5",
+        "pasos": 30
+      }
+    },
+    {
+      "id": "reliability",
+      "name": "5. Confiabilidad predictiva y estadística",
+      "durationMs": 413.83,
+      "notes": [
+        "Auth: R(24h) = 0.2653",
+        "Checkout: R(24h) = 0.3293",
+        "Pagos: R(24h) = 0.3457"
+      ],
+      "status": "WARN",
+      "metrics": {
+        "Auth": "ROJO",
+        "Checkout": "ROJO",
+        "BusquedaBinaria": "VERDE",
+        "Pagos": "ROJO",
+        "pearsonMantenimientoROI": -0.809
+      }
+    }
+  ]
+}

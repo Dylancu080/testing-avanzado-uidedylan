@@ -1,0 +1,133 @@
+{
+  "generatedAt": "2026-12-14T20:33:47.861Z",
+  "target": "src/binary-search/busquedaBinaria.js",
+  "total": 12,
+  "killed": 11,
+  "survived": 1,
+  "mutationScore": 91.67,
+  "equivalentSurvivors": 1,
+  "scoreExcludingEquivalents": 100,
+  "durationMs": 29631.66,
+  "mutants": [
+    {
+      "id": 1,
+      "operator": "NEQ_TO_EQ",
+      "line": 17,
+      "original": "if (typeof target !== 'number' || Number.isNaN(target)) {",
+      "mutated": "if (typeof target === 'number' || Number.isNaN(target)) {",
+      "status": "killed",
+      "reason": "test failure",
+      "equivalent": false
+    },
+    {
+      "id": 2,
+      "operator": "OR_TO_AND",
+      "line": 17,
+      "original": "if (typeof target !== 'number' || Number.isNaN(target)) {",
+      "mutated": "if (typeof target !== 'number' && Number.isNaN(target)) {",
+      "status": "killed",
+      "reason": "test failure",
+      "equivalent": false
+    },
+    {
+      "id": 3,
+      "operator": "MINUS1_TO_PLUS1",
+      "line": 22,
+      "original": "let right = arr.length - 1;",
+      "mutated": "let right = arr.length + 1;",
+      "status": "killed",
+      "reason": "test failure",
+      "equivalent": false
+    },
+    {
+      "id": 4,
+      "operator": "LE_TO_LT",
+      "line": 24,
+      "original": "while (left <= right) {",
+      "mutated": "while (left < right) {",
+      "status": "killed",
+      "reason": "test failure",
+      "equivalent": false
+    },
+    {
+      "id": 5,
+      "operator": "NEQ_TO_EQ",
+      "line": 28,
+      "original": "if (typeof value !== 'number' || Number.isNaN(value)) {",
+      "mutated": "if (typeof value === 'number' || Number.isNaN(value)) {",
+      "status": "killed",
+      "reason": "test failure",
+      "equivalent": false
+    },
+    {
+      "id": 6,
+      "operator": "OR_TO_AND",
+      "line": 28,
+      "original": "if (typeof value !== 'number' || Number.isNaN(value)) {",
+      "mutated": "if (typeof value !== 'number' && Number.isNaN(value)) {",
+      "status": "killed",
+      "reason": "test failure",
+      "equivalent": false
+    },
+    {
+      "id": 7,
+      "operator": "EQ_TO_NEQ",
+      "line": 31,
+      "original": "if (value === target) {",
+      "mutated": "if (value !== target) {",
+      "status": "killed",
+      "reason": "test failure",
+      "equivalent": false
+    },
+    {
+      "id": 8,
+      "operator": "RETURN_MID_TO_NEG1",
+      "line": 32,
+      "original": "return mid;",
+      "mutated": "return -1;",
+      "status": "killed",
+      "reason": "test failure",
+      "equivalent": false
+    },
+    {
+      "id": 9,
+      "operator": "LT_TO_LE",
+      "line": 34,
+      "original": "if (value < target) {",
+      "mutated": "if (value <= target) {",
+      "status": "survived",
+      "reason": "-",
+      "equivalent": true
+    },
+    {
+      "id": 10,
+      "operator": "PLUS1_TO_MINUS1",
+      "line": 35,
+      "original": "left = mid + 1;",
+      "mutated": "left = mid - 1;",
+      "status": "killed",
+      "reason": "timeout",
+      "equivalent": false
+    },
+    {
+      "id": 11,
+      "operator": "MINUS1_TO_PLUS1",
+      "line": 37,
+      "original": "right = mid - 1;",
+      "mutated": "right = mid + 1;",
+      "status": "killed",
+      "reason": "timeout",
+      "equivalent": false
+    },
+    {
+      "id": 12,
+      "operator": "RETURN_NEG1_TO_0",
+      "line": 41,
+      "original": "return -1;",
+      "mutated": "return 0;",
+      "status": "killed",
+      "reason": "test failure",
+      "equivalent": false
+    }
+  ]
+}

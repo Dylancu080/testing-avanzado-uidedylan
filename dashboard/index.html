@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Testing Avanzado · Dashboard</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666;
+      --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,.10);
+      --s1: #257de0; --s2: #f47230; --s3: #00b894;
+      --good: #0aac23; --warn: #fbb315; --crit: #dc3c3d;
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+      --grid: #303030; --axis: #474747; --border: rgba(255,255,255,.10);
+      --s1: #338ced; --s2: #e76624; --s3: #00a888;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--page); color: var(--ink); font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 24px 8px; }
+    h1 { margin: 0; font-size: 20px; }
+    h2 { margin: 0 0 4px; font-size: 15px; }
+    .sub { color: var(--ink-2); margin: 0 0 12px; }
+    button { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 7px 14px; cursor: pointer; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 24px; }
+    nav button[aria-selected="true"] { background: var(--ink); color: var(--surface); }
+    main { padding: 8px 24px 40px; max-width: 1400px; }
+    section[hidden] { display: none; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 16px; margin-bottom: 16px; }
+    .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; min-width: 0; margin-bottom: 16px; }
+    .grid .card, .tiles .card { margin-bottom: 0; }
+    .tile b { display: block; font-size: 26px; font-weight: 600; }
+    .tile span { color: var(--ink-2); }
+    .chart { position: relative; height: 300px; }
+    .scroll { overflow: auto; max-height: 420px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+    th { color: var(--ink-2); font-weight: 500; position: sticky; top: 0; background: var(--surface); }
+    td { font-variant-numeric: tabular-nums; }
+    code { font-family: ui-monospace, Consolas, monospace; font-size: 12px; }
+    .badge { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; font-weight: 600; }
+    .badge i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
+    .notice { border-left: 4px solid var(--warn); }
+    @media (max-width: 520px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Expansión y Síntesis de Testing Avanzado</h1>
+      <div class="sub" id="generated">Cargando datos…</div>
+    </div>
+    <button id="theme" type="button">Cambiar tema</button>
+  </header>
+  <nav role="tablist">
+    <button role="tab" id="tab-resumen" data-tab="resumen">Resumen y CI/CD</button>
+    <button role="tab" id="tab-framework" data-tab="framework">Framework y búsqueda binaria</button>
+    <button role="tab" id="tab-metricas" data-tab="metricas">Métricas avanzadas</button>
+    <button role="tab" id="tab-combinatorio" data-tab="combinatorio">Orquestador ML</button>
+    <button role="tab" id="tab-estadistica" data-tab="estadistica">Estadística y confiabilidad</button>
+  </nav>
+  <main>
+    <section id="resumen"></section>
+    <section id="framework"></section>
+    <section id="metricas"></section>
+    <section id="combinatorio"></section>
+    <section id="estadistica"></section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

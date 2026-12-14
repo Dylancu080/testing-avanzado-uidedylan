@@ -1,0 +1,72 @@
+{
+  "flows": [
+    {
+      "name": "UI: la tienda muestra el formulario de acceso",
+      "target": "shop",
+      "steps": [
+        { "action": "request", "method": "GET", "path": "/" },
+        { "action": "expectStatus", "value": 200 },
+        { "action": "expectElement", "id": "login-form" },
+        { "action": "expectElement", "id": "login-btn" },
+        { "action": "expectText", "value": "Tienda Demo" }
+      ]
+    },
+    {
+      "name": "API: login y compra exitosa descuenta stock",
+      "target": "shop",
+      "steps": [
+        { "action": "request", "method": "POST", "path": "/api/login", "body": { "user": "demo", "password": "demo-pass-123" } },
+        { "action": "expectStatus", "value": 200 },
+        { "action": "save", "from": "token", "as": "session" },
+        {
+          "action": "request", "method": "POST", "path": "/api/checkout",
+          "headers": { "x-session": "{{session}}" },
+          "body": { "items": [{ "sku": "laptop", "quantity": 2, "price": 900 }], "method": "card" }
+        },
+        { "action": "expectStatus", "value": 200 },
+        { "action": "expectJson", "path": "total", "equals": 1800 },
+        { "action": "request", "method": "GET", "path": "/api/stock/laptop" },
+        { "action": "expectJson", "path": "available", "equals": 3 }
+      ]
+    },
+    {
+      "name": "API: pago rechazado no consume inventario",
+      "target": "shop",
+      "steps": [
+        { "action": "request", "method": "POST", "path": "/api/login", "body": { "user": "demo", "password": "demo-pass-123" } },
+        { "action": "save", "from": "token", "as": "session" },
+        {
+          "action": "request", "method": "POST", "path": "/api/checkout",
+          "headers": { "x-session": "{{session}}" },
+          "body": { "items": [{ "sku": "laptop", "quantity": 1, "price": 900 }], "method": "expired_card" }
+        },
+        { "action": "expectStatus", "value": 409 },
+        { "action": "expectJson", "path": "reason", "equals": "CARD_EXPIRED" },
+        { "action": "request", "method": "GET", "path": "/api/stock/laptop" },
+        { "action": "expectJson", "path": "available", "equals": 3 }
+      ]
+    },
+    {
+      "name": "API: compra sin sesión es rechazada",
+      "target": "shop",
+      "steps": [
+        { "action": "request", "method": "POST", "path": "/api/checkout", "body": { "items": [] } },
+        { "action": "expectStatus", "value": 401 }
+      ]
+    },
+    {
+      "name": "UI: el dashboard expone sus cinco pestañas",
+      "target": "dashboard",
+      "steps": [
+        { "action": "request", "method": "GET", "path": "/" },
+        { "action": "expectElement", "id": "tab-resumen" },
+        { "action": "expectElement", "id": "tab-framework" },
+        { "action": "expectElement", "id": "tab-metricas" },
+        { "action": "expectElement", "id": "tab-combinatorio" },
+        { "action": "expectElement", "id": "tab-estadistica" },
+        { "action": "request", "method": "GET", "path": "/api/health" },
+        { "action": "expectJson", "path": "status", "equals": "ok" }
+      ]
+    }
+  ]
+}

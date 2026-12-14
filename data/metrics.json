@@ -1,0 +1,1198 @@
+{
+  "generatedAt": "2026-12-14T20:34:12.639Z",
+  "complexity": {
+    "modules": [
+      {
+        "file": "src/hybrid-framework/HybridJasmine.js",
+        "complexity": 36,
+        "breakdown": {
+          "if": 18,
+          "for": 5,
+          "||": 3,
+          "&&": 4,
+          "catch": 1,
+          "?:": 4
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/metrics/complexity.js",
+        "complexity": 21,
+        "breakdown": {
+          "if": 9,
+          "||": 4,
+          "for": 1,
+          "&&": 4,
+          "?:": 2
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/orchestrator/combinatorialOrchestrator.js",
+        "complexity": 19,
+        "breakdown": {
+          "for": 9,
+          "?:": 3,
+          "if": 5,
+          "while": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/binary-search/mutationRunner.js",
+        "complexity": 17,
+        "breakdown": {
+          "if": 4,
+          "||": 3,
+          "?:": 4,
+          "for": 3,
+          "&&": 2
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/pipeline/run-pipeline.js",
+        "complexity": 15,
+        "breakdown": {
+          "if": 5,
+          "?:": 4,
+          "||": 3,
+          "for": 1,
+          "catch": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/metrics/metricsEngine.js",
+        "complexity": 14,
+        "breakdown": {
+          "for": 3,
+          "if": 4,
+          "&&": 2,
+          "||": 2,
+          "?:": 2
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/orchestrator/mlPredictor.js",
+        "complexity": 14,
+        "breakdown": {
+          "?:": 1,
+          "for": 6,
+          "if": 4,
+          "||": 2
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/pipeline/codelessRunner.js",
+        "complexity": 13,
+        "breakdown": {
+          "??": 1,
+          "if": 3,
+          "?:": 4,
+          "catch": 2,
+          "for": 2
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/binary-search/busquedaBinaria.js",
+        "complexity": 9,
+        "breakdown": {
+          "if": 5,
+          "||": 2,
+          "while": 1
+        },
+        "elseCount": 1
+      },
+      {
+        "file": "src/hybrid-framework/services/AuthService.js",
+        "complexity": 9,
+        "breakdown": {
+          "if": 5,
+          "||": 3
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/orchestrator/generateHistorySeed.js",
+        "complexity": 9,
+        "breakdown": {
+          "for": 1,
+          "||": 1,
+          "if": 3,
+          "&&": 2,
+          "?:": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/reliability/reliabilityModel.js",
+        "complexity": 9,
+        "breakdown": {
+          "for": 3,
+          "if": 3,
+          "?:": 1,
+          "??": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/utils/runTests.js",
+        "complexity": 9,
+        "breakdown": {
+          "?:": 3,
+          "&&": 1,
+          "if": 3,
+          "||": 1
+        },
+        "elseCount": 1
+      },
+      {
+        "file": "src/research/statistics.js",
+        "complexity": 8,
+        "breakdown": {
+          "?:": 2,
+          "for": 2,
+          "if": 3
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/services/CheckoutService.js",
+        "complexity": 7,
+        "breakdown": {
+          "if": 3,
+          "||": 1,
+          "for": 1,
+          "catch": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/binary-search/contractValidator.js",
+        "complexity": 5,
+        "breakdown": {
+          "if": 2,
+          "||": 1,
+          "&&": 1
+        },
+        "elseCount": 1
+      },
+      {
+        "file": "src/hybrid-framework/services/InventoryService.js",
+        "complexity": 5,
+        "breakdown": {
+          "||": 2,
+          "if": 2
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/services/PaymentGateway.js",
+        "complexity": 5,
+        "breakdown": {
+          "if": 3,
+          "||": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/pipeline/demoShop.js",
+        "complexity": 5,
+        "breakdown": {
+          "if": 2,
+          "?:": 2
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/research/statisticalComparison.js",
+        "complexity": 5,
+        "breakdown": {
+          "for": 2,
+          "?:": 1,
+          "if": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/utils/io.js",
+        "complexity": 2,
+        "breakdown": {
+          "if": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/orchestrator/factors.js",
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/utils/evidence.js",
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/utils/random.js",
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/utils/runNode.js",
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      }
+    ],
+    "tests": [
+      {
+        "file": "src/binary-search/busquedaBinaria.advanced.spec.js",
+        "name": "lee como máximo floor(log2 n) + 1 elementos",
+        "line": 67,
+        "complexity": 4,
+        "breakdown": {
+          "if": 1,
+          "&&": 1,
+          "?:": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/binary-search/busquedaBinaria.advanced.spec.js",
+        "name": "devuelve -1 en ausentes, extremos y arreglo vacío",
+        "line": 28,
+        "complexity": 2,
+        "breakdown": {
+          "for": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/binary-search/busquedaBinaria.advanced.spec.js",
+        "name": "rechaza tipos inválidos",
+        "line": 33,
+        "complexity": 2,
+        "breakdown": {
+          "for": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/binary-search/busquedaBinaria.advanced.spec.js",
+        "name": "índice >= 0 implica arr[idx] === target",
+        "line": 46,
+        "complexity": 2,
+        "breakdown": {
+          "||": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/binary-search/busquedaBinaria.advanced.spec.js",
+        "name": "-1 implica que target no está en el arreglo",
+        "line": 53,
+        "complexity": 2,
+        "breakdown": {
+          "||": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/hybrid.spec.js",
+        "name": "simula latencia dentro del rango e inyecta fallos en la llamada indicada",
+        "line": 112,
+        "complexity": 2,
+        "breakdown": {
+          "&&": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/hybrid.spec.js",
+        "name": "autentica, rechaza y bloquea tras tres intentos",
+        "line": 131,
+        "complexity": 2,
+        "breakdown": {
+          "for": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/reliability/reliability.spec.js",
+        "name": "asigna semáforo y predice los cuatro módulos",
+        "line": 21,
+        "complexity": 2,
+        "breakdown": {
+          "for": 1
+        },
+        "elseCount": 0
+      },
+      {
+        "file": "src/binary-search/busquedaBinaria.advanced.spec.js",
+        "name": "encuentra cada posición de un arreglo",
+        "line": 23,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/binary-search/busquedaBinaria.advanced.spec.js",
+        "name": "todo elemento presente es encontrado",
+        "line": 59,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/binary-search/busquedaBinaria.advanced.spec.js",
+        "name": "cumple el contrato con entradas válidas",
+        "line": 98,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/binary-search/busquedaBinaria.advanced.spec.js",
+        "name": "detecta violaciones de precondición",
+        "line": 104,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/binary-search/busquedaBinaria.advanced.spec.js",
+        "name": "detecta violaciones de postcondición",
+        "line": 111,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/binary-search/busquedaBinaria.advanced.spec.js",
+        "name": "detecta violaciones de invariante",
+        "line": 118,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/hybrid.spec.js",
+        "name": "completa el flujo y descuenta inventario",
+        "line": 25,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/hybrid.spec.js",
+        "name": "revierte la reserva cuando el pago es rechazado",
+        "line": 38,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/hybrid.spec.js",
+        "name": "revierte la reserva cuando la pasarela lanza un error",
+        "line": 44,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/hybrid.spec.js",
+        "name": "no cobra si no hay existencias y libera lo ya reservado",
+        "line": 52,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/hybrid.spec.js",
+        "name": "reserva antes de cobrar",
+        "line": 64,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/hybrid.spec.js",
+        "name": "rechaza montos sobre el límite y pedidos vacíos",
+        "line": 73,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/hybrid.spec.js",
+        "name": "construye por dependencias y destruye en orden inverso",
+        "line": 81,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/hybrid.spec.js",
+        "name": "detecta dependencias circulares, ausentes y duplicadas",
+        "line": 91,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/hybrid.spec.js",
+        "name": "registra argumentos y respeta returnSequence repitiendo el último valor",
+        "line": 103,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/hybrid.spec.js",
+        "name": "failRate = 1 falla siempre con el error indicado",
+        "line": 124,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/hybrid.spec.js",
+        "name": "cubre valores válidos, de borde e inválidos",
+        "line": 154,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/hybrid-framework/hybrid.spec.js",
+        "name": "rechaza tipos no soportados",
+        "line": 160,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/orchestrator/orchestrator.spec.js",
+        "name": "cubre el 100% de los pares con muchos menos casos que la combinatoria total",
+        "line": 8,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/orchestrator/orchestrator.spec.js",
+        "name": "la regresión logística aprende una señal simple",
+        "line": 16,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/orchestrator/orchestrator.spec.js",
+        "name": "ordena la cola de mayor a menor riesgo predicho",
+        "line": 26,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/reliability/reliability.spec.js",
+        "name": "recupera los parámetros Goel-Okumoto de datos sin ruido",
+        "line": 9,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/reliability/reliability.spec.js",
+        "name": "recupera los parámetros Musa-Okumoto de datos sin ruido",
+        "line": 15,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/research/statistics.spec.js",
+        "name": "varianza muestral",
+        "line": 6,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/research/statistics.spec.js",
+        "name": "valores críticos de t y F al 5%",
+        "line": 10,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/research/statistics.spec.js",
+        "name": "ANOVA, t y Pearson en casos calculables a mano",
+        "line": 16,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      },
+      {
+        "file": "src/research/statistics.spec.js",
+        "name": "analiza 24 sprints por herramienta",
+        "line": 26,
+        "complexity": 1,
+        "breakdown": {},
+        "elseCount": 0
+      }
+    ]
+  },
+  "flaky": {
+    "runs": 10,
+    "totalTests": 76,
+    "flakyCount": 1,
+    "flakinessRate": 1.32,
+    "tests": [
+      {
+        "name": "[flaky-simulada] red responde antes del timeout (latencia variable 20-180 ms)",
+        "failures": 2,
+        "failureRate": 20
+      }
+    ],
+    "history": [
+      {
+        "run": 1,
+        "total": 76,
+        "passed": 76,
+        "failed": 0,
+        "durationMs": 2142.35
+      },
+      {
+        "run": 2,
+        "total": 76,
+        "passed": 75,
+        "failed": 1,
+        "durationMs": 1833.9
+      },
+      {
+        "run": 3,
+        "total": 76,
+        "passed": 75,
+        "failed": 1,
+        "durationMs": 1736.5
+      },
+      {
+        "run": 4,
+        "total": 76,
+        "passed": 76,
+        "failed": 0,
+        "durationMs": 1662.35
+      },
+      {
+        "run": 5,
+        "total": 76,
+        "passed": 76,
+        "failed": 0,
+        "durationMs": 2020.49
+      },
+      {
+        "run": 6,
+        "total": 76,
+        "passed": 76,
+        "failed": 0,
+        "durationMs": 1993.28
+      },
+      {
+        "run": 7,
+        "total": 76,
+        "passed": 76,
+        "failed": 0,
+        "durationMs": 1833.17
+      },
+      {
+        "run": 8,
+        "total": 76,
+        "passed": 76,
+        "failed": 0,
+        "durationMs": 1701.63
+      },
+      {
+        "run": 9,
+        "total": 76,
+        "passed": 76,
+        "failed": 0,
+        "durationMs": 1755.52
+      },
+      {
+        "run": 10,
+        "total": 76,
+        "passed": 76,
+        "failed": 0,
+        "durationMs": 1789.67
+      }
+    ],
+    "note": "La prueba [flaky-simulada] es artificial y existe para validar el detector."
+  },
+  "timing": {
+    "suites": [
+      {
+        "name": "[orquestador] pairwise y ML",
+        "avgMs": 852.882,
+        "maxMs": 1090.518
+      },
+      {
+        "name": "[integración] AuthService",
+        "avgMs": 512.37,
+        "maxMs": 583.581
+      },
+      {
+        "name": "[confiabilidad] modelos",
+        "avgMs": 179.974,
+        "maxMs": 246.246
+      },
+      {
+        "name": "[busquedaBinaria] property-based testing (fast-check, 100 ejecuciones)",
+        "avgMs": 24.592,
+        "maxMs": 31.504
+      },
+      {
+        "name": "[integración] Checkout + PaymentGateway + InventoryService",
+        "avgMs": 22.675,
+        "maxMs": 28.555
+      },
+      {
+        "name": "[espías] createAdvancedSpy",
+        "avgMs": 18.544,
+        "maxMs": 27.497
+      },
+      {
+        "name": "[busquedaBinaria] ejemplos y bordes",
+        "avgMs": 11.479,
+        "maxMs": 18.241
+      },
+      {
+        "name": "[estadística] contra valores de tablas",
+        "avgMs": 8.528,
+        "maxMs": 11.454
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria",
+        "avgMs": 8.236,
+        "maxMs": 12.737
+      },
+      {
+        "name": "[busquedaBinaria] contract testing",
+        "avgMs": 5.259,
+        "maxMs": 6.858
+      },
+      {
+        "name": "[auto-tipos] sumaHasta",
+        "avgMs": 5.098,
+        "maxMs": 7.667
+      },
+      {
+        "name": "[integración] ciclo de vida del registro",
+        "avgMs": 2.224,
+        "maxMs": 3.352
+      },
+      {
+        "name": "[auto-tipos] buildTypeCases",
+        "avgMs": 1.614,
+        "maxMs": 2.419
+      },
+      {
+        "name": "[flaky-simulada] red",
+        "avgMs": 0.85,
+        "maxMs": 2.803
+      }
+    ],
+    "cases": [
+      {
+        "name": "[orquestador] pairwise y ML ordena la cola de mayor a menor riesgo predicho",
+        "avgMs": 645.169,
+        "maxMs": 802.847
+      },
+      {
+        "name": "[integración] AuthService autentica, rechaza y bloquea tras tres intentos",
+        "avgMs": 512.18,
+        "maxMs": 583.315
+      },
+      {
+        "name": "[orquestador] pairwise y ML cubre el 100% de los pares con muchos menos casos que la combinatoria total",
+        "avgMs": 203.976,
+        "maxMs": 299.263
+      },
+      {
+        "name": "[confiabilidad] modelos asigna semáforo y predice los cuatro módulos",
+        "avgMs": 150.713,
+        "maxMs": 207.361
+      },
+      {
+        "name": "[espías] createAdvancedSpy simula latencia dentro del rango e inyecta fallos en la llamada indicada",
+        "avgMs": 16.894,
+        "maxMs": 25.642
+      },
+      {
+        "name": "[confiabilidad] modelos recupera los parámetros Goel-Okumoto de datos sin ruido",
+        "avgMs": 14.665,
+        "maxMs": 21.883
+      },
+      {
+        "name": "[confiabilidad] modelos recupera los parámetros Musa-Okumoto de datos sin ruido",
+        "avgMs": 14.183,
+        "maxMs": 17.892
+      },
+      {
+        "name": "[busquedaBinaria] property-based testing (fast-check, 100 ejecuciones) índice >= 0 implica arr[idx] === target",
+        "avgMs": 12.548,
+        "maxMs": 16.836
+      },
+      {
+        "name": "[integración] Checkout + PaymentGateway + InventoryService revierte la reserva cuando la pasarela lanza un error",
+        "avgMs": 12.316,
+        "maxMs": 17.757
+      },
+      {
+        "name": "[estadística] contra valores de tablas analiza 24 sprints por herramienta",
+        "avgMs": 5.201,
+        "maxMs": 7.153
+      },
+      {
+        "name": "[busquedaBinaria] ejemplos y bordes encuentra cada posición de un arreglo",
+        "avgMs": 4.878,
+        "maxMs": 7.789
+      },
+      {
+        "name": "[busquedaBinaria] property-based testing (fast-check, 100 ejecuciones) todo elemento presente es encontrado",
+        "avgMs": 4.542,
+        "maxMs": 5.984
+      },
+      {
+        "name": "[busquedaBinaria] property-based testing (fast-check, 100 ejecuciones) lee como máximo floor(log2 n) + 1 elementos",
+        "avgMs": 3.404,
+        "maxMs": 4.859
+      },
+      {
+        "name": "[orquestador] pairwise y ML la regresión logística aprende una señal simple",
+        "avgMs": 3.35,
+        "maxMs": 5.444
+      },
+      {
+        "name": "[integración] Checkout + PaymentGateway + InventoryService revierte la reserva cuando el pago es rechazado",
+        "avgMs": 3.117,
+        "maxMs": 4.303
+      },
+      {
+        "name": "[busquedaBinaria] property-based testing (fast-check, 100 ejecuciones) -1 implica que target no está en el arreglo",
+        "avgMs": 3.084,
+        "maxMs": 4.273
+      },
+      {
+        "name": "[integración] Checkout + PaymentGateway + InventoryService completa el flujo y descuenta inventario",
+        "avgMs": 2.654,
+        "maxMs": 3.799
+      },
+      {
+        "name": "[integración] Checkout + PaymentGateway + InventoryService rechaza montos sobre el límite y pedidos vacíos",
+        "avgMs": 2.032,
+        "maxMs": 2.833
+      },
+      {
+        "name": "[busquedaBinaria] ejemplos y bordes rechaza tipos inválidos",
+        "avgMs": 1.995,
+        "maxMs": 2.831
+      },
+      {
+        "name": "[busquedaBinaria] contract testing detecta violaciones de precondición",
+        "avgMs": 1.402,
+        "maxMs": 1.804
+      },
+      {
+        "name": "[busquedaBinaria] contract testing detecta violaciones de postcondición",
+        "avgMs": 1.301,
+        "maxMs": 1.81
+      },
+      {
+        "name": "[estadística] contra valores de tablas valores críticos de t y F al 5%",
+        "avgMs": 1.211,
+        "maxMs": 1.538
+      },
+      {
+        "name": "[integración] ciclo de vida del registro construye por dependencias y destruye en orden inverso",
+        "avgMs": 1.188,
+        "maxMs": 1.778
+      },
+      {
+        "name": "[busquedaBinaria] contract testing cumple el contrato con entradas válidas",
+        "avgMs": 1.13,
+        "maxMs": 2.275
+      },
+      {
+        "name": "[estadística] contra valores de tablas ANOVA, t y Pearson en casos calculables a mano",
+        "avgMs": 1.119,
+        "maxMs": 2.074
+      },
+      {
+        "name": "[auto-tipos] buildTypeCases cubre valores válidos, de borde e inválidos",
+        "avgMs": 1.012,
+        "maxMs": 1.457
+      },
+      {
+        "name": "[busquedaBinaria] ejemplos y bordes devuelve -1 en ausentes, extremos y arreglo vacío",
+        "avgMs": 0.977,
+        "maxMs": 1.381
+      },
+      {
+        "name": "[integración] Checkout + PaymentGateway + InventoryService reserva antes de cobrar",
+        "avgMs": 0.9,
+        "maxMs": 1.493
+      },
+      {
+        "name": "[espías] createAdvancedSpy registra argumentos y respeta returnSequence repitiendo el último valor",
+        "avgMs": 0.823,
+        "maxMs": 1.166
+      },
+      {
+        "name": "[integración] Checkout + PaymentGateway + InventoryService no cobra si no hay existencias y libera lo ya reservado",
+        "avgMs": 0.797,
+        "maxMs": 1.174
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], -1000000)",
+        "avgMs": 0.719,
+        "maxMs": 2.239
+      },
+      {
+        "name": "[integración] ciclo de vida del registro detecta dependencias circulares, ausentes y duplicadas",
+        "avgMs": 0.704,
+        "maxMs": 1.099
+      },
+      {
+        "name": "[busquedaBinaria] contract testing detecta violaciones de invariante",
+        "avgMs": 0.605,
+        "maxMs": 0.832
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria valid: ([1,3,5,7,9], 7)",
+        "avgMs": 0.6,
+        "maxMs": 0.859
+      },
+      {
+        "name": "[flaky-simulada] red responde antes del timeout (latencia variable 20-180 ms)",
+        "avgMs": 0.597,
+        "maxMs": 1.952
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], -1)",
+        "avgMs": 0.549,
+        "maxMs": 1.812
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], 0)",
+        "avgMs": 0.509,
+        "maxMs": 1.815
+      },
+      {
+        "name": "[estadística] contra valores de tablas varianza muestral",
+        "avgMs": 0.504,
+        "maxMs": 0.906
+      },
+      {
+        "name": "[auto-tipos] sumaHasta valid: ([1,3,5,7,9], 7)",
+        "avgMs": 0.492,
+        "maxMs": 0.737
+      },
+      {
+        "name": "[espías] createAdvancedSpy failRate = 1 falla siempre con el error indicado",
+        "avgMs": 0.478,
+        "maxMs": 0.702
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: (42, 7)",
+        "avgMs": 0.35,
+        "maxMs": 0.51
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([0], 7)",
+        "avgMs": 0.333,
+        "maxMs": 1.148
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: (null, 7)",
+        "avgMs": 0.33,
+        "maxMs": 0.529
+      },
+      {
+        "name": "[auto-tipos] buildTypeCases rechaza tipos no soportados",
+        "avgMs": 0.327,
+        "maxMs": 0.508
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([-9,-5,-1], 7)",
+        "avgMs": 0.319,
+        "maxMs": 0.866
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria valid: ([2,4,6], 7)",
+        "avgMs": 0.278,
+        "maxMs": 0.593
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: (null, 7)",
+        "avgMs": 0.276,
+        "maxMs": 0.352
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([7,7,7], 7)",
+        "avgMs": 0.253,
+        "maxMs": 0.53
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria valid: ([1,3,5,7,9], 42.5)",
+        "avgMs": 0.249,
+        "maxMs": 0.406
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([], 7)",
+        "avgMs": 0.245,
+        "maxMs": 0.394
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: (\"abc\", 7)",
+        "avgMs": 0.24,
+        "maxMs": 0.404
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: (undefined, 7)",
+        "avgMs": 0.238,
+        "maxMs": 0.368
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria edge: ([1,3,5,7,9], 9007199254740991)",
+        "avgMs": 0.209,
+        "maxMs": 0.277
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], -1)",
+        "avgMs": 0.194,
+        "maxMs": 0.407
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: ([\"a\",\"b\"], 7)",
+        "avgMs": 0.184,
+        "maxMs": 0.271
+      },
+      {
+        "name": "[auto-tipos] sumaHasta valid: ([1,3,5,7,9], 42.5)",
+        "avgMs": 0.184,
+        "maxMs": 0.45
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: (undefined, 7)",
+        "avgMs": 0.18,
+        "maxMs": 0.245
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], null)",
+        "avgMs": 0.177,
+        "maxMs": 0.322
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], null)",
+        "avgMs": 0.177,
+        "maxMs": 0.281
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], 0)",
+        "avgMs": 0.172,
+        "maxMs": 0.275
+      },
+      {
+        "name": "[auto-tipos] sumaHasta valid: ([2,4,6], 7)",
+        "avgMs": 0.17,
+        "maxMs": 0.283
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], -1000000)",
+        "avgMs": 0.167,
+        "maxMs": 0.276
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([7,7,7], 7)",
+        "avgMs": 0.166,
+        "maxMs": 0.234
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: (\"abc\", 7)",
+        "avgMs": 0.151,
+        "maxMs": 0.253
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], NaN)",
+        "avgMs": 0.147,
+        "maxMs": 0.241
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], undefined)",
+        "avgMs": 0.145,
+        "maxMs": 0.283
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([0], 7)",
+        "avgMs": 0.144,
+        "maxMs": 0.247
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([1,3,5,7,9], 9007199254740991)",
+        "avgMs": 0.143,
+        "maxMs": 0.226
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], \"5\")",
+        "avgMs": 0.143,
+        "maxMs": 0.235
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: ([1,3,5,7,9], undefined)",
+        "avgMs": 0.138,
+        "maxMs": 0.244
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([], 7)",
+        "avgMs": 0.137,
+        "maxMs": 0.214
+      },
+      {
+        "name": "[auto-tipos] sumaHasta edge: ([-9,-5,-1], 7)",
+        "avgMs": 0.137,
+        "maxMs": 0.212
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: (42, 7)",
+        "avgMs": 0.136,
+        "maxMs": 0.207
+      },
+      {
+        "name": "[auto-tipos] sumaHasta invalid: ([\"a\",\"b\"], 7)",
+        "avgMs": 0.135,
+        "maxMs": 0.2
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], \"5\")",
+        "avgMs": 0.127,
+        "maxMs": 0.197
+      },
+      {
+        "name": "[auto-tipos] busquedaBinaria invalid: ([1,3,5,7,9], NaN)",
+        "avgMs": 0.127,
+        "maxMs": 0.149
+      }
+    ],
+    "avgRunMs": 1846.89
+  },
+  "coverageVsDefects": {
+    "total": {
+      "lines": 95.89,
+      "branches": 96.4
+    },
+    "modules": [
+      {
+        "file": "src/binary-search/busquedaBinaria.js",
+        "lines": 100,
+        "branches": 100,
+        "functions": 100
+      },
+      {
+        "file": "src/binary-search/contractValidator.js",
+        "lines": 100,
+        "branches": 100,
+        "functions": 100
+      },
+      {
+        "file": "src/hybrid-framework/HybridJasmine.js",
+        "lines": 99.61,
+        "branches": 96.55,
+        "functions": 100
+      },
+      {
+        "file": "src/hybrid-framework/services/AuthService.js",
+        "lines": 100,
+        "branches": 100,
+        "functions": 100
+      },
+      {
+        "file": "src/hybrid-framework/services/CheckoutService.js",
+        "lines": 100,
+        "branches": 100,
+        "functions": 100
+      },
+      {
+        "file": "src/hybrid-framework/services/InventoryService.js",
+        "lines": 100,
+        "branches": 77.77,
+        "functions": 100
+      },
+      {
+        "file": "src/hybrid-framework/services/PaymentGateway.js",
+        "lines": 100,
+        "branches": 85.71,
+        "functions": 100
+      },
+      {
+        "file": "src/orchestrator/combinatorialOrchestrator.js",
+        "lines": 91.71,
+        "branches": 96.36,
+        "functions": 88.88
+      },
+      {
+        "file": "src/orchestrator/factors.js",
+        "lines": 100,
+        "branches": 100,
+        "functions": 100
+      },
+      {
+        "file": "src/orchestrator/generateHistorySeed.js",
+        "lines": 91.89,
+        "branches": 92.85,
+        "functions": 100
+      },
+      {
+        "file": "src/orchestrator/mlPredictor.js",
+        "lines": 100,
+        "branches": 100,
+        "functions": 100
+      },
+      {
+        "file": "src/reliability/reliabilityModel.js",
+        "lines": 95.95,
+        "branches": 97.61,
+        "functions": 94.11
+      },
+      {
+        "file": "src/research/statisticalComparison.js",
+        "lines": 82.83,
+        "branches": 96,
+        "functions": 85.71
+      },
+      {
+        "file": "src/research/statistics.js",
+        "lines": 100,
+        "branches": 93.1,
+        "functions": 100
+      }
+    ],
+    "target": {
+      "file": "src/binary-search/busquedaBinaria.js",
+      "branchCoverage": 100,
+      "defectsSeeded": 12,
+      "defectsDetected": 11,
+      "defectDetection": 91.67,
+      "detectionEfficiency": 0.917
+    }
+  }
+}

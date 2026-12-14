@@ -1,0 +1,38 @@
+name: Testing Pipeline
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    name: Pipeline de calidad (5 etapas)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      # Estático → unitarias/cobertura/mutación → combinatorias ML → codeless → confiabilidad
+      - name: Ejecutar pipeline
+        run: npm run pipeline
+
+      - name: Publicar resultados
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-reports
+          path: |
+            data/*.json
+            coverage/coverage-summary.json
