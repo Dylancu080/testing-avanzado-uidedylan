@@ -1,7 +1,14 @@
 node_modules/
 coverage/
+reports/
+.stryker-tmp/
+.mutants/
 data/.tmp/
+__pycache__/
+*.pyc
+*.json.bak
 *.log
 .env
-.DS_Store
-Thumbs.db
+# Material del docente y entregables personales: no se publican en el repositorio
+Recursos_Evaluacion_Contacto/
+entregables/

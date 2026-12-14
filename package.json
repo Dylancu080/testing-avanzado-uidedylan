@@ -6,21 +6,26 @@
   "type": "commonjs",
   "scripts": {
     "test": "node src/utils/runTests.js",
-    "pipeline": "node src/pipeline/run-pipeline.js",
+    "cobertura": "c8 node src/utils/runTests.js",
+    "mutacion": "stryker run",
+    "metricas": "node p1s3_metricas.js",
+    "pipeline": "python p2s2_pipeline.py",
     "dashboard": "node dashboard/server.js",
     "lint": "eslint ."
   },
   "engines": {
-    "node": ">=20.19.0"
+    "node": ">=22"
   },
   "dependencies": {
     "@eslint/js": "^10.0.1",
+    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/jasmine-runner": "^10.1.1",
     "c8": "^12.0.0",
     "eslint": "^10.17.0",
     "espree": "^11.2.0",
     "express": "^5.3.0",
     "fast-check": "^4.11.0",
     "globals": "^17.15.0",
-    "jasmine": "^7.1.0"
+    "jasmine": "^6.3.0"
   }
 }

@@ -1,0 +1,9 @@
+{
+  "testRunner": "jasmine",
+  "jasmineConfigFile": "jasmine.json",
+  "mutate": ["p1s2_busqueda_avanzada.spec.js"],
+  "reporters": ["clear-text", "json"],
+  "coverageAnalysis": "off",
+  "tempDirName": ".stryker-tmp",
+  "ignorePatterns": ["Recursos_Evaluacion_Contacto", "entregables", "coverage", "reports"]
+}

@@ -1,15 +1,11 @@
 {
   "all": true,
-  "src": ["src"],
   "include": [
-    "src/binary-search/busquedaBinaria.js",
+    "p1s2_busqueda_avanzada.spec.js",
     "src/binary-search/contractValidator.js",
-    "src/hybrid-framework/**/*.js",
-    "src/orchestrator/**/*.js",
-    "src/reliability/**/*.js",
-    "src/research/**/*.js"
+    "src/hybrid-framework/**/*.js"
   ],
-  "exclude": ["**/*.spec.js"],
+  "exclude": ["src/**/*.spec.js"],
   "reporter": ["text", "json-summary"],
   "reports-dir": "coverage"
 }

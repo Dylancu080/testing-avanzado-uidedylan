@@ -2,11 +2,10 @@
 /**
  * Ejecutor programático de Jasmine que además genera un reporte JSON.
  * Variables de entorno:
- *   TEST_SPECS   patrones relativos a src/ separados por coma (por defecto todas las *.spec.js)
+ *   TEST_SPECS   rutas o patrones desde la raíz, separados por coma (por defecto los de jasmine.json)
  *   TEST_OUTPUT  nombre o ruta del JSON ('none' para no escribir; por defecto data/tests.json)
  *   TEST_QUIET   '1' silencia la salida en consola
  *   TEST_STOP    '1' detiene la suite en el primer fallo
- *   BB_TARGET    módulo de búsqueda binaria bajo prueba (usado por mutación)
  */
 const { performance } = require('node:perf_hooks');
 const Jasmine = require('jasmine');
@@ -16,8 +15,8 @@ const evidence = require('./evidence');
 async function runTests({ specs, quiet = false, stopOnFailure = false } = {}) {
   const jasmine = new Jasmine({ projectBaseDir: ROOT });
   jasmine.loadConfig({
-    spec_dir: 'src',
-    spec_files: specs && specs.length ? specs : ['**/*.spec.js'],
+    spec_dir: '.',
+    spec_files: specs && specs.length ? specs : require('../../jasmine.json').spec_files,
     env: { random: false, stopOnSpecFailure: stopOnFailure },
   });
   jasmine.exitOnCompletion = false;

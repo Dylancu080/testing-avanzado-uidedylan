@@ -1,0 +1,8 @@
+{
+  "spec_dir": ".",
+  "spec_files": [
+    "p1s1_framework_hibrido.spec.js",
+    "p1s2_busqueda_avanzada.spec.js",
+    "src/**/*.spec.js"
+  ]
+}

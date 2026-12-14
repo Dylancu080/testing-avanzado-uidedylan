@@ -1,0 +1,6 @@
+numpy
+scipy
+scikit-learn
+# Solo para generar el informe y las laminas
+python-docx
+python-pptx

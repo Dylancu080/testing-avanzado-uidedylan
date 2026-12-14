@@ -63,6 +63,16 @@ function analyzeTests(source) {
   return tests;
 }
 
+/** Complejidad de una sola función declarada en un archivo. */
+function analyzeFunction(source, name) {
+  let found;
+  walk(parse(source), (node) => {
+    if (node.type === 'FunctionDeclaration' && node.id.name === name) found = node;
+  });
+  if (!found) throw new Error(`Función no encontrada: ${name}`);
+  return analyzeNode(found);
+}
+
 /** Lista recursiva de archivos .js de un directorio. */
 function listJsFiles(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -76,4 +86,4 @@ function analyzeFile(file) {
   return analyzeSource(fs.readFileSync(file, 'utf8'));
 }
 
-module.exports = { analyzeSource, analyzeTests, analyzeFile, listJsFiles };
+module.exports = { analyzeSource, analyzeFunction, analyzeTests, analyzeFile, listJsFiles };

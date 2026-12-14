@@ -5,43 +5,43 @@
  *   2) espías avanzados (historial, latencia, secuencias y fallos inyectados),
  *   3) generación de pruebas a partir de una firma de tipos.
  */
-const { performance } = require('node:perf_hooks');
-const { createRandom } = require('../utils/random');
+const { performance } = require('node:perf_hooks'); // reloj de alta precisión
+const { createRandom } = require('../utils/random'); // azar con semilla
 
 // ============================================================ 1. Integración automática
 
 class IntegrationRegistry {
   constructor() {
-    this.definitions = new Map();
-    this.instances = new Map();
+    this.definitions = new Map(); // cómo construir cada servicio
+    this.instances = new Map(); // servicios ya construidos
     this.lifecycle = []; // bitácora: "setup:x" / "teardown:x"
   }
 
   /** Registra un servicio; `factory` recibe sus dependencias ya construidas. */
   register(name, factory, { dependsOn = [], setup, teardown } = {}) {
-    if (this.definitions.has(name)) throw new Error(`Servicio duplicado: ${name}`);
-    this.definitions.set(name, { factory, dependsOn, setup, teardown });
-    return this;
+    if (this.definitions.has(name)) throw new Error(`Servicio duplicado: ${name}`); // no se permiten nombres repetidos
+    this.definitions.set(name, { factory, dependsOn, setup, teardown }); // guarda la receta del servicio
+    return this; // permite encadenar registros
   }
 
   get(name) {
-    if (!this.instances.has(name)) throw new Error(`Servicio no inicializado: ${name}`);
+    if (!this.instances.has(name)) throw new Error(`Servicio no inicializado: ${name}`); // error claro si aún no existe
     return this.instances.get(name);
   }
 
   /** Orden topológico de construcción; detecta ciclos y dependencias ausentes. */
   resolveOrder() {
-    const order = [];
-    const visiting = new Set();
+    const order = []; // orden final de construcción
+    const visiting = new Set(); // nodos en la rama actual (detecta ciclos)
     const visit = (name) => {
-      if (order.includes(name)) return;
-      if (visiting.has(name)) throw new Error(`Dependencia circular en ${name}`);
+      if (order.includes(name)) return; // ya ordenado
+      if (visiting.has(name)) throw new Error(`Dependencia circular en ${name}`); // volvimos a un nodo abierto: hay ciclo
       const definition = this.definitions.get(name);
       if (!definition) throw new Error(`Dependencia no registrada: ${name}`);
       visiting.add(name);
-      definition.dependsOn.forEach(visit);
+      definition.dependsOn.forEach(visit); // primero sus dependencias
       visiting.delete(name);
-      order.push(name);
+      order.push(name); // después el propio servicio
     };
     [...this.definitions.keys()].forEach(visit);
     return order;
@@ -50,10 +50,10 @@ class IntegrationRegistry {
   async setupIntegration() {
     for (const name of this.resolveOrder()) {
       const { factory, dependsOn, setup } = this.definitions.get(name);
-      const deps = Object.fromEntries(dependsOn.map((d) => [d, this.get(d)]));
-      const instance = await factory(deps);
+      const deps = Object.fromEntries(dependsOn.map((d) => [d, this.get(d)])); // inyecta las dependencias
+      const instance = await factory(deps); // construye el servicio
       this.instances.set(name, instance);
-      if (setup) await setup(instance, deps);
+      if (setup) await setup(instance, deps); // preparación opcional
       this.lifecycle.push(`setup:${name}`);
     }
     return this;
@@ -63,8 +63,8 @@ class IntegrationRegistry {
   async teardownIntegration() {
     for (const name of [...this.instances.keys()].reverse()) {
       const { teardown } = this.definitions.get(name);
-      if (teardown) await teardown(this.instances.get(name));
-      this.instances.delete(name);
+      if (teardown) await teardown(this.instances.get(name)); // limpieza opcional
+      this.instances.delete(name); // olvida la instancia
       this.lifecycle.push(`teardown:${name}`);
     }
   }
@@ -73,8 +73,8 @@ class IntegrationRegistry {
 /** `describe` con setup/teardown de integración automáticos por cada caso. */
 function describeIntegration(title, registry, specDefinitions) {
   describe(`[integración] ${title}`, () => {
-    beforeEach(async () => registry.setupIntegration());
-    afterEach(async () => registry.teardownIntegration());
+    beforeEach(async () => registry.setupIntegration()); // monta los servicios antes de cada caso
+    afterEach(async () => registry.teardownIntegration()); // los desmonta después
     specDefinitions(registry);
   });
 }
@@ -87,9 +87,9 @@ async function validateFlow(steps, context = {}) {
   const trace = [];
   for (const step of steps) {
     const start = performance.now();
-    const result = await step.run(context);
-    context[step.name] = result;
-    if (step.expect) step.expect(result, context);
+    const result = await step.run(context); // ejecuta el paso
+    context[step.name] = result; // los pasos siguientes pueden usarlo
+    if (step.expect) step.expect(result, context); // verificación propia del paso
     trace.push({ step: step.name, durationMs: performance.now() - start, result });
   }
   return trace;
@@ -97,7 +97,7 @@ async function validateFlow(steps, context = {}) {
 
 // ============================================================ 2. Espías avanzados
 
-let globalCallSequence = 0;
+let globalCallSequence = 0; // numera llamadas entre todos los espías
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 /**
@@ -117,8 +117,8 @@ function createAdvancedSpy(name, options = {}) {
     implementation, returnValue, returnSequence, latencyMs, failOn = [], failRate = 0,
     failWith = new Error(`Fallo inyectado en ${name}`), seed = 1,
   } = options;
-  let random = createRandom(seed);
-  const calls = [];
+  let random = createRandom(seed); // latencias y fallos reproducibles
+  const calls = []; // historial de llamadas
 
   const nextLatency = () => {
     if (!Array.isArray(latencyMs)) return latencyMs || 0;
@@ -127,9 +127,9 @@ function createAdvancedSpy(name, options = {}) {
   };
 
   const produce = (index, args, context) => {
-    if (failOn.includes(index) || (failRate > 0 && random() < failRate)) throw failWith;
-    if (returnSequence) return returnSequence[Math.min(index, returnSequence.length) - 1];
-    if (implementation) return implementation.apply(context, args);
+    if (failOn.includes(index) || (failRate > 0 && random() < failRate)) throw failWith; // inyección de fallos
+    if (returnSequence) return returnSequence[Math.min(index, returnSequence.length) - 1]; // secuencia de retornos
+    if (implementation) return implementation.apply(context, args); // delega en la función real
     return returnValue;
   };
 
@@ -141,7 +141,7 @@ function createAdvancedSpy(name, options = {}) {
       latencyMs: nextLatency(),
       outcome: 'pending',
     };
-    calls.push(call);
+    calls.push(call); // registra la llamada antes de ejecutarla
     const execute = () => {
       try {
         call.returned = produce(call.index, args, this);
@@ -153,7 +153,7 @@ function createAdvancedSpy(name, options = {}) {
         throw error;
       }
     };
-    return latencyMs === undefined ? execute() : sleep(call.latencyMs).then(execute);
+    return latencyMs === undefined ? execute() : sleep(call.latencyMs).then(execute); // con latencia devuelve una promesa
   }
 
   spy.spyName = name;
@@ -208,8 +208,8 @@ function buildTypeCases({ params }) {
     if (!GENERATORS[type]) throw new Error(`Tipo no soportado: ${type}`);
     return GENERATORS[type];
   });
-  const base = specs.map((s) => s.valid[0]);
-  const cases = new Map();
+  const base = specs.map((s) => s.valid[0]); // un valor válido por parámetro
+  const cases = new Map(); // sin casos duplicados
   const add = (kind, args) => {
     const label = `${kind}: (${args.map(describeValue).join(', ')})`;
     cases.set(label, { kind, label, args });
@@ -232,16 +232,16 @@ function buildTypeCases({ params }) {
  * @param {object} options    { name, oracle(args, result), expectedError }
  */
 function generateTypeBasedTests(fn, signature, { name = fn.name, oracle, expectedError = TypeError } = {}) {
-  const cases = buildTypeCases(signature);
+  const cases = buildTypeCases(signature); // casos derivados de la firma
   describe(`[auto-tipos] ${name}`, () => {
     cases.forEach(({ kind, label, args }) => {
       it(label, () => {
-        const input = structuredClone(args);
+        const input = structuredClone(args); // cada caso recibe una copia
         if (kind === 'invalid') {
-          expect(() => fn(...input)).toThrowError(expectedError);
+          expect(() => fn(...input)).toThrowError(expectedError); // los tipos inválidos deben rechazarse
           return;
         }
-        const result = fn(...input);
+        const result = fn(...input); // ejecución del caso válido o de borde
         expect(matchesType(result, signature.returnType)).withContext('tipo de retorno').toBeTrue();
         if (oracle) expect(oracle(args, result)).withContext('oráculo').toBeTrue();
       });

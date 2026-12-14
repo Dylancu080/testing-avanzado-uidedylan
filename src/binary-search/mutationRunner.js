@@ -1,17 +1,18 @@
 'use strict';
 /**
- * Motor de mutation testing: crea mutantes reales de busquedaBinaria.js, ejecuta la suite
- * contra cada uno en un proceso aislado y calcula el Mutation Score.
+ * Motor propio de mutation testing: crea mutantes reales de la función busquedaBinaria de
+ * p1s2_busqueda_avanzada.spec.js, ejecuta su suite contra cada uno y calcula el Mutation Score.
  */
 const fs = require('node:fs');
-const os = require('node:os');
 const path = require('node:path');
 const { performance } = require('node:perf_hooks');
-const { writeJson, round } = require('../utils/io');
+const { ROOT, writeJson, round } = require('../utils/io');
 const { runNode } = require('../utils/runNode');
 
-const SOURCE = path.join(__dirname, 'busquedaBinaria.js');
-const SPECS = 'binary-search/**/*.spec.js';
+const TARGET = 'p1s2_busqueda_avanzada.spec.js';
+const SOURCE = path.join(ROOT, TARGET);
+const WORK_DIR = path.join(ROOT, '.mutants'); // copias temporales de cada mutante
+const END_MARK = 'Stryker disable all'; // todo lo posterior son pruebas y no se muta
 const TIMEOUT_MS = 10000; // un mutante con bucle infinito se considera detectado
 
 const OPERATORS = [
@@ -38,7 +39,10 @@ function codeOf(line) {
 function generateMutants(source) {
   const lines = source.split(/\r?\n/);
   const mutants = [];
+  const start = lines.findIndex((l) => l.startsWith('function busquedaBinaria')); // inicio de la función
+  const end = lines.findIndex((l) => l.includes(END_MARK)); // fin de la zona mutable
   lines.forEach((line, lineIndex) => {
+    if (start !== -1 && (lineIndex < start || lineIndex >= end)) return; // fuera de la función
     const code = codeOf(line);
     for (const { id, pattern, replacement } of OPERATORS) {
       for (const match of code.matchAll(pattern)) {
@@ -57,11 +61,11 @@ function generateMutants(source) {
   return mutants;
 }
 
-function runSuiteAgainst(target) {
+function runSuiteAgainst(spec) {
   return runNode([path.join('src', 'utils', 'runTests.js')], {
     timeout: TIMEOUT_MS,
     env: {
-      BB_TARGET: target, TEST_SPECS: SPECS, TEST_OUTPUT: 'none', TEST_QUIET: '1', TEST_STOP: '1',
+      TEST_SPECS: spec, TEST_OUTPUT: 'none', TEST_QUIET: '1', TEST_STOP: '1',
       NODE_V8_COVERAGE: '',
     },
   });
@@ -70,34 +74,35 @@ function runSuiteAgainst(target) {
 function runMutationAnalysis() {
   const startedAt = performance.now();
   const source = fs.readFileSync(SOURCE, 'utf8');
-  if (runSuiteAgainst(SOURCE).status !== 0) {
+  if (runSuiteAgainst(TARGET).status !== 0) {
     throw new Error('La suite falla con el código original: no se puede mutar');
   }
 
-  const workDir = fs.mkdtempSync(path.join(os.tmpdir(), 'mutants-'));
+  fs.mkdirSync(WORK_DIR, { recursive: true });
   const results = [];
   try {
     for (const { source: mutantSource, ...mutant } of generateMutants(source)) {
-      const file = path.join(workDir, `mutant-${mutant.id}.js`);
-      fs.writeFileSync(file, mutantSource);
-      const run = runSuiteAgainst(file);
+      const name = `mutant-${mutant.id}.spec.js`;
+      // La copia vive un nivel más abajo: se ajustan sus rutas relativas.
+      fs.writeFileSync(path.join(WORK_DIR, name), mutantSource.replaceAll("require('./src/", "require('../src/"));
+      const run = runSuiteAgainst(`.mutants/${name}`);
       const timedOut = run.error?.code === 'ETIMEDOUT';
       const killed = timedOut || run.status !== 0;
       let reason = '-';
       if (killed) reason = timedOut ? 'timeout' : 'test failure';
-      // `value < target` → `<=` es equivalente: la igualdad ya retornó antes, ninguna prueba puede distinguirlo.
-      const equivalent = mutant.operator === 'LT_TO_LE' && mutant.original === 'if (value < target) {';
+      // `actual < valor` → `<=` es equivalente: la igualdad ya retornó antes, ninguna prueba puede distinguirlo.
+      const equivalent = mutant.operator === 'LT_TO_LE' && mutant.original === 'if (actual < valor) {';
       results.push({ ...mutant, status: killed ? 'killed' : 'survived', reason, equivalent });
     }
   } finally {
-    fs.rmSync(workDir, { recursive: true, force: true });
+    fs.rmSync(WORK_DIR, { recursive: true, force: true });
   }
 
   const killed = results.filter((r) => r.status === 'killed').length;
   const equivalents = results.filter((r) => r.equivalent && r.status === 'survived').length;
   const report = {
     generatedAt: new Date().toISOString(),
-    target: 'src/binary-search/busquedaBinaria.js',
+    target: TARGET,
     total: results.length,
     killed,
     survived: results.length - killed,
